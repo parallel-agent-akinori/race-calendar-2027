@@ -12,7 +12,7 @@ UID:wec-2027-prologue@race-calendar-2027
 DTSTAMP:20261129T093215Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270323
-SUMMARY:🟧🇶🇦 WEC 公式テスト プロローグ
+SUMMARY:🇶🇦 WEC 公式テスト プロローグ
 LOCATION:ルサイル・インターナショナル・サーキット（カ
  タール・ルサイル）
 DESCRIPTION:会場: ルサイル・インターナショナル・サーキ
@@ -28,7 +28,7 @@ UID:wec-2027-r1@race-calendar-2027
 DTSTAMP:20261129T093215Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270328
-SUMMARY:🟧🇶🇦 WEC 第1戦 カタール1812km
+SUMMARY:🇶🇦 WEC 第1戦 カタール1812km
 LOCATION:ルサイル・インターナショナル・サーキット（カ
  タール・ルサイル）
 DESCRIPTION:会場: ルサイル・インターナショナル・サーキ
@@ -44,7 +44,7 @@ UID:wec-2027-r2@race-calendar-2027
 DTSTAMP:20261129T093215Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270412
-SUMMARY:🟧🇮🇹 WEC 第2戦 イモラ6時間
+SUMMARY:🇮🇹 WEC 第2戦 イモラ6時間
 LOCATION:イモラ・サーキット（イタリア・イモラ）
 DESCRIPTION:会場: イモラ・サーキット（イタリア・イモラ
  ）\nセッション時刻は未発表です。発表され次第、時刻
@@ -59,7 +59,7 @@ UID:wec-2027-r3@race-calendar-2027
 DTSTAMP:20261129T093215Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270426
-SUMMARY:🟧🇬🇧 WEC 第3戦 シルバーストン6時間
+SUMMARY:🇬🇧 WEC 第3戦 シルバーストン6時間
 LOCATION:シルバーストン・サーキット（イギリス・シルバ
  ーストン）
 DESCRIPTION:会場: シルバーストン・サーキット（イギリス
@@ -75,7 +75,7 @@ UID:wec-2027-r4@race-calendar-2027
 DTSTAMP:20261129T093215Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270516
-SUMMARY:🟧🇧🇪 WEC 第4戦 スパ・フランコルシャン6時間
+SUMMARY:🇧🇪 WEC 第4戦 スパ・フランコルシャン6時間
 LOCATION:スパ・フランコルシャン（ベルギー・スパ）
 DESCRIPTION:会場: スパ・フランコルシャン（ベルギー・ス
  パ）\n備考: 土曜決勝\nセッション時刻は未発表です。
@@ -90,7 +90,7 @@ UID:wec-2027-r5@race-calendar-2027
 DTSTAMP:20261129T093215Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270614
-SUMMARY:🟧🇫🇷 WEC 第5戦 ル・マン24時間
+SUMMARY:🇫🇷 WEC 第5戦 ル・マン24時間
 LOCATION:サルト・サーキット（フランス・ル・マン）
 DESCRIPTION:会場: サルト・サーキット（フランス・ル・マ
  ン）\n備考: 決勝は6/12〜13\nセッション時刻は未発表で
@@ -105,7 +105,7 @@ UID:wec-2027-r6@race-calendar-2027
 DTSTAMP:20261129T093215Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270712
-SUMMARY:🟧🇧🇷 WEC 第6戦 サンパウロ6時間
+SUMMARY:🇧🇷 WEC 第6戦 サンパウロ6時間
 LOCATION:インテルラゴス・サーキット（ブラジル・サンパ
  ウロ）
 DESCRIPTION:会場: インテルラゴス・サーキット（ブラジル
@@ -121,7 +121,7 @@ UID:wec-2027-r7@race-calendar-2027
 DTSTAMP:20261129T093215Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270913
-SUMMARY:🟧🇺🇸 WEC 第7戦 ローン・スター・ル・マン
+SUMMARY:🇺🇸 WEC 第7戦 ローン・スター・ル・マン
 LOCATION:サーキット・オブ・ジ・アメリカズ（アメリカ・
  オースティン）
 DESCRIPTION:会場: サーキット・オブ・ジ・アメリカズ（ア
@@ -137,7 +137,7 @@ UID:wec-2027-r8@race-calendar-2027
 DTSTAMP:20261129T093215Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270927
-SUMMARY:🟧🇯🇵 WEC 第8戦 富士6時間
+SUMMARY:🇯🇵 WEC 第8戦 富士6時間
 LOCATION:富士スピードウェイ（静岡県小山町）
 DESCRIPTION:会場: 富士スピードウェイ（静岡県小山町）\n
  セッション時刻は未発表です。発表され次第、時刻入
@@ -152,7 +152,7 @@ UID:wec-2027-r9@race-calendar-2027
 DTSTAMP:20261129T093215Z
 DTSTART;VALUE=DATE:20271104
 DTEND;VALUE=DATE:20271107
-SUMMARY:🟧🇧🇭 WEC 第9戦 バーレーン8時間
+SUMMARY:🇧🇭 WEC 第9戦 バーレーン8時間
 LOCATION:バーレーン・インターナショナル・サーキット（
  バーレーン・サヒール）
 DESCRIPTION:会場: バーレーン・インターナショナル・サー

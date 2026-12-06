@@ -12,7 +12,7 @@ UID:f1-2027-r01@race-calendar-2027
 DTSTAMP:20261129T082559Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270315
-SUMMARY:🟥🇧🇭 F1 第1戦 バーレーンGP
+SUMMARY:🇧🇭 F1 第1戦 バーレーンGP
 LOCATION:バーレーン・インターナショナル・サーキット（
  バーレーン・サヒール）
 DESCRIPTION:会場: バーレーン・インターナショナル・サー
@@ -29,7 +29,7 @@ UID:f1-2027-r02@race-calendar-2027
 DTSTAMP:20261129T082559Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270322
-SUMMARY:🟥🇸🇦 F1 第2戦 サウジアラビアGP
+SUMMARY:🇸🇦 F1 第2戦 サウジアラビアGP
 LOCATION:ジェッダ・コーニッシュ・サーキット（サウジア
  ラビア・ジェッダ）
 DESCRIPTION:会場: ジェッダ・コーニッシュ・サーキット（
@@ -46,7 +46,7 @@ UID:f1-2027-r03@race-calendar-2027
 DTSTAMP:20261129T082559Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270405
-SUMMARY:🟥🇦🇺 F1 第3戦 オーストラリアGP
+SUMMARY:🇦🇺 F1 第3戦 オーストラリアGP
 LOCATION:アルバート・パーク・サーキット（オーストラリ
  ア・メルボルン）
 DESCRIPTION:会場: アルバート・パーク・サーキット（オー
@@ -63,7 +63,7 @@ UID:f1-2027-r04@race-calendar-2027
 DTSTAMP:20261129T082559Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270412
-SUMMARY:🟥🇯🇵 F1 第4戦 日本GP
+SUMMARY:🇯🇵 F1 第4戦 日本GP
 LOCATION:鈴鹿サーキット（三重県鈴鹿市）
 DESCRIPTION:会場: 鈴鹿サーキット（三重県鈴鹿市）\n備考: 
  スプリント開催\nセッション時刻は未発表です。発表さ
@@ -79,7 +79,7 @@ UID:f1-2027-r05@race-calendar-2027
 DTSTAMP:20261129T082559Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270419
-SUMMARY:🟥🇨🇳 F1 第5戦 中国GP
+SUMMARY:🇨🇳 F1 第5戦 中国GP
 LOCATION:上海インターナショナル・サーキット（中国・上
  海）
 DESCRIPTION:会場: 上海インターナショナル・サーキット（
@@ -96,7 +96,7 @@ UID:f1-2027-r06@race-calendar-2027
 DTSTAMP:20261129T082559Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270503
-SUMMARY:🟥🇺🇸 F1 第6戦 マイアミGP
+SUMMARY:🇺🇸 F1 第6戦 マイアミGP
 LOCATION:マイアミ・インターナショナル・オートドローム
  （アメリカ・マイアミ）
 DESCRIPTION:会場: マイアミ・インターナショナル・オート
@@ -113,7 +113,7 @@ UID:f1-2027-r07@race-calendar-2027
 DTSTAMP:20261129T082559Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270524
-SUMMARY:🟥🇨🇦 F1 第7戦 カナダGP
+SUMMARY:🇨🇦 F1 第7戦 カナダGP
 LOCATION:ジル・ヴィルヌーヴ・サーキット（カナダ・モン
  トリオール）
 DESCRIPTION:会場: ジル・ヴィルヌーヴ・サーキット（カナ
@@ -130,7 +130,7 @@ UID:f1-2027-r08@race-calendar-2027
 DTSTAMP:20261129T082559Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270607
-SUMMARY:🟥🇲🇨 F1 第8戦 モナコGP
+SUMMARY:🇲🇨 F1 第8戦 モナコGP
 LOCATION:モンテカルロ市街地コース（モナコ）
 DESCRIPTION:会場: モンテカルロ市街地コース（モナコ）\n
  備考: スプリント開催\nセッション時刻は未発表です。
@@ -146,7 +146,7 @@ UID:f1-2027-r09@race-calendar-2027
 DTSTAMP:20261129T082559Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270621
-SUMMARY:🟥🇵🇹 F1 第9戦 ポルトガルGP
+SUMMARY:🇵🇹 F1 第9戦 ポルトガルGP
 LOCATION:アルガルベ・インターナショナル・サーキット（
  ポルトガル・ポルティマオ）
 DESCRIPTION:会場: アルガルベ・インターナショナル・サー
@@ -163,7 +163,7 @@ UID:f1-2027-r10@race-calendar-2027
 DTSTAMP:20261129T082559Z
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270705
-SUMMARY:🟥🇬🇧 F1 第10戦 イギリスGP
+SUMMARY:🇬🇧 F1 第10戦 イギリスGP
 LOCATION:シルバーストン・サーキット（イギリス・シルバ
  ーストン）
 DESCRIPTION:会場: シルバーストン・サーキット（イギリス
@@ -180,7 +180,7 @@ UID:f1-2027-r11@race-calendar-2027
 DTSTAMP:20261129T082559Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270712
-SUMMARY:🟥🇦🇹 F1 第11戦 オーストリアGP
+SUMMARY:🇦🇹 F1 第11戦 オーストリアGP
 LOCATION:レッドブル・リンク（オーストリア・シュピール
  ベルク）
 DESCRIPTION:会場: レッドブル・リンク（オーストリア・シ
@@ -197,7 +197,7 @@ UID:f1-2027-r12@race-calendar-2027
 DTSTAMP:20261129T082559Z
 DTSTART;VALUE=DATE:20270723
 DTEND;VALUE=DATE:20270726
-SUMMARY:🟥🇧🇪 F1 第12戦 ベルギーGP
+SUMMARY:🇧🇪 F1 第12戦 ベルギーGP
 LOCATION:スパ・フランコルシャン（ベルギー・スパ）
 DESCRIPTION:会場: スパ・フランコルシャン（ベルギー・ス
  パ）\nセッション時刻は未発表です。発表され次第、時
@@ -212,7 +212,7 @@ UID:f1-2027-r13@race-calendar-2027
 DTSTAMP:20261129T082559Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270802
-SUMMARY:🟥🇭🇺 F1 第13戦 ハンガリーGP
+SUMMARY:🇭🇺 F1 第13戦 ハンガリーGP
 LOCATION:ハンガロリンク（ハンガリー・ブダペスト近郊）
 DESCRIPTION:会場: ハンガロリンク（ハンガリー・ブダペス
  ト近郊）\nセッション時刻は未発表です。発表され次第
@@ -227,7 +227,7 @@ UID:f1-2027-r14@race-calendar-2027
 DTSTAMP:20261129T082559Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270906
-SUMMARY:🟥🇮🇹 F1 第14戦 イタリアGP
+SUMMARY:🇮🇹 F1 第14戦 イタリアGP
 LOCATION:モンツァ・サーキット（イタリア・モンツァ）
 DESCRIPTION:会場: モンツァ・サーキット（イタリア・モン
  ツァ）\n備考: スプリント開催\nセッション時刻は未発
@@ -243,7 +243,7 @@ UID:f1-2027-r15@race-calendar-2027
 DTSTAMP:20261129T082559Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270913
-SUMMARY:🟥🇪🇸 F1 第15戦 スペインGP
+SUMMARY:🇪🇸 F1 第15戦 スペインGP
 LOCATION:マドリード（マドリング）（スペイン・マドリー
  ド）
 DESCRIPTION:会場: マドリード（マドリング）（スペイン・
@@ -260,7 +260,7 @@ UID:f1-2027-r16@race-calendar-2027
 DTSTAMP:20261129T082559Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270927
-SUMMARY:🟥🇦🇿 F1 第16戦 アゼルバイジャンGP
+SUMMARY:🇦🇿 F1 第16戦 アゼルバイジャンGP
 LOCATION:バクー市街地コース（アゼルバイジャン・バクー
  ）
 DESCRIPTION:会場: バクー市街地コース（アゼルバイジャン
@@ -277,7 +277,7 @@ UID:f1-2027-r17@race-calendar-2027
 DTSTAMP:20261129T082559Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271004
-SUMMARY:🟥🇹🇷 F1 第17戦 トルコGP
+SUMMARY:🇹🇷 F1 第17戦 トルコGP
 LOCATION:イスタンブール・パーク（トルコ・イスタンブー
  ル）
 DESCRIPTION:会場: イスタンブール・パーク（トルコ・イス
@@ -294,7 +294,7 @@ UID:f1-2027-r18@race-calendar-2027
 DTSTAMP:20261129T082559Z
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271011
-SUMMARY:🟥🇸🇬 F1 第18戦 シンガポールGP
+SUMMARY:🇸🇬 F1 第18戦 シンガポールGP
 LOCATION:マリーナベイ市街地コース（シンガポール）
 DESCRIPTION:会場: マリーナベイ市街地コース（シンガポー
  ル）\nセッション時刻は未発表です。発表され次第、時
@@ -309,7 +309,7 @@ UID:f1-2027-r19@race-calendar-2027
 DTSTAMP:20261129T082559Z
 DTSTART;VALUE=DATE:20271022
 DTEND;VALUE=DATE:20271025
-SUMMARY:🟥🇺🇸 F1 第19戦 アメリカGP
+SUMMARY:🇺🇸 F1 第19戦 アメリカGP
 LOCATION:サーキット・オブ・ジ・アメリカズ（アメリカ・
  オースティン）
 DESCRIPTION:会場: サーキット・オブ・ジ・アメリカズ（ア
@@ -326,7 +326,7 @@ UID:f1-2027-r20@race-calendar-2027
 DTSTAMP:20261129T082559Z
 DTSTART;VALUE=DATE:20271029
 DTEND;VALUE=DATE:20271101
-SUMMARY:🟥🇲🇽 F1 第20戦 メキシコシティGP
+SUMMARY:🇲🇽 F1 第20戦 メキシコシティGP
 LOCATION:エルマノス・ロドリゲス・サーキット（メキシコ
  ・メキシコシティ）
 DESCRIPTION:会場: エルマノス・ロドリゲス・サーキット（
@@ -343,7 +343,7 @@ UID:f1-2027-r21@race-calendar-2027
 DTSTAMP:20261129T082559Z
 DTSTART;VALUE=DATE:20271105
 DTEND;VALUE=DATE:20271108
-SUMMARY:🟥🇧🇷 F1 第21戦 サンパウロGP
+SUMMARY:🇧🇷 F1 第21戦 サンパウロGP
 LOCATION:インテルラゴス・サーキット（ブラジル・サンパ
  ウロ）
 DESCRIPTION:会場: インテルラゴス・サーキット（ブラジル
@@ -360,7 +360,7 @@ UID:f1-2027-r22@race-calendar-2027
 DTSTAMP:20261129T082559Z
 DTSTART;VALUE=DATE:20271118
 DTEND;VALUE=DATE:20271121
-SUMMARY:🟥🇺🇸 F1 第22戦 ラスベガスGP
+SUMMARY:🇺🇸 F1 第22戦 ラスベガスGP
 LOCATION:ラスベガス市街地コース（アメリカ・ラスベガス
  ）
 DESCRIPTION:会場: ラスベガス市街地コース（アメリカ・ラ
@@ -377,7 +377,7 @@ UID:f1-2027-r23@race-calendar-2027
 DTSTAMP:20261129T082559Z
 DTSTART;VALUE=DATE:20271203
 DTEND;VALUE=DATE:20271206
-SUMMARY:🟥🇶🇦 F1 第23戦 カタールGP
+SUMMARY:🇶🇦 F1 第23戦 カタールGP
 LOCATION:ルサイル・インターナショナル・サーキット（カ
  タール・ルサイル）
 DESCRIPTION:会場: ルサイル・インターナショナル・サーキ
@@ -394,7 +394,7 @@ UID:f1-2027-r24@race-calendar-2027
 DTSTAMP:20261129T082559Z
 DTSTART;VALUE=DATE:20271210
 DTEND;VALUE=DATE:20271213
-SUMMARY:🟥🇦🇪 F1 第24戦 アブダビGP
+SUMMARY:🇦🇪 F1 第24戦 アブダビGP
 LOCATION:ヤス・マリーナ・サーキット（UAE・アブダビ）
 DESCRIPTION:会場: ヤス・マリーナ・サーキット（UAE・アブ
  ダビ）\n備考: スプリント開催\nセッション時刻は未発

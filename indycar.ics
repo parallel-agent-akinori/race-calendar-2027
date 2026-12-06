@@ -12,7 +12,7 @@ UID:indycar-2027-r01@race-calendar-2027
 DTSTAMP:20261129T155013Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-SUMMARY:🟫🇺🇸 IndyCar 第1戦 セントピーターズバーグGP
+SUMMARY:🇺🇸 IndyCar 第1戦 セントピーターズバーグGP
 LOCATION:セントピーターズバーグ市街地コース（アメリカ
  ・フロリダ州）
 DESCRIPTION:会場: セントピーターズバーグ市街地コース（
@@ -29,7 +29,7 @@ UID:indycar-2027-r02@race-calendar-2027
 DTSTAMP:20261129T155013Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:🟫🇺🇸 IndyCar 第2戦 フェニックス
+SUMMARY:🇺🇸 IndyCar 第2戦 フェニックス
 LOCATION:フェニックス・レースウェイ（アメリカ・アリゾ
  ナ州）
 DESCRIPTION:会場: フェニックス・レースウェイ（アメリカ
@@ -46,7 +46,7 @@ UID:indycar-2027-r03@race-calendar-2027
 DTSTAMP:20261129T155013Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
-SUMMARY:🟫🇺🇸 IndyCar 第3戦 アーリントンGP
+SUMMARY:🇺🇸 IndyCar 第3戦 アーリントンGP
 LOCATION:アーリントン市街地コース（アメリカ・テキサス
  州）
 DESCRIPTION:会場: アーリントン市街地コース（アメリカ・
@@ -63,7 +63,7 @@ UID:indycar-2027-r04@race-calendar-2027
 DTSTAMP:20261129T155013Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
-SUMMARY:🟫🇺🇸 IndyCar 第4戦 バーバー
+SUMMARY:🇺🇸 IndyCar 第4戦 バーバー
 LOCATION:バーバー・モータースポーツ・パーク（アメリカ
  ・アラバマ州）
 DESCRIPTION:会場: バーバー・モータースポーツ・パーク（
@@ -80,7 +80,7 @@ UID:indycar-2027-r05@race-calendar-2027
 DTSTAMP:20261129T155013Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
-SUMMARY:🟫🇺🇸 IndyCar 第5戦 ロングビーチGP
+SUMMARY:🇺🇸 IndyCar 第5戦 ロングビーチGP
 LOCATION:ロングビーチ市街地コース（アメリカ・カリフォ
  ルニア州）
 DESCRIPTION:会場: ロングビーチ市街地コース（アメリカ・
@@ -97,8 +97,8 @@ UID:indycar-2027-r06@race-calendar-2027
 DTSTAMP:20261129T155013Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-SUMMARY:🟫🇺🇸 IndyCar 第6戦 インディアナポリスGP（ロー
- ドコース）
+SUMMARY:🇺🇸 IndyCar 第6戦 インディアナポリスGP（ロード
+ コース）
 LOCATION:インディアナポリス・モーター・スピードウェイ
  （アメリカ・インディアナ州）
 DESCRIPTION:会場: インディアナポリス・モーター・スピー
@@ -116,7 +116,7 @@ UID:indycar-2027-r07@race-calendar-2027
 DTSTAMP:20261129T155013Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-SUMMARY:🟫🇺🇸 IndyCar 第7戦 第111回インディ500
+SUMMARY:🇺🇸 IndyCar 第7戦 第111回インディ500
 LOCATION:インディアナポリス・モーター・スピードウェイ
  （アメリカ・インディアナ州）
 DESCRIPTION:会場: インディアナポリス・モーター・スピー
@@ -134,7 +134,7 @@ UID:indycar-2027-r08@race-calendar-2027
 DTSTAMP:20261129T155013Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
-SUMMARY:🟫🇺🇸 IndyCar 第8戦 デトロイトGP
+SUMMARY:🇺🇸 IndyCar 第8戦 デトロイトGP
 LOCATION:デトロイト市街地コース（アメリカ・ミシガン州
  ）
 DESCRIPTION:会場: デトロイト市街地コース（アメリカ・ミ
@@ -151,7 +151,7 @@ UID:indycar-2027-r09@race-calendar-2027
 DTSTAMP:20261129T155013Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270614
-SUMMARY:🟫🇺🇸 IndyCar 第9戦 WWTレースウェイ
+SUMMARY:🇺🇸 IndyCar 第9戦 WWTレースウェイ
 LOCATION:ワールド・ワイド・テクノロジー・レースウェイ
  （アメリカ・イリノイ州）
 DESCRIPTION:会場: ワールド・ワイド・テクノロジー・レー
@@ -169,7 +169,7 @@ UID:indycar-2027-r10@race-calendar-2027
 DTSTAMP:20261129T155013Z
 DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
-SUMMARY:🟫🇺🇸 IndyCar 第10戦 ロード・アメリカ
+SUMMARY:🇺🇸 IndyCar 第10戦 ロード・アメリカ
 LOCATION:ロード・アメリカ（アメリカ・ウィスコンシン州
  ）
 DESCRIPTION:会場: ロード・アメリカ（アメリカ・ウィスコ
@@ -186,7 +186,7 @@ UID:indycar-2027-r11@race-calendar-2027
 DTSTAMP:20261129T155013Z
 DTSTART;VALUE=DATE:20270704
 DTEND;VALUE=DATE:20270705
-SUMMARY:🟫🇺🇸 IndyCar 第11戦 ミッドオハイオ
+SUMMARY:🇺🇸 IndyCar 第11戦 ミッドオハイオ
 LOCATION:ミッドオハイオ・スポーツカー・コース（アメリ
  カ・オハイオ州）
 DESCRIPTION:会場: ミッドオハイオ・スポーツカー・コース
@@ -203,7 +203,7 @@ UID:indycar-2027-r12@race-calendar-2027
 DTSTAMP:20261129T155013Z
 DTSTART;VALUE=DATE:20270718
 DTEND;VALUE=DATE:20270719
-SUMMARY:🟫🇪🇸 IndyCar 第12戦 バルセロナGP
+SUMMARY:🇪🇸 IndyCar 第12戦 バルセロナGP
 LOCATION:カタロニア・サーキット（スペイン・バルセロナ
  ）
 DESCRIPTION:会場: カタロニア・サーキット（スペイン・バ
@@ -220,7 +220,7 @@ UID:indycar-2027-r13@race-calendar-2027
 DTSTAMP:20261129T155013Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
-SUMMARY:🟫🇺🇸 IndyCar 第13戦 ポートランド
+SUMMARY:🇺🇸 IndyCar 第13戦 ポートランド
 LOCATION:ポートランド・インターナショナル・レースウェ
  イ（アメリカ・オレゴン州）
 DESCRIPTION:会場: ポートランド・インターナショナル・レ
@@ -237,7 +237,7 @@ UID:indycar-2027-r14@race-calendar-2027
 DTSTAMP:20261129T155013Z
 DTSTART;VALUE=DATE:20270815
 DTEND;VALUE=DATE:20270816
-SUMMARY:🟫🇨🇦 IndyCar 第14戦 マーカム
+SUMMARY:🇨🇦 IndyCar 第14戦 マーカム
 LOCATION:マーカム市街地コース（カナダ・オンタリオ州）
 DESCRIPTION:会場: マーカム市街地コース（カナダ・オンタ
  リオ州）\nセッション時刻は未発表です。発表され次第
@@ -253,7 +253,7 @@ UID:indycar-2027-r15@race-calendar-2027
 DTSTAMP:20261129T155013Z
 DTSTART;VALUE=DATE:20270828
 DTEND;VALUE=DATE:20270830
-SUMMARY:🟫🇺🇸 IndyCar 第15・16戦 ミルウォーキー
+SUMMARY:🇺🇸 IndyCar 第15・16戦 ミルウォーキー
 LOCATION:ミルウォーキー・マイル（アメリカ・ウィスコン
  シン州）
 DESCRIPTION:会場: ミルウォーキー・マイル（アメリカ・ウ
@@ -271,7 +271,7 @@ UID:indycar-2027-r17@race-calendar-2027
 DTSTAMP:20261129T155013Z
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270906
-SUMMARY:🟫🇺🇸 IndyCar 第17戦 ラグナセカ
+SUMMARY:🇺🇸 IndyCar 第17戦 ラグナセカ
 LOCATION:ウェザーテック・レースウェイ・ラグナセカ（ア
  メリカ・カリフォルニア州）
 DESCRIPTION:会場: ウェザーテック・レースウェイ・ラグナ

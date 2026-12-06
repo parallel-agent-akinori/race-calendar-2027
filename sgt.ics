@@ -12,7 +12,7 @@ UID:sgt-2027-r1@race-calendar-2027
 DTSTAMP:20261129T120630Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270405
-SUMMARY:🟨🇯🇵 SGT 第1戦 岡山
+SUMMARY:🇯🇵 SGT 第1戦 岡山
 LOCATION:岡山国際サーキット（岡山県美作市）
 DESCRIPTION:会場: 岡山国際サーキット（岡山県美作市）\n
  セッション時刻は未発表です。発表され次第、時刻入
@@ -26,7 +26,7 @@ UID:sgt-2027-r2@race-calendar-2027
 DTSTAMP:20261129T120630Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270505
-SUMMARY:🟨🇯🇵 SGT 第2戦 富士
+SUMMARY:🇯🇵 SGT 第2戦 富士
 LOCATION:富士スピードウェイ（静岡県小山町）
 DESCRIPTION:会場: 富士スピードウェイ（静岡県小山町）\n
  備考: 月・火（祝日）開催\nセッション時刻は未発表で
@@ -40,7 +40,7 @@ UID:sgt-2027-r3@race-calendar-2027
 DTSTAMP:20261129T120630Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270620
-SUMMARY:🟨🇲🇾 SGT 第3戦 セパン
+SUMMARY:🇲🇾 SGT 第3戦 セパン
 LOCATION:セパン・インターナショナル・サーキット（マレ
  ーシア・セランゴール州）
 DESCRIPTION:会場: セパン・インターナショナル・サーキッ
@@ -56,7 +56,7 @@ UID:sgt-2027-r4@race-calendar-2027
 DTSTAMP:20261129T120630Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270802
-SUMMARY:🟨🇯🇵 SGT 第4戦 鈴鹿
+SUMMARY:🇯🇵 SGT 第4戦 鈴鹿
 LOCATION:鈴鹿サーキット（三重県鈴鹿市）
 DESCRIPTION:会場: 鈴鹿サーキット（三重県鈴鹿市）\nセッ
  ション時刻は未発表です。発表され次第、時刻入りの
@@ -70,7 +70,7 @@ UID:sgt-2027-igtc@race-calendar-2027
 DTSTAMP:20261129T120630Z
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270906
-SUMMARY:🟨🇯🇵 SGT IGTC 鈴鹿1000km（GT300のみ参戦）
+SUMMARY:🇯🇵 SGT IGTC 鈴鹿1000km（GT300のみ参戦）
 LOCATION:鈴鹿サーキット（三重県鈴鹿市）
 DESCRIPTION:会場: 鈴鹿サーキット（三重県鈴鹿市）\n備考: 
  インターコンチネンタルGTチャレンジの1戦。SUPER GTのシ
@@ -86,7 +86,7 @@ UID:sgt-2027-r5@race-calendar-2027
 DTSTAMP:20261129T120630Z
 DTSTART;VALUE=DATE:20270918
 DTEND;VALUE=DATE:20270920
-SUMMARY:🟨🇯🇵 SGT 第5戦 SUGO
+SUMMARY:🇯🇵 SGT 第5戦 SUGO
 LOCATION:スポーツランドSUGO（宮城県村田町）
 DESCRIPTION:会場: スポーツランドSUGO（宮城県村田町）\nセ
  ッション時刻は未発表です。発表され次第、時刻入り
@@ -100,7 +100,7 @@ UID:sgt-2027-r6@race-calendar-2027
 DTSTAMP:20261129T120630Z
 DTSTART;VALUE=DATE:20271016
 DTEND;VALUE=DATE:20271018
-SUMMARY:🟨🇯🇵 SGT 第6戦 オートポリス
+SUMMARY:🇯🇵 SGT 第6戦 オートポリス
 LOCATION:オートポリス（大分県日田市）
 DESCRIPTION:会場: オートポリス（大分県日田市）\nセッシ
  ョン時刻は未発表です。発表され次第、時刻入りの予
@@ -114,7 +114,7 @@ UID:sgt-2027-r7@race-calendar-2027
 DTSTAMP:20261129T120630Z
 DTSTART;VALUE=DATE:20271106
 DTEND;VALUE=DATE:20271108
-SUMMARY:🟨🇯🇵 SGT 第7戦 富士
+SUMMARY:🇯🇵 SGT 第7戦 富士
 LOCATION:富士スピードウェイ（静岡県小山町）
 DESCRIPTION:会場: 富士スピードウェイ（静岡県小山町）\n
  セッション時刻は未発表です。発表され次第、時刻入
@@ -128,7 +128,7 @@ UID:sgt-2027-r8@race-calendar-2027
 DTSTAMP:20261129T120630Z
 DTSTART;VALUE=DATE:20271120
 DTEND;VALUE=DATE:20271122
-SUMMARY:🟨🇯🇵 SGT 第8戦 もてぎ
+SUMMARY:🇯🇵 SGT 第8戦 もてぎ
 LOCATION:モビリティリゾートもてぎ（栃木県茂木町）
 DESCRIPTION:会場: モビリティリゾートもてぎ（栃木県茂木
  町）\n備考: 最終戦\nセッション時刻は未発表です。発
