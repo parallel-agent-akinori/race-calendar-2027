@@ -1,0 +1,11 @@
+{"key": "sgt", "label": "SGT", "emoji": "🟨", "calname": "SUPER GT 2027", "span_rule": "主催者発表の開催日程", "sources": ["https://supergt.net/"], "status_note": "日程はGTA発表の予定（JAF/FIA申請中）。","events":[
+{"id":"r1","round":"第1戦","name":"岡山","venue":"岡山国際サーキット","location":"岡山県美作市","start":"2027-04-03","end":"2027-04-04","tz":"Asia/Tokyo","note":"","sessions":[]},
+{"id":"r2","round":"第2戦","name":"富士","venue":"富士スピードウェイ","location":"静岡県小山町","start":"2027-05-03","end":"2027-05-04","tz":"Asia/Tokyo","note":"月・火（祝日）開催","sessions":[]},
+{"id":"r3","round":"第3戦","name":"セパン","venue":"セパン・インターナショナル・サーキット","location":"マレーシア・セランゴール州","start":"2027-06-18","end":"2027-06-19","tz":"Asia/Kuala_Lumpur","note":"金・土開催","sessions":[]},
+{"id":"r4","round":"第4戦","name":"鈴鹿","venue":"鈴鹿サーキット","location":"三重県鈴鹿市","start":"2027-07-31","end":"2027-08-01","tz":"Asia/Tokyo","note":"","sessions":[]},
+{"id":"igtc","round":"IGTC","name":"鈴鹿1000km（GT300のみ参戦）","venue":"鈴鹿サーキット","location":"三重県鈴鹿市","start":"2027-09-04","end":"2027-09-05","tz":"Asia/Tokyo","note":"インターコンチネンタルGTチャレンジの1戦。SUPER GTのシリーズ戦（全8戦）には含まれない","sessions":[]},
+{"id":"r5","round":"第5戦","name":"SUGO","venue":"スポーツランドSUGO","location":"宮城県村田町","start":"2027-09-18","end":"2027-09-19","tz":"Asia/Tokyo","note":"","sessions":[]},
+{"id":"r6","round":"第6戦","name":"オートポリス","venue":"オートポリス","location":"大分県日田市","start":"2027-10-16","end":"2027-10-17","tz":"Asia/Tokyo","note":"","sessions":[]},
+{"id":"r7","round":"第7戦","name":"富士","venue":"富士スピードウェイ","location":"静岡県小山町","start":"2027-11-06","end":"2027-11-07","tz":"Asia/Tokyo","note":"","sessions":[]},
+{"id":"r8","round":"第8戦","name":"もてぎ","venue":"モビリティリゾートもてぎ","location":"栃木県茂木町","start":"2027-11-20","end":"2027-11-21","tz":"Asia/Tokyo","note":"最終戦","sessions":[]}
+]}

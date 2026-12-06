@@ -1,0 +1,18 @@
+{"key": "indycar", "label": "IndyCar", "emoji": "🟫", "calname": "IndyCar 2027", "span_rule": "主催者発表の決勝日のみ（走行日程は未発表）", "sources": ["https://www.indycar.com/news/2026/10/10-23-2027-schedule-phase-two"], "status_note": "全17戦の決勝日は2026年10月23日発表。スタート時刻・放送時刻は未発表。","events":[
+{"id":"r01","round":"第1戦","name":"セントピーターズバーグGP","venue":"セントピーターズバーグ市街地コース","location":"アメリカ・フロリダ州","start":"2027-03-07","end":"2027-03-07","tz":"America/New_York","note":"","sessions":[]},
+{"id":"r02","round":"第2戦","name":"フェニックス","venue":"フェニックス・レースウェイ","location":"アメリカ・アリゾナ州","start":"2027-03-13","end":"2027-03-13","tz":"America/Phoenix","note":"土曜決勝・オーバル","sessions":[]},
+{"id":"r03","round":"第3戦","name":"アーリントンGP","venue":"アーリントン市街地コース","location":"アメリカ・テキサス州","start":"2027-03-21","end":"2027-03-21","tz":"America/Chicago","note":"","sessions":[]},
+{"id":"r04","round":"第4戦","name":"バーバー","venue":"バーバー・モータースポーツ・パーク","location":"アメリカ・アラバマ州","start":"2027-04-04","end":"2027-04-04","tz":"America/Chicago","note":"","sessions":[]},
+{"id":"r05","round":"第5戦","name":"ロングビーチGP","venue":"ロングビーチ市街地コース","location":"アメリカ・カリフォルニア州","start":"2027-04-18","end":"2027-04-18","tz":"America/Los_Angeles","note":"","sessions":[]},
+{"id":"r06","round":"第6戦","name":"インディアナポリスGP（ロードコース）","venue":"インディアナポリス・モーター・スピードウェイ","location":"アメリカ・インディアナ州","start":"2027-05-15","end":"2027-05-15","tz":"America/Indiana/Indianapolis","note":"土曜決勝","sessions":[]},
+{"id":"r07","round":"第7戦","name":"第111回インディ500","venue":"インディアナポリス・モーター・スピードウェイ","location":"アメリカ・インディアナ州","start":"2027-05-30","end":"2027-05-30","tz":"America/Indiana/Indianapolis","note":"練習走行・予選は前週までに実施（日程未発表）","sessions":[]},
+{"id":"r08","round":"第8戦","name":"デトロイトGP","venue":"デトロイト市街地コース","location":"アメリカ・ミシガン州","start":"2027-06-06","end":"2027-06-06","tz":"America/Detroit","note":"","sessions":[]},
+{"id":"r09","round":"第9戦","name":"WWTレースウェイ","venue":"ワールド・ワイド・テクノロジー・レースウェイ","location":"アメリカ・イリノイ州","start":"2027-06-13","end":"2027-06-13","tz":"America/Chicago","note":"オーバル","sessions":[]},
+{"id":"r10","round":"第10戦","name":"ロード・アメリカ","venue":"ロード・アメリカ","location":"アメリカ・ウィスコンシン州","start":"2027-06-27","end":"2027-06-27","tz":"America/Chicago","note":"","sessions":[]},
+{"id":"r11","round":"第11戦","name":"ミッドオハイオ","venue":"ミッドオハイオ・スポーツカー・コース","location":"アメリカ・オハイオ州","start":"2027-07-04","end":"2027-07-04","tz":"America/New_York","note":"","sessions":[]},
+{"id":"r12","round":"第12戦","name":"バルセロナGP","venue":"カタロニア・サーキット","location":"スペイン・バルセロナ","start":"2027-07-18","end":"2027-07-18","tz":"Europe/Madrid","note":"初開催","sessions":[]},
+{"id":"r13","round":"第13戦","name":"ポートランド","venue":"ポートランド・インターナショナル・レースウェイ","location":"アメリカ・オレゴン州","start":"2027-08-01","end":"2027-08-01","tz":"America/Los_Angeles","note":"","sessions":[]},
+{"id":"r14","round":"第14戦","name":"マーカム","venue":"マーカム市街地コース","location":"カナダ・オンタリオ州","start":"2027-08-15","end":"2027-08-15","tz":"America/Toronto","note":"","sessions":[]},
+{"id":"r15","round":"第15・16戦","name":"ミルウォーキー","venue":"ミルウォーキー・マイル","location":"アメリカ・ウィスコンシン州","start":"2027-08-28","end":"2027-08-29","tz":"America/Chicago","note":"ダブルヘッダー（土・日）・オーバル","sessions":[]},
+{"id":"r17","round":"第17戦","name":"ラグナセカ","venue":"ウェザーテック・レースウェイ・ラグナセカ","location":"アメリカ・カリフォルニア州","start":"2027-09-05","end":"2027-09-05","tz":"America/Los_Angeles","note":"最終戦","sessions":[]}
+]}

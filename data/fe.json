@@ -1,0 +1,15 @@
+{"key": "fe", "label": "FE", "emoji": "🟩", "calname": "Formula E 2027（シーズン13）", "span_rule": "公式カレンダー記載の決勝日（フリー走行は前日に行われる場合あり）", "sources": ["https://www.fiaformulae.com/en/calendar"], "status_note": "シーズン13（2026/27）全21戦。日程は公式カレンダー（2026年11月確認）。","events":[
+{"id":"r01","round":"第1戦","name":"メキシコシティE-Prix","venue":"エルマノス・ロドリゲス・サーキット","location":"メキシコ・メキシコシティ","start":"2027-01-15","end":"2027-01-16","tz":"America/Mexico_City","note":"","sessions":[{"id":"fp1","name":"フリー走行1","start":"2027-01-15T16:15","end":"2027-01-15T17:00"},{"id":"fp2","name":"フリー走行2","start":"2027-01-16T07:30","end":"2027-01-16T08:15"},{"id":"q","name":"予選","start":"2027-01-16T10:00","end":"2027-01-16T11:10"},{"id":"race","name":"決勝","start":"2027-01-16T15:05","end":"2027-01-16T16:00"}]},
+{"id":"r02","round":"第2戦","name":"オースティンE-Prix","venue":"サーキット・オブ・ジ・アメリカズ","location":"アメリカ・オースティン","start":"2027-02-06","end":"2027-02-06","tz":"America/Chicago","note":"","sessions":[]},
+{"id":"r03","round":"第3戦","name":"マイアミE-Prix","venue":"マイアミ・インターナショナル・オートドローム","location":"アメリカ・マイアミ","start":"2027-02-20","end":"2027-02-20","tz":"America/New_York","note":"","sessions":[]},
+{"id":"r04","round":"第4戦","name":"サンパウロE-Prix","venue":"アニェンビ・サンボードロモ","location":"ブラジル・サンパウロ","start":"2027-03-13","end":"2027-03-13","tz":"America/Sao_Paulo","note":"","sessions":[]},
+{"id":"r05","round":"第5戦","name":"三亜E-Prix","venue":"海棠湾サーキット","location":"中国・三亜","start":"2027-04-03","end":"2027-04-03","tz":"Asia/Shanghai","note":"","sessions":[]},
+{"id":"r06","round":"第6・7戦","name":"ジェッダE-Prix","venue":"ジェッダ・コーニッシュ・サーキット","location":"サウジアラビア・ジェッダ","start":"2027-04-16","end":"2027-04-17","tz":"Asia/Riyadh","note":"ダブルヘッダー（金・土）","sessions":[]},
+{"id":"r08","round":"第8・9戦","name":"モナコE-Prix","venue":"モンテカルロ市街地コース","location":"モナコ","start":"2027-05-01","end":"2027-05-02","tz":"Europe/Monaco","note":"ダブルヘッダー","sessions":[]},
+{"id":"r10","round":"第10・11戦","name":"ベルリンE-Prix","venue":"テンペルホーフ空港特設コース","location":"ドイツ・ベルリン","start":"2027-05-08","end":"2027-05-09","tz":"Europe/Berlin","note":"ダブルヘッダー","sessions":[]},
+{"id":"r12","round":"第12・13戦","name":"イギリスE-Prix","venue":"ブランズハッチ","location":"イギリス・ケント","start":"2027-05-29","end":"2027-05-30","tz":"Europe/London","note":"ダブルヘッダー","sessions":[]},
+{"id":"r14","round":"第14・15戦","name":"オランダE-Prix","venue":"ザントフォールト・サーキット","location":"オランダ・ザントフォールト","start":"2027-06-18","end":"2027-06-19","tz":"Europe/Amsterdam","note":"ダブルヘッダー（金・土）","sessions":[]},
+{"id":"r16","round":"第16・17戦","name":"マドリードE-Prix","venue":"ハラマ・サーキット","location":"スペイン・マドリード","start":"2027-06-26","end":"2027-06-27","tz":"Europe/Madrid","note":"ダブルヘッダー","sessions":[]},
+{"id":"r18","round":"第18・19戦","name":"上海E-Prix","venue":"上海インターナショナル・サーキット","location":"中国・上海","start":"2027-07-10","end":"2027-07-11","tz":"Asia/Shanghai","note":"ダブルヘッダー","sessions":[]},
+{"id":"r20","round":"第20・21戦","name":"東京E-Prix","venue":"東京市街地コース","location":"東京都","start":"2027-07-24","end":"2027-07-25","tz":"Asia/Tokyo","note":"最終戦・ナイトレースのダブルヘッダー","sessions":[]}
+]}

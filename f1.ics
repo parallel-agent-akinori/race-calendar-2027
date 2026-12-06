@@ -1,0 +1,408 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//race-calendar-2027//f1//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:F1 2027
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:f1-2027-r01@race-calendar-2027
+DTSTAMP:20261129T044425Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:🟥 F1 第1戦 バーレーンGP
+LOCATION:バーレーン・インターナショナル・サーキット（
+ バーレーン・サヒール）
+DESCRIPTION:会場: バーレーン・インターナショナル・サー
+ キット（バーレーン・サヒール）\n備考: スプリント開
+ 催\nセッション時刻は未発表です。発表され次第、時刻
+ 入りの予定に置き換わります。\n日程の範囲: 主催者発
+ 表の開催日程（金〜日。ラスベガスは木〜土）\n状況: 
+ 全24戦の日程は2026年9月16日発表。セッション開始時刻
+ は未発表。\n出典: https://www.formula1.com/en/racing/2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r02@race-calendar-2027
+DTSTAMP:20261129T044425Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:🟥 F1 第2戦 サウジアラビアGP
+LOCATION:ジェッダ・コーニッシュ・サーキット（サウジア
+ ラビア・ジェッダ）
+DESCRIPTION:会場: ジェッダ・コーニッシュ・サーキット（
+ サウジアラビア・ジェッダ）\nセッション時刻は未発表
+ です。発表され次第、時刻入りの予定に置き換わりま
+ す。\n日程の範囲: 主催者発表の開催日程（金〜日。ラ
+ スベガスは木〜土）\n状況: 全24戦の日程は2026年9月16日
+ 発表。セッション開始時刻は未発表。\n出典: https://www.f
+ ormula1.com/en/racing/2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r03@race-calendar-2027
+DTSTAMP:20261129T044425Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:🟥 F1 第3戦 オーストラリアGP
+LOCATION:アルバート・パーク・サーキット（オーストラリ
+ ア・メルボルン）
+DESCRIPTION:会場: アルバート・パーク・サーキット（オー
+ ストラリア・メルボルン）\n備考: スプリント開催\nセ
+ ッション時刻は未発表です。発表され次第、時刻入り
+ の予定に置き換わります。\n日程の範囲: 主催者発表の
+ 開催日程（金〜日。ラスベガスは木〜土）\n状況: 全24
+ 戦の日程は2026年9月16日発表。セッション開始時刻は未
+ 発表。\n出典: https://www.formula1.com/en/racing/2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r04@race-calendar-2027
+DTSTAMP:20261129T044425Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270412
+SUMMARY:🟥 F1 第4戦 日本GP
+LOCATION:鈴鹿サーキット（三重県鈴鹿市）
+DESCRIPTION:会場: 鈴鹿サーキット（三重県鈴鹿市）\n備考: 
+ スプリント開催\nセッション時刻は未発表です。発表さ
+ れ次第、時刻入りの予定に置き換わります。\n日程の範
+ 囲: 主催者発表の開催日程（金〜日。ラスベガスは木〜
+ 土）\n状況: 全24戦の日程は2026年9月16日発表。セッショ
+ ン開始時刻は未発表。\n出典: https://www.formula1.com/en/racing
+ /2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r05@race-calendar-2027
+DTSTAMP:20261129T044425Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270419
+SUMMARY:🟥 F1 第5戦 中国GP
+LOCATION:上海インターナショナル・サーキット（中国・上
+ 海）
+DESCRIPTION:会場: 上海インターナショナル・サーキット（
+ 中国・上海）\nセッション時刻は未発表です。発表され
+ 次第、時刻入りの予定に置き換わります。\n日程の範囲
+ : 主催者発表の開催日程（金〜日。ラスベガスは木〜土
+ ）\n状況: 全24戦の日程は2026年9月16日発表。セッション
+ 開始時刻は未発表。\n出典: https://www.formula1.com/en/racing/20
+ 27
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r06@race-calendar-2027
+DTSTAMP:20261129T044425Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270503
+SUMMARY:🟥 F1 第6戦 マイアミGP
+LOCATION:マイアミ・インターナショナル・オートドローム
+ （アメリカ・マイアミ）
+DESCRIPTION:会場: マイアミ・インターナショナル・オート
+ ドローム（アメリカ・マイアミ）\nセッション時刻は未
+ 発表です。発表され次第、時刻入りの予定に置き換わ
+ ります。\n日程の範囲: 主催者発表の開催日程（金〜日
+ 。ラスベガスは木〜土）\n状況: 全24戦の日程は2026年9月
+ 16日発表。セッション開始時刻は未発表。\n出典: https://
+ www.formula1.com/en/racing/2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r07@race-calendar-2027
+DTSTAMP:20261129T044425Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270524
+SUMMARY:🟥 F1 第7戦 カナダGP
+LOCATION:ジル・ヴィルヌーヴ・サーキット（カナダ・モン
+ トリオール）
+DESCRIPTION:会場: ジル・ヴィルヌーヴ・サーキット（カナ
+ ダ・モントリオール）\n備考: スプリント開催\nセッシ
+ ョン時刻は未発表です。発表され次第、時刻入りの予
+ 定に置き換わります。\n日程の範囲: 主催者発表の開催
+ 日程（金〜日。ラスベガスは木〜土）\n状況: 全24戦の
+ 日程は2026年9月16日発表。セッション開始時刻は未発表
+ 。\n出典: https://www.formula1.com/en/racing/2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r08@race-calendar-2027
+DTSTAMP:20261129T044425Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270607
+SUMMARY:🟥 F1 第8戦 モナコGP
+LOCATION:モンテカルロ市街地コース（モナコ）
+DESCRIPTION:会場: モンテカルロ市街地コース（モナコ）\n
+ 備考: スプリント開催\nセッション時刻は未発表です。
+ 発表され次第、時刻入りの予定に置き換わります。\n日
+ 程の範囲: 主催者発表の開催日程（金〜日。ラスベガス
+ は木〜土）\n状況: 全24戦の日程は2026年9月16日発表。セ
+ ッション開始時刻は未発表。\n出典: https://www.formula1.com/
+ en/racing/2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r09@race-calendar-2027
+DTSTAMP:20261129T044425Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270621
+SUMMARY:🟥 F1 第9戦 ポルトガルGP
+LOCATION:アルガルベ・インターナショナル・サーキット（
+ ポルトガル・ポルティマオ）
+DESCRIPTION:会場: アルガルベ・インターナショナル・サー
+ キット（ポルトガル・ポルティマオ）\nセッション時刻
+ は未発表です。発表され次第、時刻入りの予定に置き
+ 換わります。\n日程の範囲: 主催者発表の開催日程（金
+ 〜日。ラスベガスは木〜土）\n状況: 全24戦の日程は2026
+ 年9月16日発表。セッション開始時刻は未発表。\n出典: h
+ ttps://www.formula1.com/en/racing/2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r10@race-calendar-2027
+DTSTAMP:20261129T044425Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270705
+SUMMARY:🟥 F1 第10戦 イギリスGP
+LOCATION:シルバーストン・サーキット（イギリス・シルバ
+ ーストン）
+DESCRIPTION:会場: シルバーストン・サーキット（イギリス
+ ・シルバーストン）\n備考: スプリント開催\nセッショ
+ ン時刻は未発表です。発表され次第、時刻入りの予定
+ に置き換わります。\n日程の範囲: 主催者発表の開催日
+ 程（金〜日。ラスベガスは木〜土）\n状況: 全24戦の日
+ 程は2026年9月16日発表。セッション開始時刻は未発表。\
+ n出典: https://www.formula1.com/en/racing/2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r11@race-calendar-2027
+DTSTAMP:20261129T044425Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270712
+SUMMARY:🟥 F1 第11戦 オーストリアGP
+LOCATION:レッドブル・リンク（オーストリア・シュピール
+ ベルク）
+DESCRIPTION:会場: レッドブル・リンク（オーストリア・シ
+ ュピールベルク）\nセッション時刻は未発表です。発表
+ され次第、時刻入りの予定に置き換わります。\n日程の
+ 範囲: 主催者発表の開催日程（金〜日。ラスベガスは木
+ 〜土）\n状況: 全24戦の日程は2026年9月16日発表。セッシ
+ ョン開始時刻は未発表。\n出典: https://www.formula1.com/en/rac
+ ing/2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r12@race-calendar-2027
+DTSTAMP:20261129T044425Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270726
+SUMMARY:🟥 F1 第12戦 ベルギーGP
+LOCATION:スパ・フランコルシャン（ベルギー・スパ）
+DESCRIPTION:会場: スパ・フランコルシャン（ベルギー・ス
+ パ）\nセッション時刻は未発表です。発表され次第、時
+ 刻入りの予定に置き換わります。\n日程の範囲: 主催者
+ 発表の開催日程（金〜日。ラスベガスは木〜土）\n状況
+ : 全24戦の日程は2026年9月16日発表。セッション開始時刻
+ は未発表。\n出典: https://www.formula1.com/en/racing/2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r13@race-calendar-2027
+DTSTAMP:20261129T044425Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270802
+SUMMARY:🟥 F1 第13戦 ハンガリーGP
+LOCATION:ハンガロリンク（ハンガリー・ブダペスト近郊）
+DESCRIPTION:会場: ハンガロリンク（ハンガリー・ブダペス
+ ト近郊）\nセッション時刻は未発表です。発表され次第
+ 、時刻入りの予定に置き換わります。\n日程の範囲: 主
+ 催者発表の開催日程（金〜日。ラスベガスは木〜土）\n
+ 状況: 全24戦の日程は2026年9月16日発表。セッション開始
+ 時刻は未発表。\n出典: https://www.formula1.com/en/racing/2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r14@race-calendar-2027
+DTSTAMP:20261129T044425Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270906
+SUMMARY:🟥 F1 第14戦 イタリアGP
+LOCATION:モンツァ・サーキット（イタリア・モンツァ）
+DESCRIPTION:会場: モンツァ・サーキット（イタリア・モン
+ ツァ）\n備考: スプリント開催\nセッション時刻は未発
+ 表です。発表され次第、時刻入りの予定に置き換わり
+ ます。\n日程の範囲: 主催者発表の開催日程（金〜日。
+ ラスベガスは木〜土）\n状況: 全24戦の日程は2026年9月16
+ 日発表。セッション開始時刻は未発表。\n出典: https://ww
+ w.formula1.com/en/racing/2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r15@race-calendar-2027
+DTSTAMP:20261129T044425Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+SUMMARY:🟥 F1 第15戦 スペインGP
+LOCATION:マドリード（マドリング）（スペイン・マドリー
+ ド）
+DESCRIPTION:会場: マドリード（マドリング）（スペイン・
+ マドリード）\nセッション時刻は未発表です。発表され
+ 次第、時刻入りの予定に置き換わります。\n日程の範囲
+ : 主催者発表の開催日程（金〜日。ラスベガスは木〜土
+ ）\n状況: 全24戦の日程は2026年9月16日発表。セッション
+ 開始時刻は未発表。\n出典: https://www.formula1.com/en/racing/20
+ 27
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r16@race-calendar-2027
+DTSTAMP:20261129T044425Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270927
+SUMMARY:🟥 F1 第16戦 アゼルバイジャンGP
+LOCATION:バクー市街地コース（アゼルバイジャン・バクー
+ ）
+DESCRIPTION:会場: バクー市街地コース（アゼルバイジャン
+ ・バクー）\nセッション時刻は未発表です。発表され次
+ 第、時刻入りの予定に置き換わります。\n日程の範囲: 
+ 主催者発表の開催日程（金〜日。ラスベガスは木〜土
+ ）\n状況: 全24戦の日程は2026年9月16日発表。セッション
+ 開始時刻は未発表。\n出典: https://www.formula1.com/en/racing/20
+ 27
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r17@race-calendar-2027
+DTSTAMP:20261129T044425Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271004
+SUMMARY:🟥 F1 第17戦 トルコGP
+LOCATION:イスタンブール・パーク（トルコ・イスタンブー
+ ル）
+DESCRIPTION:会場: イスタンブール・パーク（トルコ・イス
+ タンブール）\nセッション時刻は未発表です。発表され
+ 次第、時刻入りの予定に置き換わります。\n日程の範囲
+ : 主催者発表の開催日程（金〜日。ラスベガスは木〜土
+ ）\n状況: 全24戦の日程は2026年9月16日発表。セッション
+ 開始時刻は未発表。\n出典: https://www.formula1.com/en/racing/20
+ 27
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r18@race-calendar-2027
+DTSTAMP:20261129T044425Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271011
+SUMMARY:🟥 F1 第18戦 シンガポールGP
+LOCATION:マリーナベイ市街地コース（シンガポール）
+DESCRIPTION:会場: マリーナベイ市街地コース（シンガポー
+ ル）\nセッション時刻は未発表です。発表され次第、時
+ 刻入りの予定に置き換わります。\n日程の範囲: 主催者
+ 発表の開催日程（金〜日。ラスベガスは木〜土）\n状況
+ : 全24戦の日程は2026年9月16日発表。セッション開始時刻
+ は未発表。\n出典: https://www.formula1.com/en/racing/2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r19@race-calendar-2027
+DTSTAMP:20261129T044425Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271025
+SUMMARY:🟥 F1 第19戦 アメリカGP
+LOCATION:サーキット・オブ・ジ・アメリカズ（アメリカ・
+ オースティン）
+DESCRIPTION:会場: サーキット・オブ・ジ・アメリカズ（ア
+ メリカ・オースティン）\nセッション時刻は未発表です
+ 。発表され次第、時刻入りの予定に置き換わります。\n
+ 日程の範囲: 主催者発表の開催日程（金〜日。ラスベガ
+ スは木〜土）\n状況: 全24戦の日程は2026年9月16日発表。
+ セッション開始時刻は未発表。\n出典: https://www.formula1.c
+ om/en/racing/2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r20@race-calendar-2027
+DTSTAMP:20261129T044425Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271101
+SUMMARY:🟥 F1 第20戦 メキシコシティGP
+LOCATION:エルマノス・ロドリゲス・サーキット（メキシコ
+ ・メキシコシティ）
+DESCRIPTION:会場: エルマノス・ロドリゲス・サーキット（
+ メキシコ・メキシコシティ）\nセッション時刻は未発表
+ です。発表され次第、時刻入りの予定に置き換わりま
+ す。\n日程の範囲: 主催者発表の開催日程（金〜日。ラ
+ スベガスは木〜土）\n状況: 全24戦の日程は2026年9月16日
+ 発表。セッション開始時刻は未発表。\n出典: https://www.f
+ ormula1.com/en/racing/2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r21@race-calendar-2027
+DTSTAMP:20261129T044425Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271108
+SUMMARY:🟥 F1 第21戦 サンパウロGP
+LOCATION:インテルラゴス・サーキット（ブラジル・サンパ
+ ウロ）
+DESCRIPTION:会場: インテルラゴス・サーキット（ブラジル
+ ・サンパウロ）\n備考: スプリント開催\nセッション時
+ 刻は未発表です。発表され次第、時刻入りの予定に置
+ き換わります。\n日程の範囲: 主催者発表の開催日程（
+ 金〜日。ラスベガスは木〜土）\n状況: 全24戦の日程は20
+ 26年9月16日発表。セッション開始時刻は未発表。\n出典:
+  https://www.formula1.com/en/racing/2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r22@race-calendar-2027
+DTSTAMP:20261129T044425Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271121
+SUMMARY:🟥 F1 第22戦 ラスベガスGP
+LOCATION:ラスベガス市街地コース（アメリカ・ラスベガス
+ ）
+DESCRIPTION:会場: ラスベガス市街地コース（アメリカ・ラ
+ スベガス）\n備考: 土曜決勝\nセッション時刻は未発表
+ です。発表され次第、時刻入りの予定に置き換わりま
+ す。\n日程の範囲: 主催者発表の開催日程（金〜日。ラ
+ スベガスは木〜土）\n状況: 全24戦の日程は2026年9月16日
+ 発表。セッション開始時刻は未発表。\n出典: https://www.f
+ ormula1.com/en/racing/2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r23@race-calendar-2027
+DTSTAMP:20261129T044425Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271206
+SUMMARY:🟥 F1 第23戦 カタールGP
+LOCATION:ルサイル・インターナショナル・サーキット（カ
+ タール・ルサイル）
+DESCRIPTION:会場: ルサイル・インターナショナル・サーキ
+ ット（カタール・ルサイル）\n備考: スプリント開催\n
+ セッション時刻は未発表です。発表され次第、時刻入
+ りの予定に置き換わります。\n日程の範囲: 主催者発表
+ の開催日程（金〜日。ラスベガスは木〜土）\n状況: 全2
+ 4戦の日程は2026年9月16日発表。セッション開始時刻は未
+ 発表。\n出典: https://www.formula1.com/en/racing/2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r24@race-calendar-2027
+DTSTAMP:20261129T044425Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271213
+SUMMARY:🟥 F1 第24戦 アブダビGP
+LOCATION:ヤス・マリーナ・サーキット（UAE・アブダビ）
+DESCRIPTION:会場: ヤス・マリーナ・サーキット（UAE・アブ
+ ダビ）\n備考: スプリント開催\nセッション時刻は未発
+ 表です。発表され次第、時刻入りの予定に置き換わり
+ ます。\n日程の範囲: 主催者発表の開催日程（金〜日。
+ ラスベガスは木〜土）\n状況: 全24戦の日程は2026年9月16
+ 日発表。セッション開始時刻は未発表。\n出典: https://ww
+ w.formula1.com/en/racing/2027
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

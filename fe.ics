@@ -1,0 +1,267 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//race-calendar-2027//fe//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Formula E 2027（シーズン13）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:fe-2027-r01-fp1@race-calendar-2027
+DTSTAMP:20261129T154306Z
+DTSTART:20270115T221500Z
+DTEND:20270115T230000Z
+SUMMARY:🟩 FE 第1戦 メキシコシティE-Prix｜フリー走行1
+LOCATION:エルマノス・ロドリゲス・サーキット（メキシコ
+ ・メキシコシティ）
+DESCRIPTION:会場: エルマノス・ロドリゲス・サーキット（
+ メキシコ・メキシコシティ）\n時刻: 主催者発表のセッ
+ ション時刻（現地時刻をUTCに換算）\n出典: https://www.fiaf
+ ormulae.com/en/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe-2027-r01-fp2@race-calendar-2027
+DTSTAMP:20261129T154306Z
+DTSTART:20270116T133000Z
+DTEND:20270116T141500Z
+SUMMARY:🟩 FE 第1戦 メキシコシティE-Prix｜フリー走行2
+LOCATION:エルマノス・ロドリゲス・サーキット（メキシコ
+ ・メキシコシティ）
+DESCRIPTION:会場: エルマノス・ロドリゲス・サーキット（
+ メキシコ・メキシコシティ）\n時刻: 主催者発表のセッ
+ ション時刻（現地時刻をUTCに換算）\n出典: https://www.fiaf
+ ormulae.com/en/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe-2027-r01-q@race-calendar-2027
+DTSTAMP:20261129T154306Z
+DTSTART:20270116T160000Z
+DTEND:20270116T171000Z
+SUMMARY:🟩 FE 第1戦 メキシコシティE-Prix｜予選
+LOCATION:エルマノス・ロドリゲス・サーキット（メキシコ
+ ・メキシコシティ）
+DESCRIPTION:会場: エルマノス・ロドリゲス・サーキット（
+ メキシコ・メキシコシティ）\n時刻: 主催者発表のセッ
+ ション時刻（現地時刻をUTCに換算）\n出典: https://www.fiaf
+ ormulae.com/en/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe-2027-r01-race@race-calendar-2027
+DTSTAMP:20261129T154306Z
+DTSTART:20270116T210500Z
+DTEND:20270116T220000Z
+SUMMARY:🟩 FE 第1戦 メキシコシティE-Prix｜決勝
+LOCATION:エルマノス・ロドリゲス・サーキット（メキシコ
+ ・メキシコシティ）
+DESCRIPTION:会場: エルマノス・ロドリゲス・サーキット（
+ メキシコ・メキシコシティ）\n時刻: 主催者発表のセッ
+ ション時刻（現地時刻をUTCに換算）\n出典: https://www.fiaf
+ ormulae.com/en/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe-2027-r02@race-calendar-2027
+DTSTAMP:20261129T154306Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:🟩 FE 第2戦 オースティンE-Prix
+LOCATION:サーキット・オブ・ジ・アメリカズ（アメリカ・
+ オースティン）
+DESCRIPTION:会場: サーキット・オブ・ジ・アメリカズ（ア
+ メリカ・オースティン）\nセッション時刻は未発表です
+ 。発表され次第、時刻入りの予定に置き換わります。\n
+ 日程の範囲: 公式カレンダー記載の決勝日（フリー走行
+ は前日に行われる場合あり）\n状況: シーズン13（2026/27
+ ）全21戦。日程は公式カレンダー（2026年11月確認）。\n
+ 出典: https://www.fiaformulae.com/en/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe-2027-r03@race-calendar-2027
+DTSTAMP:20261129T154306Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:🟩 FE 第3戦 マイアミE-Prix
+LOCATION:マイアミ・インターナショナル・オートドローム
+ （アメリカ・マイアミ）
+DESCRIPTION:会場: マイアミ・インターナショナル・オート
+ ドローム（アメリカ・マイアミ）\nセッション時刻は未
+ 発表です。発表され次第、時刻入りの予定に置き換わ
+ ります。\n日程の範囲: 公式カレンダー記載の決勝日（
+ フリー走行は前日に行われる場合あり）\n状況: シーズ
+ ン13（2026/27）全21戦。日程は公式カレンダー（2026年11月
+ 確認）。\n出典: https://www.fiaformulae.com/en/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe-2027-r04@race-calendar-2027
+DTSTAMP:20261129T154306Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:🟩 FE 第4戦 サンパウロE-Prix
+LOCATION:アニェンビ・サンボードロモ（ブラジル・サンパ
+ ウロ）
+DESCRIPTION:会場: アニェンビ・サンボードロモ（ブラジル
+ ・サンパウロ）\nセッション時刻は未発表です。発表さ
+ れ次第、時刻入りの予定に置き換わります。\n日程の範
+ 囲: 公式カレンダー記載の決勝日（フリー走行は前日に
+ 行われる場合あり）\n状況: シーズン13（2026/27）全21戦
+ 。日程は公式カレンダー（2026年11月確認）。\n出典: http
+ s://www.fiaformulae.com/en/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe-2027-r05@race-calendar-2027
+DTSTAMP:20261129T154306Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:🟩 FE 第5戦 三亜E-Prix
+LOCATION:海棠湾サーキット（中国・三亜）
+DESCRIPTION:会場: 海棠湾サーキット（中国・三亜）\nセッ
+ ション時刻は未発表です。発表され次第、時刻入りの
+ 予定に置き換わります。\n日程の範囲: 公式カレンダー
+ 記載の決勝日（フリー走行は前日に行われる場合あり
+ ）\n状況: シーズン13（2026/27）全21戦。日程は公式カレ
+ ンダー（2026年11月確認）。\n出典: https://www.fiaformulae.com/
+ en/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe-2027-r06@race-calendar-2027
+DTSTAMP:20261129T154306Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270418
+SUMMARY:🟩 FE 第6・7戦 ジェッダE-Prix
+LOCATION:ジェッダ・コーニッシュ・サーキット（サウジア
+ ラビア・ジェッダ）
+DESCRIPTION:会場: ジェッダ・コーニッシュ・サーキット（
+ サウジアラビア・ジェッダ）\n備考: ダブルヘッダー（
+ 金・土）\nセッション時刻は未発表です。発表され次第
+ 、時刻入りの予定に置き換わります。\n日程の範囲: 公
+ 式カレンダー記載の決勝日（フリー走行は前日に行わ
+ れる場合あり）\n状況: シーズン13（2026/27）全21戦。日
+ 程は公式カレンダー（2026年11月確認）。\n出典: https://ww
+ w.fiaformulae.com/en/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe-2027-r08@race-calendar-2027
+DTSTAMP:20261129T154306Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270503
+SUMMARY:🟩 FE 第8・9戦 モナコE-Prix
+LOCATION:モンテカルロ市街地コース（モナコ）
+DESCRIPTION:会場: モンテカルロ市街地コース（モナコ）\n
+ 備考: ダブルヘッダー\nセッション時刻は未発表です。
+ 発表され次第、時刻入りの予定に置き換わります。\n日
+ 程の範囲: 公式カレンダー記載の決勝日（フリー走行は
+ 前日に行われる場合あり）\n状況: シーズン13（2026/27）
+ 全21戦。日程は公式カレンダー（2026年11月確認）。\n出
+ 典: https://www.fiaformulae.com/en/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe-2027-r10@race-calendar-2027
+DTSTAMP:20261129T154306Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270510
+SUMMARY:🟩 FE 第10・11戦 ベルリンE-Prix
+LOCATION:テンペルホーフ空港特設コース（ドイツ・ベルリ
+ ン）
+DESCRIPTION:会場: テンペルホーフ空港特設コース（ドイツ
+ ・ベルリン）\n備考: ダブルヘッダー\nセッション時刻
+ は未発表です。発表され次第、時刻入りの予定に置き
+ 換わります。\n日程の範囲: 公式カレンダー記載の決勝
+ 日（フリー走行は前日に行われる場合あり）\n状況: シ
+ ーズン13（2026/27）全21戦。日程は公式カレンダー（2026
+ 年11月確認）。\n出典: https://www.fiaformulae.com/en/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe-2027-r12@race-calendar-2027
+DTSTAMP:20261129T154306Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270531
+SUMMARY:🟩 FE 第12・13戦 イギリスE-Prix
+LOCATION:ブランズハッチ（イギリス・ケント）
+DESCRIPTION:会場: ブランズハッチ（イギリス・ケント）\n
+ 備考: ダブルヘッダー\nセッション時刻は未発表です。
+ 発表され次第、時刻入りの予定に置き換わります。\n日
+ 程の範囲: 公式カレンダー記載の決勝日（フリー走行は
+ 前日に行われる場合あり）\n状況: シーズン13（2026/27）
+ 全21戦。日程は公式カレンダー（2026年11月確認）。\n出
+ 典: https://www.fiaformulae.com/en/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe-2027-r14@race-calendar-2027
+DTSTAMP:20261129T154306Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270620
+SUMMARY:🟩 FE 第14・15戦 オランダE-Prix
+LOCATION:ザントフォールト・サーキット（オランダ・ザン
+ トフォールト）
+DESCRIPTION:会場: ザントフォールト・サーキット（オラン
+ ダ・ザントフォールト）\n備考: ダブルヘッダー（金・
+ 土）\nセッション時刻は未発表です。発表され次第、時
+ 刻入りの予定に置き換わります。\n日程の範囲: 公式カ
+ レンダー記載の決勝日（フリー走行は前日に行われる
+ 場合あり）\n状況: シーズン13（2026/27）全21戦。日程は
+ 公式カレンダー（2026年11月確認）。\n出典: https://www.fiaf
+ ormulae.com/en/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe-2027-r16@race-calendar-2027
+DTSTAMP:20261129T154306Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270628
+SUMMARY:🟩 FE 第16・17戦 マドリードE-Prix
+LOCATION:ハラマ・サーキット（スペイン・マドリード）
+DESCRIPTION:会場: ハラマ・サーキット（スペイン・マドリ
+ ード）\n備考: ダブルヘッダー\nセッション時刻は未発
+ 表です。発表され次第、時刻入りの予定に置き換わり
+ ます。\n日程の範囲: 公式カレンダー記載の決勝日（フ
+ リー走行は前日に行われる場合あり）\n状況: シーズン1
+ 3（2026/27）全21戦。日程は公式カレンダー（2026年11月確
+ 認）。\n出典: https://www.fiaformulae.com/en/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe-2027-r18@race-calendar-2027
+DTSTAMP:20261129T154306Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270712
+SUMMARY:🟩 FE 第18・19戦 上海E-Prix
+LOCATION:上海インターナショナル・サーキット（中国・上
+ 海）
+DESCRIPTION:会場: 上海インターナショナル・サーキット（
+ 中国・上海）\n備考: ダブルヘッダー\nセッション時刻
+ は未発表です。発表され次第、時刻入りの予定に置き
+ 換わります。\n日程の範囲: 公式カレンダー記載の決勝
+ 日（フリー走行は前日に行われる場合あり）\n状況: シ
+ ーズン13（2026/27）全21戦。日程は公式カレンダー（2026
+ 年11月確認）。\n出典: https://www.fiaformulae.com/en/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe-2027-r20@race-calendar-2027
+DTSTAMP:20261129T154306Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270726
+SUMMARY:🟩 FE 第20・21戦 東京E-Prix
+LOCATION:東京市街地コース（東京都）
+DESCRIPTION:会場: 東京市街地コース（東京都）\n備考: 最終
+ 戦・ナイトレースのダブルヘッダー\nセッション時刻は
+ 未発表です。発表され次第、時刻入りの予定に置き換
+ わります。\n日程の範囲: 公式カレンダー記載の決勝日
+ （フリー走行は前日に行われる場合あり）\n状況: シー
+ ズン13（2026/27）全21戦。日程は公式カレンダー（2026年11
+ 月確認）。\n出典: https://www.fiaformulae.com/en/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

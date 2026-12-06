@@ -1,0 +1,235 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//race-calendar-2027//wrc//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:WRC 2027
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:wrc-2027-monte-carlo@race-calendar-2027
+DTSTAMP:20261129T130139Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270125
+SUMMARY:⬛ WRC 第1戦 ラリー・モンテカルロ
+LOCATION:モナコ（モナコ/フランス）
+DESCRIPTION:会場: モナコ（モナコ/フランス）\n備考: 路面: 
+ ターマック(雪・氷)\nセッション時刻は未発表です。発
+ 表され次第、時刻入りの予定に置き換わります。\n日程
+ の範囲: 主催者発表の開催日程（木〜日）\n状況: 全15戦
+ の日程は2026年10月8日にFIAが確定。ステージ日程は未発
+ 表。\n出典: https://www.redbull.com/int-en/wrc-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-sweden@race-calendar-2027
+DTSTAMP:20261129T130139Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270222
+SUMMARY:⬛ WRC 第2戦 ラリー・スウェーデン
+LOCATION:ウメオ（スウェーデン）
+DESCRIPTION:会場: ウメオ（スウェーデン）\n備考: 路面: ス
+ ノー\nセッション時刻は未発表です。発表され次第、時
+ 刻入りの予定に置き換わります。\n日程の範囲: 主催者
+ 発表の開催日程（木〜日）\n状況: 全15戦の日程は2026年1
+ 0月8日にFIAが確定。ステージ日程は未発表。\n出典: https
+ ://www.redbull.com/int-en/wrc-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-kenya@race-calendar-2027
+DTSTAMP:20261129T130139Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:⬛ WRC 第3戦 サファリ・ラリー・ケニア
+LOCATION:ナイバシャ（ケニア）
+DESCRIPTION:会場: ナイバシャ（ケニア）\n備考: 路面: グラ
+ ベル\nセッション時刻は未発表です。発表され次第、時
+ 刻入りの予定に置き換わります。\n日程の範囲: 主催者
+ 発表の開催日程（木〜日）\n状況: 全15戦の日程は2026年1
+ 0月8日にFIAが確定。ステージ日程は未発表。\n出典: https
+ ://www.redbull.com/int-en/wrc-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-croatia@race-calendar-2027
+DTSTAMP:20261129T130139Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+SUMMARY:⬛ WRC 第4戦 クロアチア・ラリー
+LOCATION:リエカ（クロアチア）
+DESCRIPTION:会場: リエカ（クロアチア）\n備考: 路面: ター
+ マック\nセッション時刻は未発表です。発表され次第、
+ 時刻入りの予定に置き換わります。\n日程の範囲: 主催
+ 者発表の開催日程（木〜日）\n状況: 全15戦の日程は2026
+ 年10月8日にFIAが確定。ステージ日程は未発表。\n出典: h
+ ttps://www.redbull.com/int-en/wrc-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-canarias@race-calendar-2027
+DTSTAMP:20261129T130139Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270510
+SUMMARY:⬛ WRC 第5戦 ラリー・イスラス・カナリアス
+LOCATION:ラス・パルマス（スペイン）
+DESCRIPTION:会場: ラス・パルマス（スペイン）\n備考: 路面
+ : ターマック\nセッション時刻は未発表です。発表され
+ 次第、時刻入りの予定に置き換わります。\n日程の範囲
+ : 主催者発表の開催日程（木〜日）\n状況: 全15戦の日程
+ は2026年10月8日にFIAが確定。ステージ日程は未発表。\n
+ 出典: https://www.redbull.com/int-en/wrc-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-japan@race-calendar-2027
+DTSTAMP:20261129T130139Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270607
+SUMMARY:⬛ WRC 第6戦 ラリー・ジャパン
+LOCATION:愛知県（日本）
+DESCRIPTION:会場: 愛知県（日本）\n備考: 路面: ターマック\
+ nセッション時刻は未発表です。発表され次第、時刻入
+ りの予定に置き換わります。\n日程の範囲: 主催者発表
+ の開催日程（木〜日）\n状況: 全15戦の日程は2026年10月8
+ 日にFIAが確定。ステージ日程は未発表。\n出典: https://ww
+ w.redbull.com/int-en/wrc-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-greece@race-calendar-2027
+DTSTAMP:20261129T130139Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270628
+SUMMARY:⬛ WRC 第7戦 アクロポリス・ラリー・ギリシャ
+LOCATION:ルートラキ（ギリシャ）
+DESCRIPTION:会場: ルートラキ（ギリシャ）\n備考: 路面: グ
+ ラベル\nセッション時刻は未発表です。発表され次第、
+ 時刻入りの予定に置き換わります。\n日程の範囲: 主催
+ 者発表の開催日程（木〜日）\n状況: 全15戦の日程は2026
+ 年10月8日にFIAが確定。ステージ日程は未発表。\n出典: h
+ ttps://www.redbull.com/int-en/wrc-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-italy@race-calendar-2027
+DTSTAMP:20261129T130139Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270712
+SUMMARY:⬛ WRC 第8戦 ラリー・イタリア
+LOCATION:ローマ（イタリア）
+DESCRIPTION:会場: ローマ（イタリア）\n備考: 路面: ターマ
+ ック\nセッション時刻は未発表です。発表され次第、時
+ 刻入りの予定に置き換わります。\n日程の範囲: 主催者
+ 発表の開催日程（木〜日）\n状況: 全15戦の日程は2026年1
+ 0月8日にFIAが確定。ステージ日程は未発表。\n出典: https
+ ://www.redbull.com/int-en/wrc-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-estonia@race-calendar-2027
+DTSTAMP:20261129T130139Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270726
+SUMMARY:⬛ WRC 第9戦 ラリー・エストニア
+LOCATION:タルトゥ（エストニア）
+DESCRIPTION:会場: タルトゥ（エストニア）\n備考: 路面: グ
+ ラベル\nセッション時刻は未発表です。発表され次第、
+ 時刻入りの予定に置き換わります。\n日程の範囲: 主催
+ 者発表の開催日程（木〜日）\n状況: 全15戦の日程は2026
+ 年10月8日にFIAが確定。ステージ日程は未発表。\n出典: h
+ ttps://www.redbull.com/int-en/wrc-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-finland@race-calendar-2027
+DTSTAMP:20261129T130139Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270802
+SUMMARY:⬛ WRC 第10戦 ラリー・フィンランド
+LOCATION:ユヴァスキュラ（フィンランド）
+DESCRIPTION:会場: ユヴァスキュラ（フィンランド）\n備考: 
+ 路面: グラベル\nセッション時刻は未発表です。発表さ
+ れ次第、時刻入りの予定に置き換わります。\n日程の範
+ 囲: 主催者発表の開催日程（木〜日）\n状況: 全15戦の日
+ 程は2026年10月8日にFIAが確定。ステージ日程は未発表。\
+ n出典: https://www.redbull.com/int-en/wrc-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-us@race-calendar-2027
+DTSTAMP:20261129T130139Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270830
+SUMMARY:⬛ WRC 第11戦 ラリー・US
+LOCATION:ノックスビル(テネシー州)（アメリカ）
+DESCRIPTION:会場: ノックスビル(テネシー州)（アメリカ）\n
+ 備考: 路面: グラベル\nセッション時刻は未発表です。
+ 発表され次第、時刻入りの予定に置き換わります。\n日
+ 程の範囲: 主催者発表の開催日程（木〜日）\n状況: 全15
+ 戦の日程は2026年10月8日にFIAが確定。ステージ日程は未
+ 発表。\n出典: https://www.redbull.com/int-en/wrc-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-scotland@race-calendar-2027
+DTSTAMP:20261129T130139Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271004
+SUMMARY:⬛ WRC 第12戦 ラリー・スコットランド
+LOCATION:アバディーン（イギリス）
+DESCRIPTION:会場: アバディーン（イギリス）\n備考: 路面: 
+ グラベル\nセッション時刻は未発表です。発表され次第
+ 、時刻入りの予定に置き換わります。\n日程の範囲: 主
+ 催者発表の開催日程（木〜日）\n状況: 全15戦の日程は20
+ 26年10月8日にFIAが確定。ステージ日程は未発表。\n出典:
+  https://www.redbull.com/int-en/wrc-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-paraguay@race-calendar-2027
+DTSTAMP:20261129T130139Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271025
+SUMMARY:⬛ WRC 第13戦 ラリー・デル・パラグアイ
+LOCATION:エンカルナシオン（パラグアイ）
+DESCRIPTION:会場: エンカルナシオン（パラグアイ）\n備考: 
+ 路面: グラベル\nセッション時刻は未発表です。発表さ
+ れ次第、時刻入りの予定に置き換わります。\n日程の範
+ 囲: 主催者発表の開催日程（木〜日）\n状況: 全15戦の日
+ 程は2026年10月8日にFIAが確定。ステージ日程は未発表。\
+ n出典: https://www.redbull.com/int-en/wrc-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-chile@race-calendar-2027
+DTSTAMP:20261129T130139Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271108
+SUMMARY:⬛ WRC 第14戦 ラリー・チリ・ビオビオ
+LOCATION:コンセプシオン（チリ）
+DESCRIPTION:会場: コンセプシオン（チリ）\n備考: 路面: グ
+ ラベル\nセッション時刻は未発表です。発表され次第、
+ 時刻入りの予定に置き換わります。\n日程の範囲: 主催
+ 者発表の開催日程（木〜日）\n状況: 全15戦の日程は2026
+ 年10月8日にFIAが確定。ステージ日程は未発表。\n出典: h
+ ttps://www.redbull.com/int-en/wrc-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-saudi@race-calendar-2027
+DTSTAMP:20261129T130139Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271129
+SUMMARY:⬛ WRC 第15戦 ラリー・サウジアラビア
+LOCATION:ジェッダ（サウジアラビア）
+DESCRIPTION:会場: ジェッダ（サウジアラビア）\n備考: 路面
+ : グラベル\nセッション時刻は未発表です。発表され次
+ 第、時刻入りの予定に置き換わります。\n日程の範囲: 
+ 主催者発表の開催日程（木〜日）\n状況: 全15戦の日程
+ は2026年10月8日にFIAが確定。ステージ日程は未発表。\n
+ 出典: https://www.redbull.com/int-en/wrc-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

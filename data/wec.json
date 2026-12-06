@@ -1,0 +1,12 @@
+{"key": "wec", "label": "WEC", "emoji": "🟧", "calname": "WEC 2027", "span_rule": "主催者発表の開催日程", "sources": ["https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598"], "status_note": "全9戦の日程は2026年6月12日発表。","events":[
+{"id":"prologue","round":"公式テスト","name":"プロローグ","venue":"ルサイル・インターナショナル・サーキット","location":"カタール・ルサイル","start":"2027-03-21","end":"2027-03-22","tz":"Asia/Qatar","note":"","sessions":[]},
+{"id":"r1","round":"第1戦","name":"カタール1812km","venue":"ルサイル・インターナショナル・サーキット","location":"カタール・ルサイル","start":"2027-03-25","end":"2027-03-27","tz":"Asia/Qatar","note":"","sessions":[]},
+{"id":"r2","round":"第2戦","name":"イモラ6時間","venue":"イモラ・サーキット","location":"イタリア・イモラ","start":"2027-04-09","end":"2027-04-11","tz":"Europe/Rome","note":"","sessions":[]},
+{"id":"r3","round":"第3戦","name":"シルバーストン6時間","venue":"シルバーストン・サーキット","location":"イギリス・シルバーストン","start":"2027-04-23","end":"2027-04-25","tz":"Europe/London","note":"","sessions":[]},
+{"id":"r4","round":"第4戦","name":"スパ・フランコルシャン6時間","venue":"スパ・フランコルシャン","location":"ベルギー・スパ","start":"2027-05-13","end":"2027-05-15","tz":"Europe/Brussels","note":"土曜決勝","sessions":[]},
+{"id":"r5","round":"第5戦","name":"ル・マン24時間","venue":"サルト・サーキット","location":"フランス・ル・マン","start":"2027-06-09","end":"2027-06-13","tz":"Europe/Paris","note":"決勝は6/12〜13","sessions":[]},
+{"id":"r6","round":"第6戦","name":"サンパウロ6時間","venue":"インテルラゴス・サーキット","location":"ブラジル・サンパウロ","start":"2027-07-09","end":"2027-07-11","tz":"America/Sao_Paulo","note":"","sessions":[]},
+{"id":"r7","round":"第7戦","name":"ローン・スター・ル・マン","venue":"サーキット・オブ・ジ・アメリカズ","location":"アメリカ・オースティン","start":"2027-09-10","end":"2027-09-12","tz":"America/Chicago","note":"","sessions":[]},
+{"id":"r8","round":"第8戦","name":"富士6時間","venue":"富士スピードウェイ","location":"静岡県小山町","start":"2027-09-24","end":"2027-09-26","tz":"Asia/Tokyo","note":"","sessions":[]},
+{"id":"r9","round":"第9戦","name":"バーレーン8時間","venue":"バーレーン・インターナショナル・サーキット","location":"バーレーン・サヒール","start":"2027-11-04","end":"2027-11-06","tz":"Asia/Bahrain","note":"最終戦・土曜決勝","sessions":[]}
+]}

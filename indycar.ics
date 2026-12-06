@@ -1,0 +1,287 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//race-calendar-2027//indycar//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IndyCar 2027
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:indycar-2027-r01@race-calendar-2027
+DTSTAMP:20261129T124028Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:🟫 IndyCar 第1戦 セントピーターズバーグGP
+LOCATION:セントピーターズバーグ市街地コース（アメリカ
+ ・フロリダ州）
+DESCRIPTION:会場: セントピーターズバーグ市街地コース（
+ アメリカ・フロリダ州）\nセッション時刻は未発表です
+ 。発表され次第、時刻入りの予定に置き換わります。\n
+ 日程の範囲: 主催者発表の決勝日のみ（走行日程は未発
+ 表）\n状況: 全17戦の決勝日は2026年10月23日発表。スター
+ ト時刻・放送時刻は未発表。\n出典: https://www.indycar.com/n
+ ews/2026/10/10-23-2027-schedule-phase-two
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-r02@race-calendar-2027
+DTSTAMP:20261129T124028Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:🟫 IndyCar 第2戦 フェニックス
+LOCATION:フェニックス・レースウェイ（アメリカ・アリゾ
+ ナ州）
+DESCRIPTION:会場: フェニックス・レースウェイ（アメリカ
+ ・アリゾナ州）\n備考: 土曜決勝・オーバル\nセッショ
+ ン時刻は未発表です。発表され次第、時刻入りの予定
+ に置き換わります。\n日程の範囲: 主催者発表の決勝日
+ のみ（走行日程は未発表）\n状況: 全17戦の決勝日は2026
+ 年10月23日発表。スタート時刻・放送時刻は未発表。\n
+ 出典: https://www.indycar.com/news/2026/10/10-23-2027-schedule-phase-two
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-r03@race-calendar-2027
+DTSTAMP:20261129T124028Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:🟫 IndyCar 第3戦 アーリントンGP
+LOCATION:アーリントン市街地コース（アメリカ・テキサス
+ 州）
+DESCRIPTION:会場: アーリントン市街地コース（アメリカ・
+ テキサス州）\nセッション時刻は未発表です。発表され
+ 次第、時刻入りの予定に置き換わります。\n日程の範囲
+ : 主催者発表の決勝日のみ（走行日程は未発表）\n状況:
+  全17戦の決勝日は2026年10月23日発表。スタート時刻・放
+ 送時刻は未発表。\n出典: https://www.indycar.com/news/2026/10/10-
+ 23-2027-schedule-phase-two
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-r04@race-calendar-2027
+DTSTAMP:20261129T124028Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:🟫 IndyCar 第4戦 バーバー
+LOCATION:バーバー・モータースポーツ・パーク（アメリカ
+ ・アラバマ州）
+DESCRIPTION:会場: バーバー・モータースポーツ・パーク（
+ アメリカ・アラバマ州）\nセッション時刻は未発表です
+ 。発表され次第、時刻入りの予定に置き換わります。\n
+ 日程の範囲: 主催者発表の決勝日のみ（走行日程は未発
+ 表）\n状況: 全17戦の決勝日は2026年10月23日発表。スター
+ ト時刻・放送時刻は未発表。\n出典: https://www.indycar.com/n
+ ews/2026/10/10-23-2027-schedule-phase-two
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-r05@race-calendar-2027
+DTSTAMP:20261129T124028Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:🟫 IndyCar 第5戦 ロングビーチGP
+LOCATION:ロングビーチ市街地コース（アメリカ・カリフォ
+ ルニア州）
+DESCRIPTION:会場: ロングビーチ市街地コース（アメリカ・
+ カリフォルニア州）\nセッション時刻は未発表です。発
+ 表され次第、時刻入りの予定に置き換わります。\n日程
+ の範囲: 主催者発表の決勝日のみ（走行日程は未発表）
+ \n状況: 全17戦の決勝日は2026年10月23日発表。スタート時
+ 刻・放送時刻は未発表。\n出典: https://www.indycar.com/news/20
+ 26/10/10-23-2027-schedule-phase-two
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-r06@race-calendar-2027
+DTSTAMP:20261129T124028Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:🟫 IndyCar 第6戦 インディアナポリスGP（ロードコ
+ ース）
+LOCATION:インディアナポリス・モーター・スピードウェイ
+ （アメリカ・インディアナ州）
+DESCRIPTION:会場: インディアナポリス・モーター・スピー
+ ドウェイ（アメリカ・インディアナ州）\n備考: 土曜決
+ 勝\nセッション時刻は未発表です。発表され次第、時刻
+ 入りの予定に置き換わります。\n日程の範囲: 主催者発
+ 表の決勝日のみ（走行日程は未発表）\n状況: 全17戦の
+ 決勝日は2026年10月23日発表。スタート時刻・放送時刻は
+ 未発表。\n出典: https://www.indycar.com/news/2026/10/10-23-2027-sche
+ dule-phase-two
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-r07@race-calendar-2027
+DTSTAMP:20261129T124028Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:🟫 IndyCar 第7戦 第111回インディ500
+LOCATION:インディアナポリス・モーター・スピードウェイ
+ （アメリカ・インディアナ州）
+DESCRIPTION:会場: インディアナポリス・モーター・スピー
+ ドウェイ（アメリカ・インディアナ州）\n備考: 練習走
+ 行・予選は前週までに実施（日程未発表）\nセッション
+ 時刻は未発表です。発表され次第、時刻入りの予定に
+ 置き換わります。\n日程の範囲: 主催者発表の決勝日の
+ み（走行日程は未発表）\n状況: 全17戦の決勝日は2026年1
+ 0月23日発表。スタート時刻・放送時刻は未発表。\n出典
+ : https://www.indycar.com/news/2026/10/10-23-2027-schedule-phase-two
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-r08@race-calendar-2027
+DTSTAMP:20261129T124028Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:🟫 IndyCar 第8戦 デトロイトGP
+LOCATION:デトロイト市街地コース（アメリカ・ミシガン州
+ ）
+DESCRIPTION:会場: デトロイト市街地コース（アメリカ・ミ
+ シガン州）\nセッション時刻は未発表です。発表され次
+ 第、時刻入りの予定に置き換わります。\n日程の範囲: 
+ 主催者発表の決勝日のみ（走行日程は未発表）\n状況: 
+ 全17戦の決勝日は2026年10月23日発表。スタート時刻・放
+ 送時刻は未発表。\n出典: https://www.indycar.com/news/2026/10/10-
+ 23-2027-schedule-phase-two
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-r09@race-calendar-2027
+DTSTAMP:20261129T124028Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:🟫 IndyCar 第9戦 WWTレースウェイ
+LOCATION:ワールド・ワイド・テクノロジー・レースウェイ
+ （アメリカ・イリノイ州）
+DESCRIPTION:会場: ワールド・ワイド・テクノロジー・レー
+ スウェイ（アメリカ・イリノイ州）\n備考: オーバル\n
+ セッション時刻は未発表です。発表され次第、時刻入
+ りの予定に置き換わります。\n日程の範囲: 主催者発表
+ の決勝日のみ（走行日程は未発表）\n状況: 全17戦の決
+ 勝日は2026年10月23日発表。スタート時刻・放送時刻は未
+ 発表。\n出典: https://www.indycar.com/news/2026/10/10-23-2027-schedul
+ e-phase-two
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-r10@race-calendar-2027
+DTSTAMP:20261129T124028Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:🟫 IndyCar 第10戦 ロード・アメリカ
+LOCATION:ロード・アメリカ（アメリカ・ウィスコンシン州
+ ）
+DESCRIPTION:会場: ロード・アメリカ（アメリカ・ウィスコ
+ ンシン州）\nセッション時刻は未発表です。発表され次
+ 第、時刻入りの予定に置き換わります。\n日程の範囲: 
+ 主催者発表の決勝日のみ（走行日程は未発表）\n状況: 
+ 全17戦の決勝日は2026年10月23日発表。スタート時刻・放
+ 送時刻は未発表。\n出典: https://www.indycar.com/news/2026/10/10-
+ 23-2027-schedule-phase-two
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-r11@race-calendar-2027
+DTSTAMP:20261129T124028Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:🟫 IndyCar 第11戦 ミッドオハイオ
+LOCATION:ミッドオハイオ・スポーツカー・コース（アメリ
+ カ・オハイオ州）
+DESCRIPTION:会場: ミッドオハイオ・スポーツカー・コース
+ （アメリカ・オハイオ州）\nセッション時刻は未発表で
+ す。発表され次第、時刻入りの予定に置き換わります
+ 。\n日程の範囲: 主催者発表の決勝日のみ（走行日程は
+ 未発表）\n状況: 全17戦の決勝日は2026年10月23日発表。ス
+ タート時刻・放送時刻は未発表。\n出典: https://www.indycar
+ .com/news/2026/10/10-23-2027-schedule-phase-two
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-r12@race-calendar-2027
+DTSTAMP:20261129T124028Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:🟫 IndyCar 第12戦 バルセロナGP
+LOCATION:カタロニア・サーキット（スペイン・バルセロナ
+ ）
+DESCRIPTION:会場: カタロニア・サーキット（スペイン・バ
+ ルセロナ）\n備考: 初開催\nセッション時刻は未発表で
+ す。発表され次第、時刻入りの予定に置き換わります
+ 。\n日程の範囲: 主催者発表の決勝日のみ（走行日程は
+ 未発表）\n状況: 全17戦の決勝日は2026年10月23日発表。ス
+ タート時刻・放送時刻は未発表。\n出典: https://www.indycar
+ .com/news/2026/10/10-23-2027-schedule-phase-two
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-r13@race-calendar-2027
+DTSTAMP:20261129T124028Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:🟫 IndyCar 第13戦 ポートランド
+LOCATION:ポートランド・インターナショナル・レースウェ
+ イ（アメリカ・オレゴン州）
+DESCRIPTION:会場: ポートランド・インターナショナル・レ
+ ースウェイ（アメリカ・オレゴン州）\nセッション時刻
+ は未発表です。発表され次第、時刻入りの予定に置き
+ 換わります。\n日程の範囲: 主催者発表の決勝日のみ（
+ 走行日程は未発表）\n状況: 全17戦の決勝日は2026年10月23
+ 日発表。スタート時刻・放送時刻は未発表。\n出典: http
+ s://www.indycar.com/news/2026/10/10-23-2027-schedule-phase-two
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-r14@race-calendar-2027
+DTSTAMP:20261129T124028Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:🟫 IndyCar 第14戦 マーカム
+LOCATION:マーカム市街地コース（カナダ・オンタリオ州）
+DESCRIPTION:会場: マーカム市街地コース（カナダ・オンタ
+ リオ州）\nセッション時刻は未発表です。発表され次第
+ 、時刻入りの予定に置き換わります。\n日程の範囲: 主
+ 催者発表の決勝日のみ（走行日程は未発表）\n状況: 全1
+ 7戦の決勝日は2026年10月23日発表。スタート時刻・放送
+ 時刻は未発表。\n出典: https://www.indycar.com/news/2026/10/10-23-
+ 2027-schedule-phase-two
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-r15@race-calendar-2027
+DTSTAMP:20261129T124028Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270830
+SUMMARY:🟫 IndyCar 第15・16戦 ミルウォーキー
+LOCATION:ミルウォーキー・マイル（アメリカ・ウィスコン
+ シン州）
+DESCRIPTION:会場: ミルウォーキー・マイル（アメリカ・ウ
+ ィスコンシン州）\n備考: ダブルヘッダー（土・日）・
+ オーバル\nセッション時刻は未発表です。発表され次第
+ 、時刻入りの予定に置き換わります。\n日程の範囲: 主
+ 催者発表の決勝日のみ（走行日程は未発表）\n状況: 全1
+ 7戦の決勝日は2026年10月23日発表。スタート時刻・放送
+ 時刻は未発表。\n出典: https://www.indycar.com/news/2026/10/10-23-
+ 2027-schedule-phase-two
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-r17@race-calendar-2027
+DTSTAMP:20261129T124028Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:🟫 IndyCar 第17戦 ラグナセカ
+LOCATION:ウェザーテック・レースウェイ・ラグナセカ（ア
+ メリカ・カリフォルニア州）
+DESCRIPTION:会場: ウェザーテック・レースウェイ・ラグナ
+ セカ（アメリカ・カリフォルニア州）\n備考: 最終戦\n
+ セッション時刻は未発表です。発表され次第、時刻入
+ りの予定に置き換わります。\n日程の範囲: 主催者発表
+ の決勝日のみ（走行日程は未発表）\n状況: 全17戦の決
+ 勝日は2026年10月23日発表。スタート時刻・放送時刻は未
+ 発表。\n出典: https://www.indycar.com/news/2026/10/10-23-2027-schedul
+ e-phase-two
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,121 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//race-calendar-2027//sf//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SUPER FORMULA 2027
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:sf-2027-d1@race-calendar-2027
+DTSTAMP:20261129T142743Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:🟦 SF 第1・2戦 鈴鹿
+LOCATION:鈴鹿サーキット（三重県鈴鹿市）
+DESCRIPTION:会場: 鈴鹿サーキット（三重県鈴鹿市）\n備考: 
+ 2レース制（予定）\nセッション時刻は未発表です。発
+ 表され次第、時刻入りの予定に置き換わります。\n日程
+ の範囲: 主催者発表の開催日程\n状況: 日程はJAF国際カ
+ レンダー登録申請およびJRP発表ベースの暫定。\n出典: h
+ ttps://superformula.net/ / https://www.as-web.jp/super-formula/1339237
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sf-2027-d2@race-calendar-2027
+DTSTAMP:20261129T142743Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270419
+SUMMARY:🟦 SF 第3・4戦 もてぎ
+LOCATION:モビリティリゾートもてぎ（栃木県茂木町）
+DESCRIPTION:会場: モビリティリゾートもてぎ（栃木県茂木
+ 町）\n備考: 2レース制（予定）\nセッション時刻は未発
+ 表です。発表され次第、時刻入りの予定に置き換わり
+ ます。\n日程の範囲: 主催者発表の開催日程\n状況: 日程
+ はJAF国際カレンダー登録申請およびJRP発表ベースの暫
+ 定。\n出典: https://superformula.net/ / https://www.as-web.jp/super-fo
+ rmula/1339237
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sf-2027-d3@race-calendar-2027
+DTSTAMP:20261129T142743Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270517
+SUMMARY:🟦 SF 第5戦 オートポリス
+LOCATION:オートポリス（大分県日田市）
+DESCRIPTION:会場: オートポリス（大分県日田市）\n備考: JRP
+ 発表は土日の2日開催。JAF申請一覧では5/14-16。金曜走行
+ の有無は未確定\nセッション時刻は未発表です。発表さ
+ れ次第、時刻入りの予定に置き換わります。\n日程の範
+ 囲: 主催者発表の開催日程\n状況: 日程はJAF国際カレン
+ ダー登録申請およびJRP発表ベースの暫定。\n出典: https:/
+ /superformula.net/ / https://www.as-web.jp/super-formula/1339237
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sf-2027-d4@race-calendar-2027
+DTSTAMP:20261129T142743Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270628
+SUMMARY:🟦 SF 第6戦 SUGO
+LOCATION:スポーツランドSUGO（宮城県村田町）
+DESCRIPTION:会場: スポーツランドSUGO（宮城県村田町）\n備
+ 考: JRP発表は土日の2日開催。JAF申請一覧では6/25-27。金
+ 曜走行の有無は未確定\nセッション時刻は未発表です。
+ 発表され次第、時刻入りの予定に置き換わります。\n日
+ 程の範囲: 主催者発表の開催日程\n状況: 日程はJAF国際
+ カレンダー登録申請およびJRP発表ベースの暫定。\n出典
+ : https://superformula.net/ / https://www.as-web.jp/super-formula/1339237
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sf-2027-d5@race-calendar-2027
+DTSTAMP:20261129T142743Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270719
+SUMMARY:🟦 SF 第7・8戦 富士
+LOCATION:富士スピードウェイ（静岡県小山町）
+DESCRIPTION:会場: 富士スピードウェイ（静岡県小山町）\n
+ 備考: 2レース制（予定）\nセッション時刻は未発表です
+ 。発表され次第、時刻入りの予定に置き換わります。\n
+ 日程の範囲: 主催者発表の開催日程\n状況: 日程はJAF国
+ 際カレンダー登録申請およびJRP発表ベースの暫定。\n出
+ 典: https://superformula.net/ / https://www.as-web.jp/super-formula/13392
+ 37
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sf-2027-d6@race-calendar-2027
+DTSTAMP:20261129T142743Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271011
+SUMMARY:🟦 SF 第9・10戦 富士
+LOCATION:富士スピードウェイ（静岡県小山町）
+DESCRIPTION:会場: 富士スピードウェイ（静岡県小山町）\n
+ 備考: 2レース制（予定）\nセッション時刻は未発表です
+ 。発表され次第、時刻入りの予定に置き換わります。\n
+ 日程の範囲: 主催者発表の開催日程\n状況: 日程はJAF国
+ 際カレンダー登録申請およびJRP発表ベースの暫定。\n出
+ 典: https://superformula.net/ / https://www.as-web.jp/super-formula/13392
+ 37
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sf-2027-d7@race-calendar-2027
+DTSTAMP:20261129T142743Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271129
+SUMMARY:🟦 SF 第11・12戦 鈴鹿（JAF鈴鹿GP）
+LOCATION:鈴鹿サーキット（三重県鈴鹿市）
+DESCRIPTION:会場: 鈴鹿サーキット（三重県鈴鹿市）\n備考: 
+ 最終大会・2レース制（予定）\nセッション時刻は未発
+ 表です。発表され次第、時刻入りの予定に置き換わり
+ ます。\n日程の範囲: 主催者発表の開催日程\n状況: 日程
+ はJAF国際カレンダー登録申請およびJRP発表ベースの暫
+ 定。\n出典: https://superformula.net/ / https://www.as-web.jp/super-fo
+ rmula/1339237
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
