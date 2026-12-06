@@ -59,7 +59,7 @@ def build(series, stamp):
     src = " / ".join(s["sources"])
     n_timed = n_allday = 0
     for e in s["events"]:
-        title = f"{s['emoji']} {s['label']} {e['round']} {e['name']}"
+        title = f"{s['emoji']}{e['flag']} {s['label']} {e['round']} {e['name']}"
         loc = f"{e['venue']}（{e['location']}）"
         base = [f"会場: {loc}"]
         if e.get("note"):

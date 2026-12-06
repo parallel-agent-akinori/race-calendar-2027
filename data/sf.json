@@ -1,9 +1,9 @@
 {"key": "sf", "label": "SF", "emoji": "🟦", "calname": "SUPER FORMULA 2027", "span_rule": "主催者発表の開催日程", "sources": ["https://superformula.net/", "https://www.as-web.jp/super-formula/1339237"], "status_note": "日程はJAF国際カレンダー登録申請およびJRP発表ベースの暫定。","events":[
-{"id":"d1","round":"第1・2戦","name":"鈴鹿","venue":"鈴鹿サーキット","location":"三重県鈴鹿市","start":"2027-03-12","end":"2027-03-14","tz":"Asia/Tokyo","note":"2レース制（予定）","sessions":[]},
-{"id":"d2","round":"第3・4戦","name":"もてぎ","venue":"モビリティリゾートもてぎ","location":"栃木県茂木町","start":"2027-04-16","end":"2027-04-18","tz":"Asia/Tokyo","note":"2レース制（予定）","sessions":[]},
-{"id":"d3","round":"第5戦","name":"オートポリス","venue":"オートポリス","location":"大分県日田市","start":"2027-05-15","end":"2027-05-16","tz":"Asia/Tokyo","note":"JRP発表は土日の2日開催。JAF申請一覧では5/14-16。金曜走行の有無は未確定","sessions":[]},
-{"id":"d4","round":"第6戦","name":"SUGO","venue":"スポーツランドSUGO","location":"宮城県村田町","start":"2027-06-26","end":"2027-06-27","tz":"Asia/Tokyo","note":"JRP発表は土日の2日開催。JAF申請一覧では6/25-27。金曜走行の有無は未確定","sessions":[]},
-{"id":"d5","round":"第7・8戦","name":"富士","venue":"富士スピードウェイ","location":"静岡県小山町","start":"2027-07-16","end":"2027-07-18","tz":"Asia/Tokyo","note":"2レース制（予定）","sessions":[]},
-{"id":"d6","round":"第9・10戦","name":"富士","venue":"富士スピードウェイ","location":"静岡県小山町","start":"2027-10-08","end":"2027-10-10","tz":"Asia/Tokyo","note":"2レース制（予定）","sessions":[]},
-{"id":"d7","round":"第11・12戦","name":"鈴鹿（JAF鈴鹿GP）","venue":"鈴鹿サーキット","location":"三重県鈴鹿市","start":"2027-11-26","end":"2027-11-28","tz":"Asia/Tokyo","note":"最終大会・2レース制（予定）","sessions":[]}
+{"id":"d1","round":"第1・2戦","name":"鈴鹿","venue":"鈴鹿サーキット","location":"三重県鈴鹿市","flag":"🇯🇵","start":"2027-03-12","end":"2027-03-14","tz":"Asia/Tokyo","note":"2レース制（予定）","sessions":[]},
+{"id":"d2","round":"第3・4戦","name":"もてぎ","venue":"モビリティリゾートもてぎ","location":"栃木県茂木町","flag":"🇯🇵","start":"2027-04-16","end":"2027-04-18","tz":"Asia/Tokyo","note":"2レース制（予定）","sessions":[]},
+{"id":"d3","round":"第5戦","name":"オートポリス","venue":"オートポリス","location":"大分県日田市","flag":"🇯🇵","start":"2027-05-15","end":"2027-05-16","tz":"Asia/Tokyo","note":"JRP発表は土日の2日開催。JAF申請一覧では5/14-16。金曜走行の有無は未確定","sessions":[]},
+{"id":"d4","round":"第6戦","name":"SUGO","venue":"スポーツランドSUGO","location":"宮城県村田町","flag":"🇯🇵","start":"2027-06-26","end":"2027-06-27","tz":"Asia/Tokyo","note":"JRP発表は土日の2日開催。JAF申請一覧では6/25-27。金曜走行の有無は未確定","sessions":[]},
+{"id":"d5","round":"第7・8戦","name":"富士","venue":"富士スピードウェイ","location":"静岡県小山町","flag":"🇯🇵","start":"2027-07-16","end":"2027-07-18","tz":"Asia/Tokyo","note":"2レース制（予定）","sessions":[]},
+{"id":"d6","round":"第9・10戦","name":"富士","venue":"富士スピードウェイ","location":"静岡県小山町","flag":"🇯🇵","start":"2027-10-08","end":"2027-10-10","tz":"Asia/Tokyo","note":"2レース制（予定）","sessions":[]},
+{"id":"d7","round":"第11・12戦","name":"鈴鹿（JAF鈴鹿GP）","venue":"鈴鹿サーキット","location":"三重県鈴鹿市","flag":"🇯🇵","start":"2027-11-26","end":"2027-11-28","tz":"Asia/Tokyo","note":"最終大会・2レース制（予定）","sessions":[]}
 ]}
