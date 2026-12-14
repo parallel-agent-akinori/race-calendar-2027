@@ -8,401 +8,1833 @@ X-WR-TIMEZONE:Asia/Tokyo
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:f1-2027-r01@race-calendar-2027
-DTSTAMP:20261129T082559Z
-DTSTART;VALUE=DATE:20270312
-DTEND;VALUE=DATE:20270315
-SUMMARY:🇧🇭 F1 第1戦 バーレーンGP
+UID:f1-2027-r01-fp1@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270312T113000Z
+DTEND:20270312T123000Z
+SUMMARY:🇧🇭 F1 第1戦 バーレーンGP｜フリー走行1
 LOCATION:バーレーン・インターナショナル・サーキット（
  バーレーン・サヒール）
 DESCRIPTION:会場: バーレーン・インターナショナル・サー
  キット（バーレーン・サヒール）\n備考: スプリント開
- 催\nセッション時刻は未発表です。発表され次第、時刻
- 入りの予定に置き換わります。\n日程の範囲: 主催者発
- 表の開催日程（金〜日。ラスベガスは木〜土）\n状況: 
- 全24戦の日程は2026年9月16日発表。セッション開始時刻
- は未発表。\n出典: https://www.formula1.com/en/racing/2027
+ 催\n時刻: 主催者発表のセッション時刻（現地時刻をUTC
+ に換算）\n出典: https://www.formula1.com/en/racing/2027 / https://ww
+ w.formula1.com/en/latest/article/official-grand-prix-start-times-for-2027-
+ f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f1-2027-r02@race-calendar-2027
-DTSTAMP:20261129T082559Z
-DTSTART;VALUE=DATE:20270319
-DTEND;VALUE=DATE:20270322
-SUMMARY:🇸🇦 F1 第2戦 サウジアラビアGP
+UID:f1-2027-r01-sq@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270312T153000Z
+DTEND:20270312T161400Z
+SUMMARY:🇧🇭 F1 第1戦 バーレーンGP｜スプリント予選
+LOCATION:バーレーン・インターナショナル・サーキット（
+ バーレーン・サヒール）
+DESCRIPTION:会場: バーレーン・インターナショナル・サー
+ キット（バーレーン・サヒール）\n備考: スプリント開
+ 催\n時刻: 主催者発表のセッション時刻（現地時刻をUTC
+ に換算）\n出典: https://www.formula1.com/en/racing/2027 / https://ww
+ w.formula1.com/en/latest/article/official-grand-prix-start-times-for-2027-
+ f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r01-sprint@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270313T120000Z
+DTEND:20270313T130000Z
+SUMMARY:🇧🇭 F1 第1戦 バーレーンGP｜スプリント
+LOCATION:バーレーン・インターナショナル・サーキット（
+ バーレーン・サヒール）
+DESCRIPTION:会場: バーレーン・インターナショナル・サー
+ キット（バーレーン・サヒール）\n備考: スプリント開
+ 催\n時刻: 主催者発表のセッション時刻（現地時刻をUTC
+ に換算）\n出典: https://www.formula1.com/en/racing/2027 / https://ww
+ w.formula1.com/en/latest/article/official-grand-prix-start-times-for-2027-
+ f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r01-q@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270313T160000Z
+DTEND:20270313T170000Z
+SUMMARY:🇧🇭 F1 第1戦 バーレーンGP｜予選
+LOCATION:バーレーン・インターナショナル・サーキット（
+ バーレーン・サヒール）
+DESCRIPTION:会場: バーレーン・インターナショナル・サー
+ キット（バーレーン・サヒール）\n備考: スプリント開
+ 催\n時刻: 主催者発表のセッション時刻（現地時刻をUTC
+ に換算）\n出典: https://www.formula1.com/en/racing/2027 / https://ww
+ w.formula1.com/en/latest/article/official-grand-prix-start-times-for-2027-
+ f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r01-race@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270314T150000Z
+DTEND:20270314T170000Z
+SUMMARY:🇧🇭 F1 第1戦 バーレーンGP｜決勝
+LOCATION:バーレーン・インターナショナル・サーキット（
+ バーレーン・サヒール）
+DESCRIPTION:会場: バーレーン・インターナショナル・サー
+ キット（バーレーン・サヒール）\n備考: スプリント開
+ 催\n時刻: 主催者発表のセッション時刻（現地時刻をUTC
+ に換算）\n出典: https://www.formula1.com/en/racing/2027 / https://ww
+ w.formula1.com/en/latest/article/official-grand-prix-start-times-for-2027-
+ f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r02-fp1@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270319T133000Z
+DTEND:20270319T143000Z
+SUMMARY:🇸🇦 F1 第2戦 サウジアラビアGP｜フリー走行1
 LOCATION:ジェッダ・コーニッシュ・サーキット（サウジア
  ラビア・ジェッダ）
 DESCRIPTION:会場: ジェッダ・コーニッシュ・サーキット（
- サウジアラビア・ジェッダ）\nセッション時刻は未発表
- です。発表され次第、時刻入りの予定に置き換わりま
- す。\n日程の範囲: 主催者発表の開催日程（金〜日。ラ
- スベガスは木〜土）\n状況: 全24戦の日程は2026年9月16日
- 発表。セッション開始時刻は未発表。\n出典: https://www.f
- ormula1.com/en/racing/2027
+ サウジアラビア・ジェッダ）\n時刻: 主催者発表のセッ
+ ション時刻（現地時刻をUTCに換算）\n出典: https://www.form
+ ula1.com/en/racing/2027 / https://www.formula1.com/en/latest/article/offic
+ ial-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRX
+ uP6G
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f1-2027-r03@race-calendar-2027
-DTSTAMP:20261129T082559Z
-DTSTART;VALUE=DATE:20270402
-DTEND;VALUE=DATE:20270405
-SUMMARY:🇦🇺 F1 第3戦 オーストラリアGP
+UID:f1-2027-r02-fp2@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270319T170000Z
+DTEND:20270319T180000Z
+SUMMARY:🇸🇦 F1 第2戦 サウジアラビアGP｜フリー走行2
+LOCATION:ジェッダ・コーニッシュ・サーキット（サウジア
+ ラビア・ジェッダ）
+DESCRIPTION:会場: ジェッダ・コーニッシュ・サーキット（
+ サウジアラビア・ジェッダ）\n時刻: 主催者発表のセッ
+ ション時刻（現地時刻をUTCに換算）\n出典: https://www.form
+ ula1.com/en/racing/2027 / https://www.formula1.com/en/latest/article/offic
+ ial-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRX
+ uP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r02-fp3@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270320T133000Z
+DTEND:20270320T143000Z
+SUMMARY:🇸🇦 F1 第2戦 サウジアラビアGP｜フリー走行3
+LOCATION:ジェッダ・コーニッシュ・サーキット（サウジア
+ ラビア・ジェッダ）
+DESCRIPTION:会場: ジェッダ・コーニッシュ・サーキット（
+ サウジアラビア・ジェッダ）\n時刻: 主催者発表のセッ
+ ション時刻（現地時刻をUTCに換算）\n出典: https://www.form
+ ula1.com/en/racing/2027 / https://www.formula1.com/en/latest/article/offic
+ ial-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRX
+ uP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r02-q@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270320T170000Z
+DTEND:20270320T180000Z
+SUMMARY:🇸🇦 F1 第2戦 サウジアラビアGP｜予選
+LOCATION:ジェッダ・コーニッシュ・サーキット（サウジア
+ ラビア・ジェッダ）
+DESCRIPTION:会場: ジェッダ・コーニッシュ・サーキット（
+ サウジアラビア・ジェッダ）\n時刻: 主催者発表のセッ
+ ション時刻（現地時刻をUTCに換算）\n出典: https://www.form
+ ula1.com/en/racing/2027 / https://www.formula1.com/en/latest/article/offic
+ ial-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRX
+ uP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r02-race@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270321T180000Z
+DTEND:20270321T200000Z
+SUMMARY:🇸🇦 F1 第2戦 サウジアラビアGP｜決勝
+LOCATION:ジェッダ・コーニッシュ・サーキット（サウジア
+ ラビア・ジェッダ）
+DESCRIPTION:会場: ジェッダ・コーニッシュ・サーキット（
+ サウジアラビア・ジェッダ）\n時刻: 主催者発表のセッ
+ ション時刻（現地時刻をUTCに換算）\n出典: https://www.form
+ ula1.com/en/racing/2027 / https://www.formula1.com/en/latest/article/offic
+ ial-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRX
+ uP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r03-fp1@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270402T013000Z
+DTEND:20270402T023000Z
+SUMMARY:🇦🇺 F1 第3戦 オーストラリアGP｜フリー走行1
 LOCATION:アルバート・パーク・サーキット（オーストラリ
  ア・メルボルン）
 DESCRIPTION:会場: アルバート・パーク・サーキット（オー
- ストラリア・メルボルン）\n備考: スプリント開催\nセ
- ッション時刻は未発表です。発表され次第、時刻入り
- の予定に置き換わります。\n日程の範囲: 主催者発表の
- 開催日程（金〜日。ラスベガスは木〜土）\n状況: 全24
- 戦の日程は2026年9月16日発表。セッション開始時刻は未
- 発表。\n出典: https://www.formula1.com/en/racing/2027
+ ストラリア・メルボルン）\n備考: スプリント開催\n時
+ 刻: 主催者発表のセッション時刻（現地時刻をUTCに換算
+ ）\n出典: https://www.formula1.com/en/racing/2027 / https://www.formula
+ 1.com/en/latest/article/official-grand-prix-start-times-for-2027-f1-season
+ -confirmed.1rQfmyNMmlfKoSXqRXuP6G
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f1-2027-r04@race-calendar-2027
-DTSTAMP:20261129T082559Z
-DTSTART;VALUE=DATE:20270409
-DTEND;VALUE=DATE:20270412
-SUMMARY:🇯🇵 F1 第4戦 日本GP
+UID:f1-2027-r03-sq@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270402T053000Z
+DTEND:20270402T061400Z
+SUMMARY:🇦🇺 F1 第3戦 オーストラリアGP｜スプリント予選
+LOCATION:アルバート・パーク・サーキット（オーストラリ
+ ア・メルボルン）
+DESCRIPTION:会場: アルバート・パーク・サーキット（オー
+ ストラリア・メルボルン）\n備考: スプリント開催\n時
+ 刻: 主催者発表のセッション時刻（現地時刻をUTCに換算
+ ）\n出典: https://www.formula1.com/en/racing/2027 / https://www.formula
+ 1.com/en/latest/article/official-grand-prix-start-times-for-2027-f1-season
+ -confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r03-sprint@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270403T010000Z
+DTEND:20270403T020000Z
+SUMMARY:🇦🇺 F1 第3戦 オーストラリアGP｜スプリント
+LOCATION:アルバート・パーク・サーキット（オーストラリ
+ ア・メルボルン）
+DESCRIPTION:会場: アルバート・パーク・サーキット（オー
+ ストラリア・メルボルン）\n備考: スプリント開催\n時
+ 刻: 主催者発表のセッション時刻（現地時刻をUTCに換算
+ ）\n出典: https://www.formula1.com/en/racing/2027 / https://www.formula
+ 1.com/en/latest/article/official-grand-prix-start-times-for-2027-f1-season
+ -confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r03-q@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270403T050000Z
+DTEND:20270403T060000Z
+SUMMARY:🇦🇺 F1 第3戦 オーストラリアGP｜予選
+LOCATION:アルバート・パーク・サーキット（オーストラリ
+ ア・メルボルン）
+DESCRIPTION:会場: アルバート・パーク・サーキット（オー
+ ストラリア・メルボルン）\n備考: スプリント開催\n時
+ 刻: 主催者発表のセッション時刻（現地時刻をUTCに換算
+ ）\n出典: https://www.formula1.com/en/racing/2027 / https://www.formula
+ 1.com/en/latest/article/official-grand-prix-start-times-for-2027-f1-season
+ -confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r03-race@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270404T050000Z
+DTEND:20270404T070000Z
+SUMMARY:🇦🇺 F1 第3戦 オーストラリアGP｜決勝
+LOCATION:アルバート・パーク・サーキット（オーストラリ
+ ア・メルボルン）
+DESCRIPTION:会場: アルバート・パーク・サーキット（オー
+ ストラリア・メルボルン）\n備考: スプリント開催\n時
+ 刻: 主催者発表のセッション時刻（現地時刻をUTCに換算
+ ）\n出典: https://www.formula1.com/en/racing/2027 / https://www.formula
+ 1.com/en/latest/article/official-grand-prix-start-times-for-2027-f1-season
+ -confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r04-fp1@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270409T023000Z
+DTEND:20270409T033000Z
+SUMMARY:🇯🇵 F1 第4戦 日本GP｜フリー走行1
 LOCATION:鈴鹿サーキット（三重県鈴鹿市）
 DESCRIPTION:会場: 鈴鹿サーキット（三重県鈴鹿市）\n備考: 
- スプリント開催\nセッション時刻は未発表です。発表さ
- れ次第、時刻入りの予定に置き換わります。\n日程の範
- 囲: 主催者発表の開催日程（金〜日。ラスベガスは木〜
- 土）\n状況: 全24戦の日程は2026年9月16日発表。セッショ
- ン開始時刻は未発表。\n出典: https://www.formula1.com/en/racing
- /2027
+ スプリント開催\n時刻: 主催者発表のセッション時刻（
+ 現地時刻をUTCに換算）\n出典: https://www.formula1.com/en/racing
+ /2027 / https://www.formula1.com/en/latest/article/official-grand-prix-sta
+ rt-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f1-2027-r05@race-calendar-2027
-DTSTAMP:20261129T082559Z
-DTSTART;VALUE=DATE:20270416
-DTEND;VALUE=DATE:20270419
-SUMMARY:🇨🇳 F1 第5戦 中国GP
+UID:f1-2027-r04-sq@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270409T063000Z
+DTEND:20270409T071400Z
+SUMMARY:🇯🇵 F1 第4戦 日本GP｜スプリント予選
+LOCATION:鈴鹿サーキット（三重県鈴鹿市）
+DESCRIPTION:会場: 鈴鹿サーキット（三重県鈴鹿市）\n備考: 
+ スプリント開催\n時刻: 主催者発表のセッション時刻（
+ 現地時刻をUTCに換算）\n出典: https://www.formula1.com/en/racing
+ /2027 / https://www.formula1.com/en/latest/article/official-grand-prix-sta
+ rt-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r04-sprint@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270410T020000Z
+DTEND:20270410T030000Z
+SUMMARY:🇯🇵 F1 第4戦 日本GP｜スプリント
+LOCATION:鈴鹿サーキット（三重県鈴鹿市）
+DESCRIPTION:会場: 鈴鹿サーキット（三重県鈴鹿市）\n備考: 
+ スプリント開催\n時刻: 主催者発表のセッション時刻（
+ 現地時刻をUTCに換算）\n出典: https://www.formula1.com/en/racing
+ /2027 / https://www.formula1.com/en/latest/article/official-grand-prix-sta
+ rt-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r04-q@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270410T060000Z
+DTEND:20270410T070000Z
+SUMMARY:🇯🇵 F1 第4戦 日本GP｜予選
+LOCATION:鈴鹿サーキット（三重県鈴鹿市）
+DESCRIPTION:会場: 鈴鹿サーキット（三重県鈴鹿市）\n備考: 
+ スプリント開催\n時刻: 主催者発表のセッション時刻（
+ 現地時刻をUTCに換算）\n出典: https://www.formula1.com/en/racing
+ /2027 / https://www.formula1.com/en/latest/article/official-grand-prix-sta
+ rt-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r04-race@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270411T060000Z
+DTEND:20270411T080000Z
+SUMMARY:🇯🇵 F1 第4戦 日本GP｜決勝
+LOCATION:鈴鹿サーキット（三重県鈴鹿市）
+DESCRIPTION:会場: 鈴鹿サーキット（三重県鈴鹿市）\n備考: 
+ スプリント開催\n時刻: 主催者発表のセッション時刻（
+ 現地時刻をUTCに換算）\n出典: https://www.formula1.com/en/racing
+ /2027 / https://www.formula1.com/en/latest/article/official-grand-prix-sta
+ rt-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r05-fp1@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270416T053000Z
+DTEND:20270416T063000Z
+SUMMARY:🇨🇳 F1 第5戦 中国GP｜フリー走行1
 LOCATION:上海インターナショナル・サーキット（中国・上
  海）
 DESCRIPTION:会場: 上海インターナショナル・サーキット（
- 中国・上海）\nセッション時刻は未発表です。発表され
- 次第、時刻入りの予定に置き換わります。\n日程の範囲
- : 主催者発表の開催日程（金〜日。ラスベガスは木〜土
- ）\n状況: 全24戦の日程は2026年9月16日発表。セッション
- 開始時刻は未発表。\n出典: https://www.formula1.com/en/racing/20
- 27
+ 中国・上海）\n時刻: 主催者発表のセッション時刻（現
+ 地時刻をUTCに換算）\n出典: https://www.formula1.com/en/racing/20
+ 27 / https://www.formula1.com/en/latest/article/official-grand-prix-start-
+ times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f1-2027-r06@race-calendar-2027
-DTSTAMP:20261129T082559Z
-DTSTART;VALUE=DATE:20270430
-DTEND;VALUE=DATE:20270503
-SUMMARY:🇺🇸 F1 第6戦 マイアミGP
+UID:f1-2027-r05-fp2@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270416T090000Z
+DTEND:20270416T100000Z
+SUMMARY:🇨🇳 F1 第5戦 中国GP｜フリー走行2
+LOCATION:上海インターナショナル・サーキット（中国・上
+ 海）
+DESCRIPTION:会場: 上海インターナショナル・サーキット（
+ 中国・上海）\n時刻: 主催者発表のセッション時刻（現
+ 地時刻をUTCに換算）\n出典: https://www.formula1.com/en/racing/20
+ 27 / https://www.formula1.com/en/latest/article/official-grand-prix-start-
+ times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r05-fp3@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270417T043000Z
+DTEND:20270417T053000Z
+SUMMARY:🇨🇳 F1 第5戦 中国GP｜フリー走行3
+LOCATION:上海インターナショナル・サーキット（中国・上
+ 海）
+DESCRIPTION:会場: 上海インターナショナル・サーキット（
+ 中国・上海）\n時刻: 主催者発表のセッション時刻（現
+ 地時刻をUTCに換算）\n出典: https://www.formula1.com/en/racing/20
+ 27 / https://www.formula1.com/en/latest/article/official-grand-prix-start-
+ times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r05-q@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270417T080000Z
+DTEND:20270417T090000Z
+SUMMARY:🇨🇳 F1 第5戦 中国GP｜予選
+LOCATION:上海インターナショナル・サーキット（中国・上
+ 海）
+DESCRIPTION:会場: 上海インターナショナル・サーキット（
+ 中国・上海）\n時刻: 主催者発表のセッション時刻（現
+ 地時刻をUTCに換算）\n出典: https://www.formula1.com/en/racing/20
+ 27 / https://www.formula1.com/en/latest/article/official-grand-prix-start-
+ times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r05-race@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270418T070000Z
+DTEND:20270418T090000Z
+SUMMARY:🇨🇳 F1 第5戦 中国GP｜決勝
+LOCATION:上海インターナショナル・サーキット（中国・上
+ 海）
+DESCRIPTION:会場: 上海インターナショナル・サーキット（
+ 中国・上海）\n時刻: 主催者発表のセッション時刻（現
+ 地時刻をUTCに換算）\n出典: https://www.formula1.com/en/racing/20
+ 27 / https://www.formula1.com/en/latest/article/official-grand-prix-start-
+ times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r06-fp1@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270430T173000Z
+DTEND:20270430T183000Z
+SUMMARY:🇺🇸 F1 第6戦 マイアミGP｜フリー走行1
 LOCATION:マイアミ・インターナショナル・オートドローム
  （アメリカ・マイアミ）
 DESCRIPTION:会場: マイアミ・インターナショナル・オート
- ドローム（アメリカ・マイアミ）\nセッション時刻は未
- 発表です。発表され次第、時刻入りの予定に置き換わ
- ります。\n日程の範囲: 主催者発表の開催日程（金〜日
- 。ラスベガスは木〜土）\n状況: 全24戦の日程は2026年9月
- 16日発表。セッション開始時刻は未発表。\n出典: https://
- www.formula1.com/en/racing/2027
+ ドローム（アメリカ・マイアミ）\n時刻: 主催者発表の
+ セッション時刻（現地時刻をUTCに換算）\n出典: https://ww
+ w.formula1.com/en/racing/2027 / https://www.formula1.com/en/latest/article
+ /official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfK
+ oSXqRXuP6G
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f1-2027-r07@race-calendar-2027
-DTSTAMP:20261129T082559Z
-DTSTART;VALUE=DATE:20270521
-DTEND;VALUE=DATE:20270524
-SUMMARY:🇨🇦 F1 第7戦 カナダGP
+UID:f1-2027-r06-fp2@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270430T210000Z
+DTEND:20270430T220000Z
+SUMMARY:🇺🇸 F1 第6戦 マイアミGP｜フリー走行2
+LOCATION:マイアミ・インターナショナル・オートドローム
+ （アメリカ・マイアミ）
+DESCRIPTION:会場: マイアミ・インターナショナル・オート
+ ドローム（アメリカ・マイアミ）\n時刻: 主催者発表の
+ セッション時刻（現地時刻をUTCに換算）\n出典: https://ww
+ w.formula1.com/en/racing/2027 / https://www.formula1.com/en/latest/article
+ /official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfK
+ oSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r06-fp3@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270501T163000Z
+DTEND:20270501T173000Z
+SUMMARY:🇺🇸 F1 第6戦 マイアミGP｜フリー走行3
+LOCATION:マイアミ・インターナショナル・オートドローム
+ （アメリカ・マイアミ）
+DESCRIPTION:会場: マイアミ・インターナショナル・オート
+ ドローム（アメリカ・マイアミ）\n時刻: 主催者発表の
+ セッション時刻（現地時刻をUTCに換算）\n出典: https://ww
+ w.formula1.com/en/racing/2027 / https://www.formula1.com/en/latest/article
+ /official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfK
+ oSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r06-q@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270501T200000Z
+DTEND:20270501T210000Z
+SUMMARY:🇺🇸 F1 第6戦 マイアミGP｜予選
+LOCATION:マイアミ・インターナショナル・オートドローム
+ （アメリカ・マイアミ）
+DESCRIPTION:会場: マイアミ・インターナショナル・オート
+ ドローム（アメリカ・マイアミ）\n時刻: 主催者発表の
+ セッション時刻（現地時刻をUTCに換算）\n出典: https://ww
+ w.formula1.com/en/racing/2027 / https://www.formula1.com/en/latest/article
+ /official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfK
+ oSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r06-race@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270502T200000Z
+DTEND:20270502T220000Z
+SUMMARY:🇺🇸 F1 第6戦 マイアミGP｜決勝
+LOCATION:マイアミ・インターナショナル・オートドローム
+ （アメリカ・マイアミ）
+DESCRIPTION:会場: マイアミ・インターナショナル・オート
+ ドローム（アメリカ・マイアミ）\n時刻: 主催者発表の
+ セッション時刻（現地時刻をUTCに換算）\n出典: https://ww
+ w.formula1.com/en/racing/2027 / https://www.formula1.com/en/latest/article
+ /official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfK
+ oSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r07-fp1@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270521T163000Z
+DTEND:20270521T173000Z
+SUMMARY:🇨🇦 F1 第7戦 カナダGP｜フリー走行1
 LOCATION:ジル・ヴィルヌーヴ・サーキット（カナダ・モン
  トリオール）
 DESCRIPTION:会場: ジル・ヴィルヌーヴ・サーキット（カナ
- ダ・モントリオール）\n備考: スプリント開催\nセッシ
- ョン時刻は未発表です。発表され次第、時刻入りの予
- 定に置き換わります。\n日程の範囲: 主催者発表の開催
- 日程（金〜日。ラスベガスは木〜土）\n状況: 全24戦の
- 日程は2026年9月16日発表。セッション開始時刻は未発表
- 。\n出典: https://www.formula1.com/en/racing/2027
+ ダ・モントリオール）\n備考: スプリント開催\n時刻: 主
+ 催者発表のセッション時刻（現地時刻をUTCに換算）\n出
+ 典: https://www.formula1.com/en/racing/2027 / https://www.formula1.com/en
+ /latest/article/official-grand-prix-start-times-for-2027-f1-season-confirm
+ ed.1rQfmyNMmlfKoSXqRXuP6G
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f1-2027-r08@race-calendar-2027
-DTSTAMP:20261129T082559Z
-DTSTART;VALUE=DATE:20270604
-DTEND;VALUE=DATE:20270607
-SUMMARY:🇲🇨 F1 第8戦 モナコGP
+UID:f1-2027-r07-sq@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270521T203000Z
+DTEND:20270521T211400Z
+SUMMARY:🇨🇦 F1 第7戦 カナダGP｜スプリント予選
+LOCATION:ジル・ヴィルヌーヴ・サーキット（カナダ・モン
+ トリオール）
+DESCRIPTION:会場: ジル・ヴィルヌーヴ・サーキット（カナ
+ ダ・モントリオール）\n備考: スプリント開催\n時刻: 主
+ 催者発表のセッション時刻（現地時刻をUTCに換算）\n出
+ 典: https://www.formula1.com/en/racing/2027 / https://www.formula1.com/en
+ /latest/article/official-grand-prix-start-times-for-2027-f1-season-confirm
+ ed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r07-sprint@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270522T160000Z
+DTEND:20270522T170000Z
+SUMMARY:🇨🇦 F1 第7戦 カナダGP｜スプリント
+LOCATION:ジル・ヴィルヌーヴ・サーキット（カナダ・モン
+ トリオール）
+DESCRIPTION:会場: ジル・ヴィルヌーヴ・サーキット（カナ
+ ダ・モントリオール）\n備考: スプリント開催\n時刻: 主
+ 催者発表のセッション時刻（現地時刻をUTCに換算）\n出
+ 典: https://www.formula1.com/en/racing/2027 / https://www.formula1.com/en
+ /latest/article/official-grand-prix-start-times-for-2027-f1-season-confirm
+ ed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r07-q@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270522T200000Z
+DTEND:20270522T210000Z
+SUMMARY:🇨🇦 F1 第7戦 カナダGP｜予選
+LOCATION:ジル・ヴィルヌーヴ・サーキット（カナダ・モン
+ トリオール）
+DESCRIPTION:会場: ジル・ヴィルヌーヴ・サーキット（カナ
+ ダ・モントリオール）\n備考: スプリント開催\n時刻: 主
+ 催者発表のセッション時刻（現地時刻をUTCに換算）\n出
+ 典: https://www.formula1.com/en/racing/2027 / https://www.formula1.com/en
+ /latest/article/official-grand-prix-start-times-for-2027-f1-season-confirm
+ ed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r07-race@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270523T190000Z
+DTEND:20270523T210000Z
+SUMMARY:🇨🇦 F1 第7戦 カナダGP｜決勝
+LOCATION:ジル・ヴィルヌーヴ・サーキット（カナダ・モン
+ トリオール）
+DESCRIPTION:会場: ジル・ヴィルヌーヴ・サーキット（カナ
+ ダ・モントリオール）\n備考: スプリント開催\n時刻: 主
+ 催者発表のセッション時刻（現地時刻をUTCに換算）\n出
+ 典: https://www.formula1.com/en/racing/2027 / https://www.formula1.com/en
+ /latest/article/official-grand-prix-start-times-for-2027-f1-season-confirm
+ ed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r08-fp1@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270604T103000Z
+DTEND:20270604T113000Z
+SUMMARY:🇲🇨 F1 第8戦 モナコGP｜フリー走行1
 LOCATION:モンテカルロ市街地コース（モナコ）
 DESCRIPTION:会場: モンテカルロ市街地コース（モナコ）\n
- 備考: スプリント開催\nセッション時刻は未発表です。
- 発表され次第、時刻入りの予定に置き換わります。\n日
- 程の範囲: 主催者発表の開催日程（金〜日。ラスベガス
- は木〜土）\n状況: 全24戦の日程は2026年9月16日発表。セ
- ッション開始時刻は未発表。\n出典: https://www.formula1.com/
- en/racing/2027
+ 備考: スプリント開催\n時刻: 主催者発表のセッション
+ 時刻（現地時刻をUTCに換算）\n出典: https://www.formula1.com/
+ en/racing/2027 / https://www.formula1.com/en/latest/article/official-grand
+ -prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f1-2027-r09@race-calendar-2027
-DTSTAMP:20261129T082559Z
-DTSTART;VALUE=DATE:20270618
-DTEND;VALUE=DATE:20270621
-SUMMARY:🇵🇹 F1 第9戦 ポルトガルGP
+UID:f1-2027-r08-sq@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270604T143000Z
+DTEND:20270604T151400Z
+SUMMARY:🇲🇨 F1 第8戦 モナコGP｜スプリント予選
+LOCATION:モンテカルロ市街地コース（モナコ）
+DESCRIPTION:会場: モンテカルロ市街地コース（モナコ）\n
+ 備考: スプリント開催\n時刻: 主催者発表のセッション
+ 時刻（現地時刻をUTCに換算）\n出典: https://www.formula1.com/
+ en/racing/2027 / https://www.formula1.com/en/latest/article/official-grand
+ -prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r08-sprint@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270605T100000Z
+DTEND:20270605T110000Z
+SUMMARY:🇲🇨 F1 第8戦 モナコGP｜スプリント
+LOCATION:モンテカルロ市街地コース（モナコ）
+DESCRIPTION:会場: モンテカルロ市街地コース（モナコ）\n
+ 備考: スプリント開催\n時刻: 主催者発表のセッション
+ 時刻（現地時刻をUTCに換算）\n出典: https://www.formula1.com/
+ en/racing/2027 / https://www.formula1.com/en/latest/article/official-grand
+ -prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r08-q@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270605T140000Z
+DTEND:20270605T150000Z
+SUMMARY:🇲🇨 F1 第8戦 モナコGP｜予選
+LOCATION:モンテカルロ市街地コース（モナコ）
+DESCRIPTION:会場: モンテカルロ市街地コース（モナコ）\n
+ 備考: スプリント開催\n時刻: 主催者発表のセッション
+ 時刻（現地時刻をUTCに換算）\n出典: https://www.formula1.com/
+ en/racing/2027 / https://www.formula1.com/en/latest/article/official-grand
+ -prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r08-race@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270606T130000Z
+DTEND:20270606T150000Z
+SUMMARY:🇲🇨 F1 第8戦 モナコGP｜決勝
+LOCATION:モンテカルロ市街地コース（モナコ）
+DESCRIPTION:会場: モンテカルロ市街地コース（モナコ）\n
+ 備考: スプリント開催\n時刻: 主催者発表のセッション
+ 時刻（現地時刻をUTCに換算）\n出典: https://www.formula1.com/
+ en/racing/2027 / https://www.formula1.com/en/latest/article/official-grand
+ -prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r09-fp1@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270618T123000Z
+DTEND:20270618T133000Z
+SUMMARY:🇵🇹 F1 第9戦 ポルトガルGP｜フリー走行1
 LOCATION:アルガルベ・インターナショナル・サーキット（
  ポルトガル・ポルティマオ）
 DESCRIPTION:会場: アルガルベ・インターナショナル・サー
- キット（ポルトガル・ポルティマオ）\nセッション時刻
- は未発表です。発表され次第、時刻入りの予定に置き
- 換わります。\n日程の範囲: 主催者発表の開催日程（金
- 〜日。ラスベガスは木〜土）\n状況: 全24戦の日程は2026
- 年9月16日発表。セッション開始時刻は未発表。\n出典: h
- ttps://www.formula1.com/en/racing/2027
+ キット（ポルトガル・ポルティマオ）\n時刻: 主催者発
+ 表のセッション時刻（現地時刻をUTCに換算）\n出典: http
+ s://www.formula1.com/en/racing/2027 / https://www.formula1.com/en/latest/a
+ rticle/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmy
+ NMmlfKoSXqRXuP6G
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f1-2027-r10@race-calendar-2027
-DTSTAMP:20261129T082559Z
-DTSTART;VALUE=DATE:20270702
-DTEND;VALUE=DATE:20270705
-SUMMARY:🇬🇧 F1 第10戦 イギリスGP
+UID:f1-2027-r09-fp2@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270618T160000Z
+DTEND:20270618T170000Z
+SUMMARY:🇵🇹 F1 第9戦 ポルトガルGP｜フリー走行2
+LOCATION:アルガルベ・インターナショナル・サーキット（
+ ポルトガル・ポルティマオ）
+DESCRIPTION:会場: アルガルベ・インターナショナル・サー
+ キット（ポルトガル・ポルティマオ）\n時刻: 主催者発
+ 表のセッション時刻（現地時刻をUTCに換算）\n出典: http
+ s://www.formula1.com/en/racing/2027 / https://www.formula1.com/en/latest/a
+ rticle/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmy
+ NMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r09-fp3@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270619T113000Z
+DTEND:20270619T123000Z
+SUMMARY:🇵🇹 F1 第9戦 ポルトガルGP｜フリー走行3
+LOCATION:アルガルベ・インターナショナル・サーキット（
+ ポルトガル・ポルティマオ）
+DESCRIPTION:会場: アルガルベ・インターナショナル・サー
+ キット（ポルトガル・ポルティマオ）\n時刻: 主催者発
+ 表のセッション時刻（現地時刻をUTCに換算）\n出典: http
+ s://www.formula1.com/en/racing/2027 / https://www.formula1.com/en/latest/a
+ rticle/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmy
+ NMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r09-q@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270619T150000Z
+DTEND:20270619T160000Z
+SUMMARY:🇵🇹 F1 第9戦 ポルトガルGP｜予選
+LOCATION:アルガルベ・インターナショナル・サーキット（
+ ポルトガル・ポルティマオ）
+DESCRIPTION:会場: アルガルベ・インターナショナル・サー
+ キット（ポルトガル・ポルティマオ）\n時刻: 主催者発
+ 表のセッション時刻（現地時刻をUTCに換算）\n出典: http
+ s://www.formula1.com/en/racing/2027 / https://www.formula1.com/en/latest/a
+ rticle/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmy
+ NMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r09-race@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270620T140000Z
+DTEND:20270620T160000Z
+SUMMARY:🇵🇹 F1 第9戦 ポルトガルGP｜決勝
+LOCATION:アルガルベ・インターナショナル・サーキット（
+ ポルトガル・ポルティマオ）
+DESCRIPTION:会場: アルガルベ・インターナショナル・サー
+ キット（ポルトガル・ポルティマオ）\n時刻: 主催者発
+ 表のセッション時刻（現地時刻をUTCに換算）\n出典: http
+ s://www.formula1.com/en/racing/2027 / https://www.formula1.com/en/latest/a
+ rticle/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmy
+ NMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r10-fp1@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270702T113000Z
+DTEND:20270702T123000Z
+SUMMARY:🇬🇧 F1 第10戦 イギリスGP｜フリー走行1
 LOCATION:シルバーストン・サーキット（イギリス・シルバ
  ーストン）
 DESCRIPTION:会場: シルバーストン・サーキット（イギリス
- ・シルバーストン）\n備考: スプリント開催\nセッショ
- ン時刻は未発表です。発表され次第、時刻入りの予定
- に置き換わります。\n日程の範囲: 主催者発表の開催日
- 程（金〜日。ラスベガスは木〜土）\n状況: 全24戦の日
- 程は2026年9月16日発表。セッション開始時刻は未発表。\
- n出典: https://www.formula1.com/en/racing/2027
+ ・シルバーストン）\n備考: スプリント開催\n時刻: 主催
+ 者発表のセッション時刻（現地時刻をUTCに換算）\n出典
+ : https://www.formula1.com/en/racing/2027 / https://www.formula1.com/en/la
+ test/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.
+ 1rQfmyNMmlfKoSXqRXuP6G
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f1-2027-r11@race-calendar-2027
-DTSTAMP:20261129T082559Z
-DTSTART;VALUE=DATE:20270709
-DTEND;VALUE=DATE:20270712
-SUMMARY:🇦🇹 F1 第11戦 オーストリアGP
+UID:f1-2027-r10-sq@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270702T153000Z
+DTEND:20270702T161400Z
+SUMMARY:🇬🇧 F1 第10戦 イギリスGP｜スプリント予選
+LOCATION:シルバーストン・サーキット（イギリス・シルバ
+ ーストン）
+DESCRIPTION:会場: シルバーストン・サーキット（イギリス
+ ・シルバーストン）\n備考: スプリント開催\n時刻: 主催
+ 者発表のセッション時刻（現地時刻をUTCに換算）\n出典
+ : https://www.formula1.com/en/racing/2027 / https://www.formula1.com/en/la
+ test/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.
+ 1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r10-sprint@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270703T110000Z
+DTEND:20270703T120000Z
+SUMMARY:🇬🇧 F1 第10戦 イギリスGP｜スプリント
+LOCATION:シルバーストン・サーキット（イギリス・シルバ
+ ーストン）
+DESCRIPTION:会場: シルバーストン・サーキット（イギリス
+ ・シルバーストン）\n備考: スプリント開催\n時刻: 主催
+ 者発表のセッション時刻（現地時刻をUTCに換算）\n出典
+ : https://www.formula1.com/en/racing/2027 / https://www.formula1.com/en/la
+ test/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.
+ 1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r10-q@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270703T150000Z
+DTEND:20270703T160000Z
+SUMMARY:🇬🇧 F1 第10戦 イギリスGP｜予選
+LOCATION:シルバーストン・サーキット（イギリス・シルバ
+ ーストン）
+DESCRIPTION:会場: シルバーストン・サーキット（イギリス
+ ・シルバーストン）\n備考: スプリント開催\n時刻: 主催
+ 者発表のセッション時刻（現地時刻をUTCに換算）\n出典
+ : https://www.formula1.com/en/racing/2027 / https://www.formula1.com/en/la
+ test/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.
+ 1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r10-race@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270704T140000Z
+DTEND:20270704T160000Z
+SUMMARY:🇬🇧 F1 第10戦 イギリスGP｜決勝
+LOCATION:シルバーストン・サーキット（イギリス・シルバ
+ ーストン）
+DESCRIPTION:会場: シルバーストン・サーキット（イギリス
+ ・シルバーストン）\n備考: スプリント開催\n時刻: 主催
+ 者発表のセッション時刻（現地時刻をUTCに換算）\n出典
+ : https://www.formula1.com/en/racing/2027 / https://www.formula1.com/en/la
+ test/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.
+ 1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r11-fp1@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270709T113000Z
+DTEND:20270709T123000Z
+SUMMARY:🇦🇹 F1 第11戦 オーストリアGP｜フリー走行1
 LOCATION:レッドブル・リンク（オーストリア・シュピール
  ベルク）
 DESCRIPTION:会場: レッドブル・リンク（オーストリア・シ
- ュピールベルク）\nセッション時刻は未発表です。発表
- され次第、時刻入りの予定に置き換わります。\n日程の
- 範囲: 主催者発表の開催日程（金〜日。ラスベガスは木
- 〜土）\n状況: 全24戦の日程は2026年9月16日発表。セッシ
- ョン開始時刻は未発表。\n出典: https://www.formula1.com/en/rac
- ing/2027
+ ュピールベルク）\n時刻: 主催者発表のセッション時刻
+ （現地時刻をUTCに換算）\n出典: https://www.formula1.com/en/rac
+ ing/2027 / https://www.formula1.com/en/latest/article/official-grand-prix-
+ start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f1-2027-r12@race-calendar-2027
-DTSTAMP:20261129T082559Z
-DTSTART;VALUE=DATE:20270723
-DTEND;VALUE=DATE:20270726
-SUMMARY:🇧🇪 F1 第12戦 ベルギーGP
+UID:f1-2027-r11-fp2@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270709T150000Z
+DTEND:20270709T160000Z
+SUMMARY:🇦🇹 F1 第11戦 オーストリアGP｜フリー走行2
+LOCATION:レッドブル・リンク（オーストリア・シュピール
+ ベルク）
+DESCRIPTION:会場: レッドブル・リンク（オーストリア・シ
+ ュピールベルク）\n時刻: 主催者発表のセッション時刻
+ （現地時刻をUTCに換算）\n出典: https://www.formula1.com/en/rac
+ ing/2027 / https://www.formula1.com/en/latest/article/official-grand-prix-
+ start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r11-fp3@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270710T103000Z
+DTEND:20270710T113000Z
+SUMMARY:🇦🇹 F1 第11戦 オーストリアGP｜フリー走行3
+LOCATION:レッドブル・リンク（オーストリア・シュピール
+ ベルク）
+DESCRIPTION:会場: レッドブル・リンク（オーストリア・シ
+ ュピールベルク）\n時刻: 主催者発表のセッション時刻
+ （現地時刻をUTCに換算）\n出典: https://www.formula1.com/en/rac
+ ing/2027 / https://www.formula1.com/en/latest/article/official-grand-prix-
+ start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r11-q@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270710T140000Z
+DTEND:20270710T150000Z
+SUMMARY:🇦🇹 F1 第11戦 オーストリアGP｜予選
+LOCATION:レッドブル・リンク（オーストリア・シュピール
+ ベルク）
+DESCRIPTION:会場: レッドブル・リンク（オーストリア・シ
+ ュピールベルク）\n時刻: 主催者発表のセッション時刻
+ （現地時刻をUTCに換算）\n出典: https://www.formula1.com/en/rac
+ ing/2027 / https://www.formula1.com/en/latest/article/official-grand-prix-
+ start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r11-race@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270711T130000Z
+DTEND:20270711T150000Z
+SUMMARY:🇦🇹 F1 第11戦 オーストリアGP｜決勝
+LOCATION:レッドブル・リンク（オーストリア・シュピール
+ ベルク）
+DESCRIPTION:会場: レッドブル・リンク（オーストリア・シ
+ ュピールベルク）\n時刻: 主催者発表のセッション時刻
+ （現地時刻をUTCに換算）\n出典: https://www.formula1.com/en/rac
+ ing/2027 / https://www.formula1.com/en/latest/article/official-grand-prix-
+ start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r12-fp1@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270723T113000Z
+DTEND:20270723T123000Z
+SUMMARY:🇧🇪 F1 第12戦 ベルギーGP｜フリー走行1
 LOCATION:スパ・フランコルシャン（ベルギー・スパ）
 DESCRIPTION:会場: スパ・フランコルシャン（ベルギー・ス
- パ）\nセッション時刻は未発表です。発表され次第、時
- 刻入りの予定に置き換わります。\n日程の範囲: 主催者
- 発表の開催日程（金〜日。ラスベガスは木〜土）\n状況
- : 全24戦の日程は2026年9月16日発表。セッション開始時刻
- は未発表。\n出典: https://www.formula1.com/en/racing/2027
+ パ）\n時刻: 主催者発表のセッション時刻（現地時刻をU
+ TCに換算）\n出典: https://www.formula1.com/en/racing/2027 / https://
+ www.formula1.com/en/latest/article/official-grand-prix-start-times-for-202
+ 7-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f1-2027-r13@race-calendar-2027
-DTSTAMP:20261129T082559Z
-DTSTART;VALUE=DATE:20270730
-DTEND;VALUE=DATE:20270802
-SUMMARY:🇭🇺 F1 第13戦 ハンガリーGP
+UID:f1-2027-r12-fp2@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270723T150000Z
+DTEND:20270723T160000Z
+SUMMARY:🇧🇪 F1 第12戦 ベルギーGP｜フリー走行2
+LOCATION:スパ・フランコルシャン（ベルギー・スパ）
+DESCRIPTION:会場: スパ・フランコルシャン（ベルギー・ス
+ パ）\n時刻: 主催者発表のセッション時刻（現地時刻をU
+ TCに換算）\n出典: https://www.formula1.com/en/racing/2027 / https://
+ www.formula1.com/en/latest/article/official-grand-prix-start-times-for-202
+ 7-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r12-fp3@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270724T103000Z
+DTEND:20270724T113000Z
+SUMMARY:🇧🇪 F1 第12戦 ベルギーGP｜フリー走行3
+LOCATION:スパ・フランコルシャン（ベルギー・スパ）
+DESCRIPTION:会場: スパ・フランコルシャン（ベルギー・ス
+ パ）\n時刻: 主催者発表のセッション時刻（現地時刻をU
+ TCに換算）\n出典: https://www.formula1.com/en/racing/2027 / https://
+ www.formula1.com/en/latest/article/official-grand-prix-start-times-for-202
+ 7-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r12-q@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270724T140000Z
+DTEND:20270724T150000Z
+SUMMARY:🇧🇪 F1 第12戦 ベルギーGP｜予選
+LOCATION:スパ・フランコルシャン（ベルギー・スパ）
+DESCRIPTION:会場: スパ・フランコルシャン（ベルギー・ス
+ パ）\n時刻: 主催者発表のセッション時刻（現地時刻をU
+ TCに換算）\n出典: https://www.formula1.com/en/racing/2027 / https://
+ www.formula1.com/en/latest/article/official-grand-prix-start-times-for-202
+ 7-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r12-race@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270725T130000Z
+DTEND:20270725T150000Z
+SUMMARY:🇧🇪 F1 第12戦 ベルギーGP｜決勝
+LOCATION:スパ・フランコルシャン（ベルギー・スパ）
+DESCRIPTION:会場: スパ・フランコルシャン（ベルギー・ス
+ パ）\n時刻: 主催者発表のセッション時刻（現地時刻をU
+ TCに換算）\n出典: https://www.formula1.com/en/racing/2027 / https://
+ www.formula1.com/en/latest/article/official-grand-prix-start-times-for-202
+ 7-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r13-fp1@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270730T113000Z
+DTEND:20270730T123000Z
+SUMMARY:🇭🇺 F1 第13戦 ハンガリーGP｜フリー走行1
 LOCATION:ハンガロリンク（ハンガリー・ブダペスト近郊）
 DESCRIPTION:会場: ハンガロリンク（ハンガリー・ブダペス
- ト近郊）\nセッション時刻は未発表です。発表され次第
- 、時刻入りの予定に置き換わります。\n日程の範囲: 主
- 催者発表の開催日程（金〜日。ラスベガスは木〜土）\n
- 状況: 全24戦の日程は2026年9月16日発表。セッション開始
- 時刻は未発表。\n出典: https://www.formula1.com/en/racing/2027
+ ト近郊）\n時刻: 主催者発表のセッション時刻（現地時
+ 刻をUTCに換算）\n出典: https://www.formula1.com/en/racing/2027 / h
+ ttps://www.formula1.com/en/latest/article/official-grand-prix-start-times-
+ for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f1-2027-r14@race-calendar-2027
-DTSTAMP:20261129T082559Z
-DTSTART;VALUE=DATE:20270903
-DTEND;VALUE=DATE:20270906
-SUMMARY:🇮🇹 F1 第14戦 イタリアGP
+UID:f1-2027-r13-fp2@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270730T150000Z
+DTEND:20270730T160000Z
+SUMMARY:🇭🇺 F1 第13戦 ハンガリーGP｜フリー走行2
+LOCATION:ハンガロリンク（ハンガリー・ブダペスト近郊）
+DESCRIPTION:会場: ハンガロリンク（ハンガリー・ブダペス
+ ト近郊）\n時刻: 主催者発表のセッション時刻（現地時
+ 刻をUTCに換算）\n出典: https://www.formula1.com/en/racing/2027 / h
+ ttps://www.formula1.com/en/latest/article/official-grand-prix-start-times-
+ for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r13-fp3@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270731T103000Z
+DTEND:20270731T113000Z
+SUMMARY:🇭🇺 F1 第13戦 ハンガリーGP｜フリー走行3
+LOCATION:ハンガロリンク（ハンガリー・ブダペスト近郊）
+DESCRIPTION:会場: ハンガロリンク（ハンガリー・ブダペス
+ ト近郊）\n時刻: 主催者発表のセッション時刻（現地時
+ 刻をUTCに換算）\n出典: https://www.formula1.com/en/racing/2027 / h
+ ttps://www.formula1.com/en/latest/article/official-grand-prix-start-times-
+ for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r13-q@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270731T140000Z
+DTEND:20270731T150000Z
+SUMMARY:🇭🇺 F1 第13戦 ハンガリーGP｜予選
+LOCATION:ハンガロリンク（ハンガリー・ブダペスト近郊）
+DESCRIPTION:会場: ハンガロリンク（ハンガリー・ブダペス
+ ト近郊）\n時刻: 主催者発表のセッション時刻（現地時
+ 刻をUTCに換算）\n出典: https://www.formula1.com/en/racing/2027 / h
+ ttps://www.formula1.com/en/latest/article/official-grand-prix-start-times-
+ for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r13-race@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270801T130000Z
+DTEND:20270801T150000Z
+SUMMARY:🇭🇺 F1 第13戦 ハンガリーGP｜決勝
+LOCATION:ハンガロリンク（ハンガリー・ブダペスト近郊）
+DESCRIPTION:会場: ハンガロリンク（ハンガリー・ブダペス
+ ト近郊）\n時刻: 主催者発表のセッション時刻（現地時
+ 刻をUTCに換算）\n出典: https://www.formula1.com/en/racing/2027 / h
+ ttps://www.formula1.com/en/latest/article/official-grand-prix-start-times-
+ for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r14-fp1@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270903T103000Z
+DTEND:20270903T113000Z
+SUMMARY:🇮🇹 F1 第14戦 イタリアGP｜フリー走行1
 LOCATION:モンツァ・サーキット（イタリア・モンツァ）
 DESCRIPTION:会場: モンツァ・サーキット（イタリア・モン
- ツァ）\n備考: スプリント開催\nセッション時刻は未発
- 表です。発表され次第、時刻入りの予定に置き換わり
- ます。\n日程の範囲: 主催者発表の開催日程（金〜日。
- ラスベガスは木〜土）\n状況: 全24戦の日程は2026年9月16
- 日発表。セッション開始時刻は未発表。\n出典: https://ww
- w.formula1.com/en/racing/2027
+ ツァ）\n備考: スプリント開催\n時刻: 主催者発表のセッ
+ ション時刻（現地時刻をUTCに換算）\n出典: https://www.form
+ ula1.com/en/racing/2027 / https://www.formula1.com/en/latest/article/offic
+ ial-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRX
+ uP6G
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f1-2027-r15@race-calendar-2027
-DTSTAMP:20261129T082559Z
-DTSTART;VALUE=DATE:20270910
-DTEND;VALUE=DATE:20270913
-SUMMARY:🇪🇸 F1 第15戦 スペインGP
+UID:f1-2027-r14-sq@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270903T143000Z
+DTEND:20270903T151400Z
+SUMMARY:🇮🇹 F1 第14戦 イタリアGP｜スプリント予選
+LOCATION:モンツァ・サーキット（イタリア・モンツァ）
+DESCRIPTION:会場: モンツァ・サーキット（イタリア・モン
+ ツァ）\n備考: スプリント開催\n時刻: 主催者発表のセッ
+ ション時刻（現地時刻をUTCに換算）\n出典: https://www.form
+ ula1.com/en/racing/2027 / https://www.formula1.com/en/latest/article/offic
+ ial-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRX
+ uP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r14-sprint@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270904T100000Z
+DTEND:20270904T110000Z
+SUMMARY:🇮🇹 F1 第14戦 イタリアGP｜スプリント
+LOCATION:モンツァ・サーキット（イタリア・モンツァ）
+DESCRIPTION:会場: モンツァ・サーキット（イタリア・モン
+ ツァ）\n備考: スプリント開催\n時刻: 主催者発表のセッ
+ ション時刻（現地時刻をUTCに換算）\n出典: https://www.form
+ ula1.com/en/racing/2027 / https://www.formula1.com/en/latest/article/offic
+ ial-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRX
+ uP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r14-q@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270904T140000Z
+DTEND:20270904T150000Z
+SUMMARY:🇮🇹 F1 第14戦 イタリアGP｜予選
+LOCATION:モンツァ・サーキット（イタリア・モンツァ）
+DESCRIPTION:会場: モンツァ・サーキット（イタリア・モン
+ ツァ）\n備考: スプリント開催\n時刻: 主催者発表のセッ
+ ション時刻（現地時刻をUTCに換算）\n出典: https://www.form
+ ula1.com/en/racing/2027 / https://www.formula1.com/en/latest/article/offic
+ ial-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRX
+ uP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r14-race@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270905T130000Z
+DTEND:20270905T150000Z
+SUMMARY:🇮🇹 F1 第14戦 イタリアGP｜決勝
+LOCATION:モンツァ・サーキット（イタリア・モンツァ）
+DESCRIPTION:会場: モンツァ・サーキット（イタリア・モン
+ ツァ）\n備考: スプリント開催\n時刻: 主催者発表のセッ
+ ション時刻（現地時刻をUTCに換算）\n出典: https://www.form
+ ula1.com/en/racing/2027 / https://www.formula1.com/en/latest/article/offic
+ ial-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRX
+ uP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r15-fp1@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270910T113000Z
+DTEND:20270910T123000Z
+SUMMARY:🇪🇸 F1 第15戦 スペインGP｜フリー走行1
 LOCATION:マドリード（マドリング）（スペイン・マドリー
  ド）
 DESCRIPTION:会場: マドリード（マドリング）（スペイン・
- マドリード）\nセッション時刻は未発表です。発表され
- 次第、時刻入りの予定に置き換わります。\n日程の範囲
- : 主催者発表の開催日程（金〜日。ラスベガスは木〜土
- ）\n状況: 全24戦の日程は2026年9月16日発表。セッション
- 開始時刻は未発表。\n出典: https://www.formula1.com/en/racing/20
- 27
+ マドリード）\n時刻: 主催者発表のセッション時刻（現
+ 地時刻をUTCに換算）\n出典: https://www.formula1.com/en/racing/20
+ 27 / https://www.formula1.com/en/latest/article/official-grand-prix-start-
+ times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f1-2027-r16@race-calendar-2027
-DTSTAMP:20261129T082559Z
-DTSTART;VALUE=DATE:20270924
-DTEND;VALUE=DATE:20270927
-SUMMARY:🇦🇿 F1 第16戦 アゼルバイジャンGP
+UID:f1-2027-r15-fp2@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270910T150000Z
+DTEND:20270910T160000Z
+SUMMARY:🇪🇸 F1 第15戦 スペインGP｜フリー走行2
+LOCATION:マドリード（マドリング）（スペイン・マドリー
+ ド）
+DESCRIPTION:会場: マドリード（マドリング）（スペイン・
+ マドリード）\n時刻: 主催者発表のセッション時刻（現
+ 地時刻をUTCに換算）\n出典: https://www.formula1.com/en/racing/20
+ 27 / https://www.formula1.com/en/latest/article/official-grand-prix-start-
+ times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r15-fp3@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270911T103000Z
+DTEND:20270911T113000Z
+SUMMARY:🇪🇸 F1 第15戦 スペインGP｜フリー走行3
+LOCATION:マドリード（マドリング）（スペイン・マドリー
+ ド）
+DESCRIPTION:会場: マドリード（マドリング）（スペイン・
+ マドリード）\n時刻: 主催者発表のセッション時刻（現
+ 地時刻をUTCに換算）\n出典: https://www.formula1.com/en/racing/20
+ 27 / https://www.formula1.com/en/latest/article/official-grand-prix-start-
+ times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r15-q@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270911T140000Z
+DTEND:20270911T150000Z
+SUMMARY:🇪🇸 F1 第15戦 スペインGP｜予選
+LOCATION:マドリード（マドリング）（スペイン・マドリー
+ ド）
+DESCRIPTION:会場: マドリード（マドリング）（スペイン・
+ マドリード）\n時刻: 主催者発表のセッション時刻（現
+ 地時刻をUTCに換算）\n出典: https://www.formula1.com/en/racing/20
+ 27 / https://www.formula1.com/en/latest/article/official-grand-prix-start-
+ times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r15-race@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270912T130000Z
+DTEND:20270912T150000Z
+SUMMARY:🇪🇸 F1 第15戦 スペインGP｜決勝
+LOCATION:マドリード（マドリング）（スペイン・マドリー
+ ド）
+DESCRIPTION:会場: マドリード（マドリング）（スペイン・
+ マドリード）\n時刻: 主催者発表のセッション時刻（現
+ 地時刻をUTCに換算）\n出典: https://www.formula1.com/en/racing/20
+ 27 / https://www.formula1.com/en/latest/article/official-grand-prix-start-
+ times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r16-fp1@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270924T083000Z
+DTEND:20270924T093000Z
+SUMMARY:🇦🇿 F1 第16戦 アゼルバイジャンGP｜フリー走行1
 LOCATION:バクー市街地コース（アゼルバイジャン・バクー
  ）
 DESCRIPTION:会場: バクー市街地コース（アゼルバイジャン
- ・バクー）\nセッション時刻は未発表です。発表され次
- 第、時刻入りの予定に置き換わります。\n日程の範囲: 
- 主催者発表の開催日程（金〜日。ラスベガスは木〜土
- ）\n状況: 全24戦の日程は2026年9月16日発表。セッション
- 開始時刻は未発表。\n出典: https://www.formula1.com/en/racing/20
- 27
+ ・バクー）\n時刻: 主催者発表のセッション時刻（現地
+ 時刻をUTCに換算）\n出典: https://www.formula1.com/en/racing/2027 
+ / https://www.formula1.com/en/latest/article/official-grand-prix-start-tim
+ es-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f1-2027-r17@race-calendar-2027
-DTSTAMP:20261129T082559Z
-DTSTART;VALUE=DATE:20271001
-DTEND;VALUE=DATE:20271004
-SUMMARY:🇹🇷 F1 第17戦 トルコGP
+UID:f1-2027-r16-fp2@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270924T120000Z
+DTEND:20270924T130000Z
+SUMMARY:🇦🇿 F1 第16戦 アゼルバイジャンGP｜フリー走行2
+LOCATION:バクー市街地コース（アゼルバイジャン・バクー
+ ）
+DESCRIPTION:会場: バクー市街地コース（アゼルバイジャン
+ ・バクー）\n時刻: 主催者発表のセッション時刻（現地
+ 時刻をUTCに換算）\n出典: https://www.formula1.com/en/racing/2027 
+ / https://www.formula1.com/en/latest/article/official-grand-prix-start-tim
+ es-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r16-fp3@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270925T083000Z
+DTEND:20270925T093000Z
+SUMMARY:🇦🇿 F1 第16戦 アゼルバイジャンGP｜フリー走行3
+LOCATION:バクー市街地コース（アゼルバイジャン・バクー
+ ）
+DESCRIPTION:会場: バクー市街地コース（アゼルバイジャン
+ ・バクー）\n時刻: 主催者発表のセッション時刻（現地
+ 時刻をUTCに換算）\n出典: https://www.formula1.com/en/racing/2027 
+ / https://www.formula1.com/en/latest/article/official-grand-prix-start-tim
+ es-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r16-q@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270925T120000Z
+DTEND:20270925T130000Z
+SUMMARY:🇦🇿 F1 第16戦 アゼルバイジャンGP｜予選
+LOCATION:バクー市街地コース（アゼルバイジャン・バクー
+ ）
+DESCRIPTION:会場: バクー市街地コース（アゼルバイジャン
+ ・バクー）\n時刻: 主催者発表のセッション時刻（現地
+ 時刻をUTCに換算）\n出典: https://www.formula1.com/en/racing/2027 
+ / https://www.formula1.com/en/latest/article/official-grand-prix-start-tim
+ es-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r16-race@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20270926T110000Z
+DTEND:20270926T130000Z
+SUMMARY:🇦🇿 F1 第16戦 アゼルバイジャンGP｜決勝
+LOCATION:バクー市街地コース（アゼルバイジャン・バクー
+ ）
+DESCRIPTION:会場: バクー市街地コース（アゼルバイジャン
+ ・バクー）\n時刻: 主催者発表のセッション時刻（現地
+ 時刻をUTCに換算）\n出典: https://www.formula1.com/en/racing/2027 
+ / https://www.formula1.com/en/latest/article/official-grand-prix-start-tim
+ es-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r17-fp1@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271001T103000Z
+DTEND:20271001T113000Z
+SUMMARY:🇹🇷 F1 第17戦 トルコGP｜フリー走行1
 LOCATION:イスタンブール・パーク（トルコ・イスタンブー
  ル）
 DESCRIPTION:会場: イスタンブール・パーク（トルコ・イス
- タンブール）\nセッション時刻は未発表です。発表され
- 次第、時刻入りの予定に置き換わります。\n日程の範囲
- : 主催者発表の開催日程（金〜日。ラスベガスは木〜土
- ）\n状況: 全24戦の日程は2026年9月16日発表。セッション
- 開始時刻は未発表。\n出典: https://www.formula1.com/en/racing/20
- 27
+ タンブール）\n時刻: 主催者発表のセッション時刻（現
+ 地時刻をUTCに換算）\n出典: https://www.formula1.com/en/racing/20
+ 27 / https://www.formula1.com/en/latest/article/official-grand-prix-start-
+ times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f1-2027-r18@race-calendar-2027
-DTSTAMP:20261129T082559Z
-DTSTART;VALUE=DATE:20271008
-DTEND;VALUE=DATE:20271011
-SUMMARY:🇸🇬 F1 第18戦 シンガポールGP
+UID:f1-2027-r17-fp2@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271001T140000Z
+DTEND:20271001T150000Z
+SUMMARY:🇹🇷 F1 第17戦 トルコGP｜フリー走行2
+LOCATION:イスタンブール・パーク（トルコ・イスタンブー
+ ル）
+DESCRIPTION:会場: イスタンブール・パーク（トルコ・イス
+ タンブール）\n時刻: 主催者発表のセッション時刻（現
+ 地時刻をUTCに換算）\n出典: https://www.formula1.com/en/racing/20
+ 27 / https://www.formula1.com/en/latest/article/official-grand-prix-start-
+ times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r17-fp3@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271002T093000Z
+DTEND:20271002T103000Z
+SUMMARY:🇹🇷 F1 第17戦 トルコGP｜フリー走行3
+LOCATION:イスタンブール・パーク（トルコ・イスタンブー
+ ル）
+DESCRIPTION:会場: イスタンブール・パーク（トルコ・イス
+ タンブール）\n時刻: 主催者発表のセッション時刻（現
+ 地時刻をUTCに換算）\n出典: https://www.formula1.com/en/racing/20
+ 27 / https://www.formula1.com/en/latest/article/official-grand-prix-start-
+ times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r17-q@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271002T130000Z
+DTEND:20271002T140000Z
+SUMMARY:🇹🇷 F1 第17戦 トルコGP｜予選
+LOCATION:イスタンブール・パーク（トルコ・イスタンブー
+ ル）
+DESCRIPTION:会場: イスタンブール・パーク（トルコ・イス
+ タンブール）\n時刻: 主催者発表のセッション時刻（現
+ 地時刻をUTCに換算）\n出典: https://www.formula1.com/en/racing/20
+ 27 / https://www.formula1.com/en/latest/article/official-grand-prix-start-
+ times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r17-race@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271003T120000Z
+DTEND:20271003T140000Z
+SUMMARY:🇹🇷 F1 第17戦 トルコGP｜決勝
+LOCATION:イスタンブール・パーク（トルコ・イスタンブー
+ ル）
+DESCRIPTION:会場: イスタンブール・パーク（トルコ・イス
+ タンブール）\n時刻: 主催者発表のセッション時刻（現
+ 地時刻をUTCに換算）\n出典: https://www.formula1.com/en/racing/20
+ 27 / https://www.formula1.com/en/latest/article/official-grand-prix-start-
+ times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r18-fp1@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271008T093000Z
+DTEND:20271008T103000Z
+SUMMARY:🇸🇬 F1 第18戦 シンガポールGP｜フリー走行1
 LOCATION:マリーナベイ市街地コース（シンガポール）
 DESCRIPTION:会場: マリーナベイ市街地コース（シンガポー
- ル）\nセッション時刻は未発表です。発表され次第、時
- 刻入りの予定に置き換わります。\n日程の範囲: 主催者
- 発表の開催日程（金〜日。ラスベガスは木〜土）\n状況
- : 全24戦の日程は2026年9月16日発表。セッション開始時刻
- は未発表。\n出典: https://www.formula1.com/en/racing/2027
+ ル）\n時刻: 主催者発表のセッション時刻（現地時刻をU
+ TCに換算）\n出典: https://www.formula1.com/en/racing/2027 / https://
+ www.formula1.com/en/latest/article/official-grand-prix-start-times-for-202
+ 7-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f1-2027-r19@race-calendar-2027
-DTSTAMP:20261129T082559Z
-DTSTART;VALUE=DATE:20271022
-DTEND;VALUE=DATE:20271025
-SUMMARY:🇺🇸 F1 第19戦 アメリカGP
+UID:f1-2027-r18-fp2@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271008T130000Z
+DTEND:20271008T140000Z
+SUMMARY:🇸🇬 F1 第18戦 シンガポールGP｜フリー走行2
+LOCATION:マリーナベイ市街地コース（シンガポール）
+DESCRIPTION:会場: マリーナベイ市街地コース（シンガポー
+ ル）\n時刻: 主催者発表のセッション時刻（現地時刻をU
+ TCに換算）\n出典: https://www.formula1.com/en/racing/2027 / https://
+ www.formula1.com/en/latest/article/official-grand-prix-start-times-for-202
+ 7-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r18-fp3@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271009T093000Z
+DTEND:20271009T103000Z
+SUMMARY:🇸🇬 F1 第18戦 シンガポールGP｜フリー走行3
+LOCATION:マリーナベイ市街地コース（シンガポール）
+DESCRIPTION:会場: マリーナベイ市街地コース（シンガポー
+ ル）\n時刻: 主催者発表のセッション時刻（現地時刻をU
+ TCに換算）\n出典: https://www.formula1.com/en/racing/2027 / https://
+ www.formula1.com/en/latest/article/official-grand-prix-start-times-for-202
+ 7-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r18-q@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271009T130000Z
+DTEND:20271009T140000Z
+SUMMARY:🇸🇬 F1 第18戦 シンガポールGP｜予選
+LOCATION:マリーナベイ市街地コース（シンガポール）
+DESCRIPTION:会場: マリーナベイ市街地コース（シンガポー
+ ル）\n時刻: 主催者発表のセッション時刻（現地時刻をU
+ TCに換算）\n出典: https://www.formula1.com/en/racing/2027 / https://
+ www.formula1.com/en/latest/article/official-grand-prix-start-times-for-202
+ 7-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r18-race@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271010T120000Z
+DTEND:20271010T140000Z
+SUMMARY:🇸🇬 F1 第18戦 シンガポールGP｜決勝
+LOCATION:マリーナベイ市街地コース（シンガポール）
+DESCRIPTION:会場: マリーナベイ市街地コース（シンガポー
+ ル）\n時刻: 主催者発表のセッション時刻（現地時刻をU
+ TCに換算）\n出典: https://www.formula1.com/en/racing/2027 / https://
+ www.formula1.com/en/latest/article/official-grand-prix-start-times-for-202
+ 7-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r19-fp1@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271022T173000Z
+DTEND:20271022T183000Z
+SUMMARY:🇺🇸 F1 第19戦 アメリカGP｜フリー走行1
 LOCATION:サーキット・オブ・ジ・アメリカズ（アメリカ・
  オースティン）
 DESCRIPTION:会場: サーキット・オブ・ジ・アメリカズ（ア
- メリカ・オースティン）\nセッション時刻は未発表です
- 。発表され次第、時刻入りの予定に置き換わります。\n
- 日程の範囲: 主催者発表の開催日程（金〜日。ラスベガ
- スは木〜土）\n状況: 全24戦の日程は2026年9月16日発表。
- セッション開始時刻は未発表。\n出典: https://www.formula1.c
- om/en/racing/2027
+ メリカ・オースティン）\n時刻: 主催者発表のセッショ
+ ン時刻（現地時刻をUTCに換算）\n出典: https://www.formula1.c
+ om/en/racing/2027 / https://www.formula1.com/en/latest/article/official-gr
+ and-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f1-2027-r20@race-calendar-2027
-DTSTAMP:20261129T082559Z
-DTSTART;VALUE=DATE:20271029
-DTEND;VALUE=DATE:20271101
-SUMMARY:🇲🇽 F1 第20戦 メキシコシティGP
+UID:f1-2027-r19-fp2@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271022T210000Z
+DTEND:20271022T220000Z
+SUMMARY:🇺🇸 F1 第19戦 アメリカGP｜フリー走行2
+LOCATION:サーキット・オブ・ジ・アメリカズ（アメリカ・
+ オースティン）
+DESCRIPTION:会場: サーキット・オブ・ジ・アメリカズ（ア
+ メリカ・オースティン）\n時刻: 主催者発表のセッショ
+ ン時刻（現地時刻をUTCに換算）\n出典: https://www.formula1.c
+ om/en/racing/2027 / https://www.formula1.com/en/latest/article/official-gr
+ and-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r19-fp3@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271023T173000Z
+DTEND:20271023T183000Z
+SUMMARY:🇺🇸 F1 第19戦 アメリカGP｜フリー走行3
+LOCATION:サーキット・オブ・ジ・アメリカズ（アメリカ・
+ オースティン）
+DESCRIPTION:会場: サーキット・オブ・ジ・アメリカズ（ア
+ メリカ・オースティン）\n時刻: 主催者発表のセッショ
+ ン時刻（現地時刻をUTCに換算）\n出典: https://www.formula1.c
+ om/en/racing/2027 / https://www.formula1.com/en/latest/article/official-gr
+ and-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r19-q@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271023T210000Z
+DTEND:20271023T220000Z
+SUMMARY:🇺🇸 F1 第19戦 アメリカGP｜予選
+LOCATION:サーキット・オブ・ジ・アメリカズ（アメリカ・
+ オースティン）
+DESCRIPTION:会場: サーキット・オブ・ジ・アメリカズ（ア
+ メリカ・オースティン）\n時刻: 主催者発表のセッショ
+ ン時刻（現地時刻をUTCに換算）\n出典: https://www.formula1.c
+ om/en/racing/2027 / https://www.formula1.com/en/latest/article/official-gr
+ and-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r19-race@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271024T200000Z
+DTEND:20271024T220000Z
+SUMMARY:🇺🇸 F1 第19戦 アメリカGP｜決勝
+LOCATION:サーキット・オブ・ジ・アメリカズ（アメリカ・
+ オースティン）
+DESCRIPTION:会場: サーキット・オブ・ジ・アメリカズ（ア
+ メリカ・オースティン）\n時刻: 主催者発表のセッショ
+ ン時刻（現地時刻をUTCに換算）\n出典: https://www.formula1.c
+ om/en/racing/2027 / https://www.formula1.com/en/latest/article/official-gr
+ and-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r20-fp1@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271029T173000Z
+DTEND:20271029T183000Z
+SUMMARY:🇲🇽 F1 第20戦 メキシコシティGP｜フリー走行1
 LOCATION:エルマノス・ロドリゲス・サーキット（メキシコ
  ・メキシコシティ）
 DESCRIPTION:会場: エルマノス・ロドリゲス・サーキット（
- メキシコ・メキシコシティ）\nセッション時刻は未発表
- です。発表され次第、時刻入りの予定に置き換わりま
- す。\n日程の範囲: 主催者発表の開催日程（金〜日。ラ
- スベガスは木〜土）\n状況: 全24戦の日程は2026年9月16日
- 発表。セッション開始時刻は未発表。\n出典: https://www.f
- ormula1.com/en/racing/2027
+ メキシコ・メキシコシティ）\n時刻: 主催者発表のセッ
+ ション時刻（現地時刻をUTCに換算）\n出典: https://www.form
+ ula1.com/en/racing/2027 / https://www.formula1.com/en/latest/article/offic
+ ial-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRX
+ uP6G
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f1-2027-r21@race-calendar-2027
-DTSTAMP:20261129T082559Z
-DTSTART;VALUE=DATE:20271105
-DTEND;VALUE=DATE:20271108
-SUMMARY:🇧🇷 F1 第21戦 サンパウロGP
+UID:f1-2027-r20-fp2@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271029T210000Z
+DTEND:20271029T220000Z
+SUMMARY:🇲🇽 F1 第20戦 メキシコシティGP｜フリー走行2
+LOCATION:エルマノス・ロドリゲス・サーキット（メキシコ
+ ・メキシコシティ）
+DESCRIPTION:会場: エルマノス・ロドリゲス・サーキット（
+ メキシコ・メキシコシティ）\n時刻: 主催者発表のセッ
+ ション時刻（現地時刻をUTCに換算）\n出典: https://www.form
+ ula1.com/en/racing/2027 / https://www.formula1.com/en/latest/article/offic
+ ial-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRX
+ uP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r20-fp3@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271030T173000Z
+DTEND:20271030T183000Z
+SUMMARY:🇲🇽 F1 第20戦 メキシコシティGP｜フリー走行3
+LOCATION:エルマノス・ロドリゲス・サーキット（メキシコ
+ ・メキシコシティ）
+DESCRIPTION:会場: エルマノス・ロドリゲス・サーキット（
+ メキシコ・メキシコシティ）\n時刻: 主催者発表のセッ
+ ション時刻（現地時刻をUTCに換算）\n出典: https://www.form
+ ula1.com/en/racing/2027 / https://www.formula1.com/en/latest/article/offic
+ ial-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRX
+ uP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r20-q@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271030T210000Z
+DTEND:20271030T220000Z
+SUMMARY:🇲🇽 F1 第20戦 メキシコシティGP｜予選
+LOCATION:エルマノス・ロドリゲス・サーキット（メキシコ
+ ・メキシコシティ）
+DESCRIPTION:会場: エルマノス・ロドリゲス・サーキット（
+ メキシコ・メキシコシティ）\n時刻: 主催者発表のセッ
+ ション時刻（現地時刻をUTCに換算）\n出典: https://www.form
+ ula1.com/en/racing/2027 / https://www.formula1.com/en/latest/article/offic
+ ial-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRX
+ uP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r20-race@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271031T200000Z
+DTEND:20271031T220000Z
+SUMMARY:🇲🇽 F1 第20戦 メキシコシティGP｜決勝
+LOCATION:エルマノス・ロドリゲス・サーキット（メキシコ
+ ・メキシコシティ）
+DESCRIPTION:会場: エルマノス・ロドリゲス・サーキット（
+ メキシコ・メキシコシティ）\n時刻: 主催者発表のセッ
+ ション時刻（現地時刻をUTCに換算）\n出典: https://www.form
+ ula1.com/en/racing/2027 / https://www.formula1.com/en/latest/article/offic
+ ial-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRX
+ uP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r21-fp1@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271105T143000Z
+DTEND:20271105T153000Z
+SUMMARY:🇧🇷 F1 第21戦 サンパウロGP｜フリー走行1
 LOCATION:インテルラゴス・サーキット（ブラジル・サンパ
  ウロ）
 DESCRIPTION:会場: インテルラゴス・サーキット（ブラジル
- ・サンパウロ）\n備考: スプリント開催\nセッション時
- 刻は未発表です。発表され次第、時刻入りの予定に置
- き換わります。\n日程の範囲: 主催者発表の開催日程（
- 金〜日。ラスベガスは木〜土）\n状況: 全24戦の日程は20
- 26年9月16日発表。セッション開始時刻は未発表。\n出典:
-  https://www.formula1.com/en/racing/2027
+ ・サンパウロ）\n備考: スプリント開催\n時刻: 主催者発
+ 表のセッション時刻（現地時刻をUTCに換算）\n出典: http
+ s://www.formula1.com/en/racing/2027 / https://www.formula1.com/en/latest/a
+ rticle/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmy
+ NMmlfKoSXqRXuP6G
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f1-2027-r22@race-calendar-2027
-DTSTAMP:20261129T082559Z
-DTSTART;VALUE=DATE:20271118
-DTEND;VALUE=DATE:20271121
-SUMMARY:🇺🇸 F1 第22戦 ラスベガスGP
+UID:f1-2027-r21-sq@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271105T183000Z
+DTEND:20271105T191400Z
+SUMMARY:🇧🇷 F1 第21戦 サンパウロGP｜スプリント予選
+LOCATION:インテルラゴス・サーキット（ブラジル・サンパ
+ ウロ）
+DESCRIPTION:会場: インテルラゴス・サーキット（ブラジル
+ ・サンパウロ）\n備考: スプリント開催\n時刻: 主催者発
+ 表のセッション時刻（現地時刻をUTCに換算）\n出典: http
+ s://www.formula1.com/en/racing/2027 / https://www.formula1.com/en/latest/a
+ rticle/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmy
+ NMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r21-sprint@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271106T140000Z
+DTEND:20271106T150000Z
+SUMMARY:🇧🇷 F1 第21戦 サンパウロGP｜スプリント
+LOCATION:インテルラゴス・サーキット（ブラジル・サンパ
+ ウロ）
+DESCRIPTION:会場: インテルラゴス・サーキット（ブラジル
+ ・サンパウロ）\n備考: スプリント開催\n時刻: 主催者発
+ 表のセッション時刻（現地時刻をUTCに換算）\n出典: http
+ s://www.formula1.com/en/racing/2027 / https://www.formula1.com/en/latest/a
+ rticle/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmy
+ NMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r21-q@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271106T180000Z
+DTEND:20271106T190000Z
+SUMMARY:🇧🇷 F1 第21戦 サンパウロGP｜予選
+LOCATION:インテルラゴス・サーキット（ブラジル・サンパ
+ ウロ）
+DESCRIPTION:会場: インテルラゴス・サーキット（ブラジル
+ ・サンパウロ）\n備考: スプリント開催\n時刻: 主催者発
+ 表のセッション時刻（現地時刻をUTCに換算）\n出典: http
+ s://www.formula1.com/en/racing/2027 / https://www.formula1.com/en/latest/a
+ rticle/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmy
+ NMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r21-race@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271107T170000Z
+DTEND:20271107T190000Z
+SUMMARY:🇧🇷 F1 第21戦 サンパウロGP｜決勝
+LOCATION:インテルラゴス・サーキット（ブラジル・サンパ
+ ウロ）
+DESCRIPTION:会場: インテルラゴス・サーキット（ブラジル
+ ・サンパウロ）\n備考: スプリント開催\n時刻: 主催者発
+ 表のセッション時刻（現地時刻をUTCに換算）\n出典: http
+ s://www.formula1.com/en/racing/2027 / https://www.formula1.com/en/latest/a
+ rticle/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmy
+ NMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r22-fp1@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271119T003000Z
+DTEND:20271119T013000Z
+SUMMARY:🇺🇸 F1 第22戦 ラスベガスGP｜フリー走行1
 LOCATION:ラスベガス市街地コース（アメリカ・ラスベガス
  ）
 DESCRIPTION:会場: ラスベガス市街地コース（アメリカ・ラ
- スベガス）\n備考: 土曜決勝\nセッション時刻は未発表
- です。発表され次第、時刻入りの予定に置き換わりま
- す。\n日程の範囲: 主催者発表の開催日程（金〜日。ラ
- スベガスは木〜土）\n状況: 全24戦の日程は2026年9月16日
- 発表。セッション開始時刻は未発表。\n出典: https://www.f
- ormula1.com/en/racing/2027
+ スベガス）\n備考: 土曜決勝\n時刻: 主催者発表のセッシ
+ ョン時刻（現地時刻をUTCに換算）\n出典: https://www.formula
+ 1.com/en/racing/2027 / https://www.formula1.com/en/latest/article/official
+ -grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6
+ G
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f1-2027-r23@race-calendar-2027
-DTSTAMP:20261129T082559Z
-DTSTART;VALUE=DATE:20271203
-DTEND;VALUE=DATE:20271206
-SUMMARY:🇶🇦 F1 第23戦 カタールGP
+UID:f1-2027-r22-fp2@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271119T040000Z
+DTEND:20271119T050000Z
+SUMMARY:🇺🇸 F1 第22戦 ラスベガスGP｜フリー走行2
+LOCATION:ラスベガス市街地コース（アメリカ・ラスベガス
+ ）
+DESCRIPTION:会場: ラスベガス市街地コース（アメリカ・ラ
+ スベガス）\n備考: 土曜決勝\n時刻: 主催者発表のセッシ
+ ョン時刻（現地時刻をUTCに換算）\n出典: https://www.formula
+ 1.com/en/racing/2027 / https://www.formula1.com/en/latest/article/official
+ -grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6
+ G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r22-fp3@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271120T003000Z
+DTEND:20271120T013000Z
+SUMMARY:🇺🇸 F1 第22戦 ラスベガスGP｜フリー走行3
+LOCATION:ラスベガス市街地コース（アメリカ・ラスベガス
+ ）
+DESCRIPTION:会場: ラスベガス市街地コース（アメリカ・ラ
+ スベガス）\n備考: 土曜決勝\n時刻: 主催者発表のセッシ
+ ョン時刻（現地時刻をUTCに換算）\n出典: https://www.formula
+ 1.com/en/racing/2027 / https://www.formula1.com/en/latest/article/official
+ -grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6
+ G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r22-q@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271120T040000Z
+DTEND:20271120T050000Z
+SUMMARY:🇺🇸 F1 第22戦 ラスベガスGP｜予選
+LOCATION:ラスベガス市街地コース（アメリカ・ラスベガス
+ ）
+DESCRIPTION:会場: ラスベガス市街地コース（アメリカ・ラ
+ スベガス）\n備考: 土曜決勝\n時刻: 主催者発表のセッシ
+ ョン時刻（現地時刻をUTCに換算）\n出典: https://www.formula
+ 1.com/en/racing/2027 / https://www.formula1.com/en/latest/article/official
+ -grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6
+ G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r22-race@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271121T040000Z
+DTEND:20271121T060000Z
+SUMMARY:🇺🇸 F1 第22戦 ラスベガスGP｜決勝
+LOCATION:ラスベガス市街地コース（アメリカ・ラスベガス
+ ）
+DESCRIPTION:会場: ラスベガス市街地コース（アメリカ・ラ
+ スベガス）\n備考: 土曜決勝\n時刻: 主催者発表のセッシ
+ ョン時刻（現地時刻をUTCに換算）\n出典: https://www.formula
+ 1.com/en/racing/2027 / https://www.formula1.com/en/latest/article/official
+ -grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6
+ G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r23-fp1@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271203T133000Z
+DTEND:20271203T143000Z
+SUMMARY:🇶🇦 F1 第23戦 カタールGP｜フリー走行1
 LOCATION:ルサイル・インターナショナル・サーキット（カ
  タール・ルサイル）
 DESCRIPTION:会場: ルサイル・インターナショナル・サーキ
  ット（カタール・ルサイル）\n備考: スプリント開催\n
- セッション時刻は未発表です。発表され次第、時刻入
- りの予定に置き換わります。\n日程の範囲: 主催者発表
- の開催日程（金〜日。ラスベガスは木〜土）\n状況: 全2
- 4戦の日程は2026年9月16日発表。セッション開始時刻は未
- 発表。\n出典: https://www.formula1.com/en/racing/2027
+ 時刻: 主催者発表のセッション時刻（現地時刻をUTCに換
+ 算）\n出典: https://www.formula1.com/en/racing/2027 / https://www.form
+ ula1.com/en/latest/article/official-grand-prix-start-times-for-2027-f1-sea
+ son-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f1-2027-r24@race-calendar-2027
-DTSTAMP:20261129T082559Z
-DTSTART;VALUE=DATE:20271210
-DTEND;VALUE=DATE:20271213
-SUMMARY:🇦🇪 F1 第24戦 アブダビGP
+UID:f1-2027-r23-sq@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271203T173000Z
+DTEND:20271203T181400Z
+SUMMARY:🇶🇦 F1 第23戦 カタールGP｜スプリント予選
+LOCATION:ルサイル・インターナショナル・サーキット（カ
+ タール・ルサイル）
+DESCRIPTION:会場: ルサイル・インターナショナル・サーキ
+ ット（カタール・ルサイル）\n備考: スプリント開催\n
+ 時刻: 主催者発表のセッション時刻（現地時刻をUTCに換
+ 算）\n出典: https://www.formula1.com/en/racing/2027 / https://www.form
+ ula1.com/en/latest/article/official-grand-prix-start-times-for-2027-f1-sea
+ son-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r23-sprint@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271204T140000Z
+DTEND:20271204T150000Z
+SUMMARY:🇶🇦 F1 第23戦 カタールGP｜スプリント
+LOCATION:ルサイル・インターナショナル・サーキット（カ
+ タール・ルサイル）
+DESCRIPTION:会場: ルサイル・インターナショナル・サーキ
+ ット（カタール・ルサイル）\n備考: スプリント開催\n
+ 時刻: 主催者発表のセッション時刻（現地時刻をUTCに換
+ 算）\n出典: https://www.formula1.com/en/racing/2027 / https://www.form
+ ula1.com/en/latest/article/official-grand-prix-start-times-for-2027-f1-sea
+ son-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r23-q@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271204T180000Z
+DTEND:20271204T190000Z
+SUMMARY:🇶🇦 F1 第23戦 カタールGP｜予選
+LOCATION:ルサイル・インターナショナル・サーキット（カ
+ タール・ルサイル）
+DESCRIPTION:会場: ルサイル・インターナショナル・サーキ
+ ット（カタール・ルサイル）\n備考: スプリント開催\n
+ 時刻: 主催者発表のセッション時刻（現地時刻をUTCに換
+ 算）\n出典: https://www.formula1.com/en/racing/2027 / https://www.form
+ ula1.com/en/latest/article/official-grand-prix-start-times-for-2027-f1-sea
+ son-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r23-race@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271205T160000Z
+DTEND:20271205T180000Z
+SUMMARY:🇶🇦 F1 第23戦 カタールGP｜決勝
+LOCATION:ルサイル・インターナショナル・サーキット（カ
+ タール・ルサイル）
+DESCRIPTION:会場: ルサイル・インターナショナル・サーキ
+ ット（カタール・ルサイル）\n備考: スプリント開催\n
+ 時刻: 主催者発表のセッション時刻（現地時刻をUTCに換
+ 算）\n出典: https://www.formula1.com/en/racing/2027 / https://www.form
+ ula1.com/en/latest/article/official-grand-prix-start-times-for-2027-f1-sea
+ son-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r24-fp1@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271210T093000Z
+DTEND:20271210T103000Z
+SUMMARY:🇦🇪 F1 第24戦 アブダビGP｜フリー走行1
 LOCATION:ヤス・マリーナ・サーキット（UAE・アブダビ）
 DESCRIPTION:会場: ヤス・マリーナ・サーキット（UAE・アブ
- ダビ）\n備考: スプリント開催\nセッション時刻は未発
- 表です。発表され次第、時刻入りの予定に置き換わり
- ます。\n日程の範囲: 主催者発表の開催日程（金〜日。
- ラスベガスは木〜土）\n状況: 全24戦の日程は2026年9月16
- 日発表。セッション開始時刻は未発表。\n出典: https://ww
- w.formula1.com/en/racing/2027
+ ダビ）\n備考: スプリント開催\n時刻: 主催者発表のセッ
+ ション時刻（現地時刻をUTCに換算）\n出典: https://www.form
+ ula1.com/en/racing/2027 / https://www.formula1.com/en/latest/article/offic
+ ial-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRX
+ uP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r24-sq@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271210T133000Z
+DTEND:20271210T141400Z
+SUMMARY:🇦🇪 F1 第24戦 アブダビGP｜スプリント予選
+LOCATION:ヤス・マリーナ・サーキット（UAE・アブダビ）
+DESCRIPTION:会場: ヤス・マリーナ・サーキット（UAE・アブ
+ ダビ）\n備考: スプリント開催\n時刻: 主催者発表のセッ
+ ション時刻（現地時刻をUTCに換算）\n出典: https://www.form
+ ula1.com/en/racing/2027 / https://www.formula1.com/en/latest/article/offic
+ ial-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRX
+ uP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r24-sprint@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271211T100000Z
+DTEND:20271211T110000Z
+SUMMARY:🇦🇪 F1 第24戦 アブダビGP｜スプリント
+LOCATION:ヤス・マリーナ・サーキット（UAE・アブダビ）
+DESCRIPTION:会場: ヤス・マリーナ・サーキット（UAE・アブ
+ ダビ）\n備考: スプリント開催\n時刻: 主催者発表のセッ
+ ション時刻（現地時刻をUTCに換算）\n出典: https://www.form
+ ula1.com/en/racing/2027 / https://www.formula1.com/en/latest/article/offic
+ ial-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRX
+ uP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r24-q@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271211T140000Z
+DTEND:20271211T150000Z
+SUMMARY:🇦🇪 F1 第24戦 アブダビGP｜予選
+LOCATION:ヤス・マリーナ・サーキット（UAE・アブダビ）
+DESCRIPTION:会場: ヤス・マリーナ・サーキット（UAE・アブ
+ ダビ）\n備考: スプリント開催\n時刻: 主催者発表のセッ
+ ション時刻（現地時刻をUTCに換算）\n出典: https://www.form
+ ula1.com/en/racing/2027 / https://www.formula1.com/en/latest/article/offic
+ ial-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRX
+ uP6G
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r24-race@race-calendar-2027
+DTSTAMP:20261129T185140Z
+DTSTART:20271212T130000Z
+DTEND:20271212T150000Z
+SUMMARY:🇦🇪 F1 第24戦 アブダビGP｜決勝
+LOCATION:ヤス・マリーナ・サーキット（UAE・アブダビ）
+DESCRIPTION:会場: ヤス・マリーナ・サーキット（UAE・アブ
+ ダビ）\n備考: スプリント開催\n時刻: 主催者発表のセッ
+ ション時刻（現地時刻をUTCに換算）\n出典: https://www.form
+ ula1.com/en/racing/2027 / https://www.formula1.com/en/latest/article/offic
+ ial-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRX
+ uP6G
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

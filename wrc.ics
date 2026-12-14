@@ -8,23 +8,88 @@ X-WR-TIMEZONE:Asia/Tokyo
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:wrc-2027-monte-carlo@race-calendar-2027
-DTSTAMP:20261129T035801Z
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270125
-SUMMARY:🇲🇨 WRC 第1戦 ラリー・モンテカルロ
+UID:wrc-2027-monte-carlo-sd@race-calendar-2027
+DTSTAMP:20261129T104847Z
+DTSTART:20270120T130100Z
+DTEND:20270120T190000Z
+SUMMARY:🇲🇨 WRC 第1戦 ラリー・モンテカルロ｜シェイク
+ ダウン
 LOCATION:モナコ（モナコ/フランス）
 DESCRIPTION:会場: モナコ（モナコ/フランス）\n備考: 路面: 
- ターマック(雪・氷)\nセッション時刻は未発表です。発
- 表され次第、時刻入りの予定に置き換わります。\n日程
- の範囲: 主催者発表の開催日程（木〜日）\n状況: 全15戦
- の日程は2026年10月8日にFIAが確定。ステージ日程は未発
- 表。\n出典: https://www.redbull.com/int-en/wrc-calendar
+ ターマック(雪・氷)\n時刻: 主催者発表のセッション時
+ 刻（現地時刻をUTCに換算）\n出典: https://www.redbull.com/int-
+ en/wrc-calendar / https://www.wrc.com/en/events/wrc-rallye-monte-carlo-202
+ 7/itinerary-wrc-rallye-monte-carlo-2027 / https://acm.mc/wp-content/upload
+ s/2025/05/RAMC-2027-RALLY-GUIDE-1-GB.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-monte-carlo-day1@race-calendar-2027
+DTSTAMP:20261129T104847Z
+DTSTART:20270121T120000Z
+DTEND:20270121T201000Z
+SUMMARY:🇲🇨 WRC 第1戦 ラリー・モンテカルロ｜デイ1（SS1
+ 〜3）
+LOCATION:モナコ（モナコ/フランス）
+DESCRIPTION:会場: モナコ（モナコ/フランス）\n備考: 路面: 
+ ターマック(雪・氷)\n時刻: 主催者発表のセッション時
+ 刻（現地時刻をUTCに換算）\n出典: https://www.redbull.com/int-
+ en/wrc-calendar / https://www.wrc.com/en/events/wrc-rallye-monte-carlo-202
+ 7/itinerary-wrc-rallye-monte-carlo-2027 / https://acm.mc/wp-content/upload
+ s/2025/05/RAMC-2027-RALLY-GUIDE-1-GB.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-monte-carlo-day2@race-calendar-2027
+DTSTAMP:20261129T104847Z
+DTSTART:20270122T082500Z
+DTEND:20270122T170500Z
+SUMMARY:🇲🇨 WRC 第1戦 ラリー・モンテカルロ｜デイ2（SS4
+ 〜9）
+LOCATION:モナコ（モナコ/フランス）
+DESCRIPTION:会場: モナコ（モナコ/フランス）\n備考: 路面: 
+ ターマック(雪・氷)\n時刻: 主催者発表のセッション時
+ 刻（現地時刻をUTCに換算）\n出典: https://www.redbull.com/int-
+ en/wrc-calendar / https://www.wrc.com/en/events/wrc-rallye-monte-carlo-202
+ 7/itinerary-wrc-rallye-monte-carlo-2027 / https://acm.mc/wp-content/upload
+ s/2025/05/RAMC-2027-RALLY-GUIDE-1-GB.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-monte-carlo-day3@race-calendar-2027
+DTSTAMP:20261129T104847Z
+DTSTART:20270123T070500Z
+DTEND:20270123T185000Z
+SUMMARY:🇲🇨 WRC 第1戦 ラリー・モンテカルロ｜デイ3（SS1
+ 0〜15）
+LOCATION:モナコ（モナコ/フランス）
+DESCRIPTION:会場: モナコ（モナコ/フランス）\n備考: 路面: 
+ ターマック(雪・氷)\n時刻: 主催者発表のセッション時
+ 刻（現地時刻をUTCに換算）\n出典: https://www.redbull.com/int-
+ en/wrc-calendar / https://www.wrc.com/en/events/wrc-rallye-monte-carlo-202
+ 7/itinerary-wrc-rallye-monte-carlo-2027 / https://acm.mc/wp-content/upload
+ s/2025/05/RAMC-2027-RALLY-GUIDE-1-GB.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-monte-carlo-day4@race-calendar-2027
+DTSTAMP:20261129T104847Z
+DTSTART:20270124T071500Z
+DTEND:20270124T160000Z
+SUMMARY:🇲🇨 WRC 第1戦 ラリー・モンテカルロ｜デイ4（SS1
+ 6〜18・パワーステージ〜表彰式）
+LOCATION:モナコ（モナコ/フランス）
+DESCRIPTION:会場: モナコ（モナコ/フランス）\n備考: 路面: 
+ ターマック(雪・氷)\n時刻: 主催者発表のセッション時
+ 刻（現地時刻をUTCに換算）\n出典: https://www.redbull.com/int-
+ en/wrc-calendar / https://www.wrc.com/en/events/wrc-rallye-monte-carlo-202
+ 7/itinerary-wrc-rallye-monte-carlo-2027 / https://acm.mc/wp-content/upload
+ s/2025/05/RAMC-2027-RALLY-GUIDE-1-GB.pdf
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wrc-2027-sweden@race-calendar-2027
-DTSTAMP:20261129T035801Z
+DTSTAMP:20261129T104847Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270222
 SUMMARY:🇸🇪 WRC 第2戦 ラリー・スウェーデン
@@ -33,13 +98,17 @@ DESCRIPTION:会場: ウメオ（スウェーデン）\n備考: 路面: ス
  ノー\nセッション時刻は未発表です。発表され次第、時
  刻入りの予定に置き換わります。\n日程の範囲: 主催者
  発表の開催日程（木〜日）\n状況: 全15戦の日程は2026年1
- 0月8日にFIAが確定。ステージ日程は未発表。\n出典: https
- ://www.redbull.com/int-en/wrc-calendar
+ 0月8日にFIAが確定。第1戦モンテカルロはアイテナリー
+ （Version 1・2026年11月20日）を反映。他大会のステージ日
+ 程は未発表。\n出典: https://www.redbull.com/int-en/wrc-calendar / 
+ https://www.wrc.com/en/events/wrc-rallye-monte-carlo-2027/itinerary-wrc-ra
+ llye-monte-carlo-2027 / https://acm.mc/wp-content/uploads/2025/05/RAMC-202
+ 7-RALLY-GUIDE-1-GB.pdf
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wrc-2027-kenya@race-calendar-2027
-DTSTAMP:20261129T035801Z
+DTSTAMP:20261129T104847Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270322
 SUMMARY:🇰🇪 WRC 第3戦 サファリ・ラリー・ケニア
@@ -48,13 +117,17 @@ DESCRIPTION:会場: ナイバシャ（ケニア）\n備考: 路面: グラ
  ベル\nセッション時刻は未発表です。発表され次第、時
  刻入りの予定に置き換わります。\n日程の範囲: 主催者
  発表の開催日程（木〜日）\n状況: 全15戦の日程は2026年1
- 0月8日にFIAが確定。ステージ日程は未発表。\n出典: https
- ://www.redbull.com/int-en/wrc-calendar
+ 0月8日にFIAが確定。第1戦モンテカルロはアイテナリー
+ （Version 1・2026年11月20日）を反映。他大会のステージ日
+ 程は未発表。\n出典: https://www.redbull.com/int-en/wrc-calendar / 
+ https://www.wrc.com/en/events/wrc-rallye-monte-carlo-2027/itinerary-wrc-ra
+ llye-monte-carlo-2027 / https://acm.mc/wp-content/uploads/2025/05/RAMC-202
+ 7-RALLY-GUIDE-1-GB.pdf
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wrc-2027-croatia@race-calendar-2027
-DTSTAMP:20261129T035801Z
+DTSTAMP:20261129T104847Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270412
 SUMMARY:🇭🇷 WRC 第4戦 クロアチア・ラリー
@@ -63,13 +136,17 @@ DESCRIPTION:会場: リエカ（クロアチア）\n備考: 路面: ター
  マック\nセッション時刻は未発表です。発表され次第、
  時刻入りの予定に置き換わります。\n日程の範囲: 主催
  者発表の開催日程（木〜日）\n状況: 全15戦の日程は2026
- 年10月8日にFIAが確定。ステージ日程は未発表。\n出典: h
- ttps://www.redbull.com/int-en/wrc-calendar
+ 年10月8日にFIAが確定。第1戦モンテカルロはアイテナリ
+ ー（Version 1・2026年11月20日）を反映。他大会のステージ
+ 日程は未発表。\n出典: https://www.redbull.com/int-en/wrc-calendar
+  / https://www.wrc.com/en/events/wrc-rallye-monte-carlo-2027/itinerary-wrc
+ -rallye-monte-carlo-2027 / https://acm.mc/wp-content/uploads/2025/05/RAMC-
+ 2027-RALLY-GUIDE-1-GB.pdf
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wrc-2027-canarias@race-calendar-2027
-DTSTAMP:20261129T035801Z
+DTSTAMP:20261129T104847Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270510
 SUMMARY:🇪🇸 WRC 第5戦 ラリー・イスラス・カナリアス
@@ -78,13 +155,17 @@ DESCRIPTION:会場: ラス・パルマス（スペイン）\n備考: 路面
  : ターマック\nセッション時刻は未発表です。発表され
  次第、時刻入りの予定に置き換わります。\n日程の範囲
  : 主催者発表の開催日程（木〜日）\n状況: 全15戦の日程
- は2026年10月8日にFIAが確定。ステージ日程は未発表。\n
- 出典: https://www.redbull.com/int-en/wrc-calendar
+ は2026年10月8日にFIAが確定。第1戦モンテカルロはアイテ
+ ナリー（Version 1・2026年11月20日）を反映。他大会のステ
+ ージ日程は未発表。\n出典: https://www.redbull.com/int-en/wrc-ca
+ lendar / https://www.wrc.com/en/events/wrc-rallye-monte-carlo-2027/itinera
+ ry-wrc-rallye-monte-carlo-2027 / https://acm.mc/wp-content/uploads/2025/05
+ /RAMC-2027-RALLY-GUIDE-1-GB.pdf
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wrc-2027-japan@race-calendar-2027
-DTSTAMP:20261129T035801Z
+DTSTAMP:20261129T104847Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270607
 SUMMARY:🇯🇵 WRC 第6戦 ラリー・ジャパン
@@ -93,13 +174,17 @@ DESCRIPTION:会場: 愛知県（日本）\n備考: 路面: ターマック\
  nセッション時刻は未発表です。発表され次第、時刻入
  りの予定に置き換わります。\n日程の範囲: 主催者発表
  の開催日程（木〜日）\n状況: 全15戦の日程は2026年10月8
- 日にFIAが確定。ステージ日程は未発表。\n出典: https://ww
- w.redbull.com/int-en/wrc-calendar
+ 日にFIAが確定。第1戦モンテカルロはアイテナリー（Vers
+ ion 1・2026年11月20日）を反映。他大会のステージ日程は
+ 未発表。\n出典: https://www.redbull.com/int-en/wrc-calendar / https:
+ //www.wrc.com/en/events/wrc-rallye-monte-carlo-2027/itinerary-wrc-rallye-m
+ onte-carlo-2027 / https://acm.mc/wp-content/uploads/2025/05/RAMC-2027-RALL
+ Y-GUIDE-1-GB.pdf
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wrc-2027-greece@race-calendar-2027
-DTSTAMP:20261129T035801Z
+DTSTAMP:20261129T104847Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270628
 SUMMARY:🇬🇷 WRC 第7戦 アクロポリス・ラリー・ギリシャ
@@ -108,13 +193,17 @@ DESCRIPTION:会場: ルートラキ（ギリシャ）\n備考: 路面: グ
  ラベル\nセッション時刻は未発表です。発表され次第、
  時刻入りの予定に置き換わります。\n日程の範囲: 主催
  者発表の開催日程（木〜日）\n状況: 全15戦の日程は2026
- 年10月8日にFIAが確定。ステージ日程は未発表。\n出典: h
- ttps://www.redbull.com/int-en/wrc-calendar
+ 年10月8日にFIAが確定。第1戦モンテカルロはアイテナリ
+ ー（Version 1・2026年11月20日）を反映。他大会のステージ
+ 日程は未発表。\n出典: https://www.redbull.com/int-en/wrc-calendar
+  / https://www.wrc.com/en/events/wrc-rallye-monte-carlo-2027/itinerary-wrc
+ -rallye-monte-carlo-2027 / https://acm.mc/wp-content/uploads/2025/05/RAMC-
+ 2027-RALLY-GUIDE-1-GB.pdf
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wrc-2027-italy@race-calendar-2027
-DTSTAMP:20261129T035801Z
+DTSTAMP:20261129T104847Z
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270712
 SUMMARY:🇮🇹 WRC 第8戦 ラリー・イタリア
@@ -123,13 +212,17 @@ DESCRIPTION:会場: ローマ（イタリア）\n備考: 路面: ターマ
  ック\nセッション時刻は未発表です。発表され次第、時
  刻入りの予定に置き換わります。\n日程の範囲: 主催者
  発表の開催日程（木〜日）\n状況: 全15戦の日程は2026年1
- 0月8日にFIAが確定。ステージ日程は未発表。\n出典: https
- ://www.redbull.com/int-en/wrc-calendar
+ 0月8日にFIAが確定。第1戦モンテカルロはアイテナリー
+ （Version 1・2026年11月20日）を反映。他大会のステージ日
+ 程は未発表。\n出典: https://www.redbull.com/int-en/wrc-calendar / 
+ https://www.wrc.com/en/events/wrc-rallye-monte-carlo-2027/itinerary-wrc-ra
+ llye-monte-carlo-2027 / https://acm.mc/wp-content/uploads/2025/05/RAMC-202
+ 7-RALLY-GUIDE-1-GB.pdf
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wrc-2027-estonia@race-calendar-2027
-DTSTAMP:20261129T035801Z
+DTSTAMP:20261129T104847Z
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270726
 SUMMARY:🇪🇪 WRC 第9戦 ラリー・エストニア
@@ -138,13 +231,17 @@ DESCRIPTION:会場: タルトゥ（エストニア）\n備考: 路面: グ
  ラベル\nセッション時刻は未発表です。発表され次第、
  時刻入りの予定に置き換わります。\n日程の範囲: 主催
  者発表の開催日程（木〜日）\n状況: 全15戦の日程は2026
- 年10月8日にFIAが確定。ステージ日程は未発表。\n出典: h
- ttps://www.redbull.com/int-en/wrc-calendar
+ 年10月8日にFIAが確定。第1戦モンテカルロはアイテナリ
+ ー（Version 1・2026年11月20日）を反映。他大会のステージ
+ 日程は未発表。\n出典: https://www.redbull.com/int-en/wrc-calendar
+  / https://www.wrc.com/en/events/wrc-rallye-monte-carlo-2027/itinerary-wrc
+ -rallye-monte-carlo-2027 / https://acm.mc/wp-content/uploads/2025/05/RAMC-
+ 2027-RALLY-GUIDE-1-GB.pdf
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wrc-2027-finland@race-calendar-2027
-DTSTAMP:20261129T035801Z
+DTSTAMP:20261129T104847Z
 DTSTART;VALUE=DATE:20270729
 DTEND;VALUE=DATE:20270802
 SUMMARY:🇫🇮 WRC 第10戦 ラリー・フィンランド
@@ -153,13 +250,17 @@ DESCRIPTION:会場: ユヴァスキュラ（フィンランド）\n備考:
  路面: グラベル\nセッション時刻は未発表です。発表さ
  れ次第、時刻入りの予定に置き換わります。\n日程の範
  囲: 主催者発表の開催日程（木〜日）\n状況: 全15戦の日
- 程は2026年10月8日にFIAが確定。ステージ日程は未発表。\
- n出典: https://www.redbull.com/int-en/wrc-calendar
+ 程は2026年10月8日にFIAが確定。第1戦モンテカルロはアイ
+ テナリー（Version 1・2026年11月20日）を反映。他大会のス
+ テージ日程は未発表。\n出典: https://www.redbull.com/int-en/wrc
+ -calendar / https://www.wrc.com/en/events/wrc-rallye-monte-carlo-2027/itin
+ erary-wrc-rallye-monte-carlo-2027 / https://acm.mc/wp-content/uploads/2025
+ /05/RAMC-2027-RALLY-GUIDE-1-GB.pdf
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wrc-2027-us@race-calendar-2027
-DTSTAMP:20261129T035801Z
+DTSTAMP:20261129T104847Z
 DTSTART;VALUE=DATE:20270826
 DTEND;VALUE=DATE:20270830
 SUMMARY:🇺🇸 WRC 第11戦 ラリー・US
@@ -168,13 +269,17 @@ DESCRIPTION:会場: ノックスビル(テネシー州)（アメリカ）\n
  備考: 路面: グラベル\nセッション時刻は未発表です。
  発表され次第、時刻入りの予定に置き換わります。\n日
  程の範囲: 主催者発表の開催日程（木〜日）\n状況: 全15
- 戦の日程は2026年10月8日にFIAが確定。ステージ日程は未
- 発表。\n出典: https://www.redbull.com/int-en/wrc-calendar
+ 戦の日程は2026年10月8日にFIAが確定。第1戦モンテカルロ
+ はアイテナリー（Version 1・2026年11月20日）を反映。他大
+ 会のステージ日程は未発表。\n出典: https://www.redbull.com/i
+ nt-en/wrc-calendar / https://www.wrc.com/en/events/wrc-rallye-monte-carlo-
+ 2027/itinerary-wrc-rallye-monte-carlo-2027 / https://acm.mc/wp-content/upl
+ oads/2025/05/RAMC-2027-RALLY-GUIDE-1-GB.pdf
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wrc-2027-scotland@race-calendar-2027
-DTSTAMP:20261129T035801Z
+DTSTAMP:20261129T104847Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271004
 SUMMARY:🇬🇧 WRC 第12戦 ラリー・スコットランド
@@ -183,13 +288,17 @@ DESCRIPTION:会場: アバディーン（イギリス）\n備考: 路面:
  グラベル\nセッション時刻は未発表です。発表され次第
  、時刻入りの予定に置き換わります。\n日程の範囲: 主
  催者発表の開催日程（木〜日）\n状況: 全15戦の日程は20
- 26年10月8日にFIAが確定。ステージ日程は未発表。\n出典:
-  https://www.redbull.com/int-en/wrc-calendar
+ 26年10月8日にFIAが確定。第1戦モンテカルロはアイテナ
+ リー（Version 1・2026年11月20日）を反映。他大会のステー
+ ジ日程は未発表。\n出典: https://www.redbull.com/int-en/wrc-calen
+ dar / https://www.wrc.com/en/events/wrc-rallye-monte-carlo-2027/itinerary-
+ wrc-rallye-monte-carlo-2027 / https://acm.mc/wp-content/uploads/2025/05/RA
+ MC-2027-RALLY-GUIDE-1-GB.pdf
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wrc-2027-paraguay@race-calendar-2027
-DTSTAMP:20261129T035801Z
+DTSTAMP:20261129T104847Z
 DTSTART;VALUE=DATE:20271021
 DTEND;VALUE=DATE:20271025
 SUMMARY:🇵🇾 WRC 第13戦 ラリー・デル・パラグアイ
@@ -198,13 +307,17 @@ DESCRIPTION:会場: エンカルナシオン（パラグアイ）\n備考:
  路面: グラベル\nセッション時刻は未発表です。発表さ
  れ次第、時刻入りの予定に置き換わります。\n日程の範
  囲: 主催者発表の開催日程（木〜日）\n状況: 全15戦の日
- 程は2026年10月8日にFIAが確定。ステージ日程は未発表。\
- n出典: https://www.redbull.com/int-en/wrc-calendar
+ 程は2026年10月8日にFIAが確定。第1戦モンテカルロはアイ
+ テナリー（Version 1・2026年11月20日）を反映。他大会のス
+ テージ日程は未発表。\n出典: https://www.redbull.com/int-en/wrc
+ -calendar / https://www.wrc.com/en/events/wrc-rallye-monte-carlo-2027/itin
+ erary-wrc-rallye-monte-carlo-2027 / https://acm.mc/wp-content/uploads/2025
+ /05/RAMC-2027-RALLY-GUIDE-1-GB.pdf
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wrc-2027-chile@race-calendar-2027
-DTSTAMP:20261129T035801Z
+DTSTAMP:20261129T104847Z
 DTSTART;VALUE=DATE:20271104
 DTEND;VALUE=DATE:20271108
 SUMMARY:🇨🇱 WRC 第14戦 ラリー・チリ・ビオビオ
@@ -213,13 +326,17 @@ DESCRIPTION:会場: コンセプシオン（チリ）\n備考: 路面: グ
  ラベル\nセッション時刻は未発表です。発表され次第、
  時刻入りの予定に置き換わります。\n日程の範囲: 主催
  者発表の開催日程（木〜日）\n状況: 全15戦の日程は2026
- 年10月8日にFIAが確定。ステージ日程は未発表。\n出典: h
- ttps://www.redbull.com/int-en/wrc-calendar
+ 年10月8日にFIAが確定。第1戦モンテカルロはアイテナリ
+ ー（Version 1・2026年11月20日）を反映。他大会のステージ
+ 日程は未発表。\n出典: https://www.redbull.com/int-en/wrc-calendar
+  / https://www.wrc.com/en/events/wrc-rallye-monte-carlo-2027/itinerary-wrc
+ -rallye-monte-carlo-2027 / https://acm.mc/wp-content/uploads/2025/05/RAMC-
+ 2027-RALLY-GUIDE-1-GB.pdf
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wrc-2027-saudi@race-calendar-2027
-DTSTAMP:20261129T035801Z
+DTSTAMP:20261129T104847Z
 DTSTART;VALUE=DATE:20271125
 DTEND;VALUE=DATE:20271129
 SUMMARY:🇸🇦 WRC 第15戦 ラリー・サウジアラビア
@@ -228,8 +345,12 @@ DESCRIPTION:会場: ジェッダ（サウジアラビア）\n備考: 路面
  : グラベル\nセッション時刻は未発表です。発表され次
  第、時刻入りの予定に置き換わります。\n日程の範囲: 
  主催者発表の開催日程（木〜日）\n状況: 全15戦の日程
- は2026年10月8日にFIAが確定。ステージ日程は未発表。\n
- 出典: https://www.redbull.com/int-en/wrc-calendar
+ は2026年10月8日にFIAが確定。第1戦モンテカルロはアイテ
+ ナリー（Version 1・2026年11月20日）を反映。他大会のステ
+ ージ日程は未発表。\n出典: https://www.redbull.com/int-en/wrc-ca
+ lendar / https://www.wrc.com/en/events/wrc-rallye-monte-carlo-2027/itinera
+ ry-wrc-rallye-monte-carlo-2027 / https://acm.mc/wp-content/uploads/2025/05
+ /RAMC-2027-RALLY-GUIDE-1-GB.pdf
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
