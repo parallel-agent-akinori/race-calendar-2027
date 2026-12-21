@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:fe-2027-r01-fp1@race-calendar-2027
-DTSTAMP:20261129T084528Z
+DTSTAMP:20261129T002648Z
 DTSTART:20270115T221500Z
 DTEND:20270115T230000Z
 SUMMARY:🇲🇽 FE 第1戦 メキシコシティE-Prix｜フリー走行1
@@ -23,7 +23,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fe-2027-r01-fp2@race-calendar-2027
-DTSTAMP:20261129T084528Z
+DTSTAMP:20261129T002648Z
 DTSTART:20270116T133000Z
 DTEND:20270116T141500Z
 SUMMARY:🇲🇽 FE 第1戦 メキシコシティE-Prix｜フリー走行2
@@ -37,7 +37,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fe-2027-r01-q@race-calendar-2027
-DTSTAMP:20261129T084528Z
+DTSTAMP:20261129T002648Z
 DTSTART:20270116T160000Z
 DTEND:20270116T171400Z
 SUMMARY:🇲🇽 FE 第1戦 メキシコシティE-Prix｜予選
@@ -51,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fe-2027-r01-race@race-calendar-2027
-DTSTAMP:20261129T084528Z
+DTSTAMP:20261129T002648Z
 DTSTART:20270116T210500Z
 DTEND:20270116T220000Z
 SUMMARY:🇲🇽 FE 第1戦 メキシコシティE-Prix｜決勝
@@ -64,59 +64,176 @@ DESCRIPTION:会場: エルマノス・ロドリゲス・サーキット（
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:fe-2027-r02@race-calendar-2027
-DTSTAMP:20261129T084528Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-SUMMARY:🇺🇸 FE 第2戦 オースティンE-Prix
+UID:fe-2027-r02-fp1@race-calendar-2027
+DTSTAMP:20261129T002648Z
+DTSTART:20270205T221500Z
+DTEND:20270205T230000Z
+SUMMARY:🇺🇸 FE 第2戦 オースティンE-Prix｜フリー走行1
 LOCATION:サーキット・オブ・ジ・アメリカズ（アメリカ・
  オースティン）
 DESCRIPTION:会場: サーキット・オブ・ジ・アメリカズ（ア
- メリカ・オースティン）\nセッション時刻は未発表です
- 。発表され次第、時刻入りの予定に置き換わります。\n
- 日程の範囲: 公式カレンダー記載の決勝日（フリー走行
- は前日に行われる場合あり）\n状況: シーズン13（2026/27
- ）全21戦。日程は公式カレンダー（2026年11月確認）。\n
- 出典: https://www.fiaformulae.com/en/calendar
+ メリカ・オースティン）\n時刻: 主催者発表のセッショ
+ ン時刻（現地時刻をUTCに換算）\n出典: https://www.fiaformula
+ e.com/en/calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:fe-2027-r03@race-calendar-2027
-DTSTAMP:20261129T084528Z
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-SUMMARY:🇺🇸 FE 第3戦 マイアミE-Prix
+UID:fe-2027-r02-fp2@race-calendar-2027
+DTSTAMP:20261129T002648Z
+DTSTART:20270206T133000Z
+DTEND:20270206T141500Z
+SUMMARY:🇺🇸 FE 第2戦 オースティンE-Prix｜フリー走行2
+LOCATION:サーキット・オブ・ジ・アメリカズ（アメリカ・
+ オースティン）
+DESCRIPTION:会場: サーキット・オブ・ジ・アメリカズ（ア
+ メリカ・オースティン）\n時刻: 主催者発表のセッショ
+ ン時刻（現地時刻をUTCに換算）\n出典: https://www.fiaformula
+ e.com/en/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe-2027-r02-q@race-calendar-2027
+DTSTAMP:20261129T002648Z
+DTSTART:20270206T160000Z
+DTEND:20270206T171000Z
+SUMMARY:🇺🇸 FE 第2戦 オースティンE-Prix｜予選
+LOCATION:サーキット・オブ・ジ・アメリカズ（アメリカ・
+ オースティン）
+DESCRIPTION:会場: サーキット・オブ・ジ・アメリカズ（ア
+ メリカ・オースティン）\n時刻: 主催者発表のセッショ
+ ン時刻（現地時刻をUTCに換算）\n出典: https://www.fiaformula
+ e.com/en/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe-2027-r02-race@race-calendar-2027
+DTSTAMP:20261129T002648Z
+DTSTART:20270206T210000Z
+DTEND:20270206T220000Z
+SUMMARY:🇺🇸 FE 第2戦 オースティンE-Prix｜決勝
+LOCATION:サーキット・オブ・ジ・アメリカズ（アメリカ・
+ オースティン）
+DESCRIPTION:会場: サーキット・オブ・ジ・アメリカズ（ア
+ メリカ・オースティン）\n時刻: 主催者発表のセッショ
+ ン時刻（現地時刻をUTCに換算）\n出典: https://www.fiaformula
+ e.com/en/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe-2027-r03-fp1@race-calendar-2027
+DTSTAMP:20261129T002648Z
+DTSTART:20270219T211500Z
+DTEND:20270219T220000Z
+SUMMARY:🇺🇸 FE 第3戦 マイアミE-Prix｜フリー走行1
 LOCATION:マイアミ・インターナショナル・オートドローム
  （アメリカ・マイアミ）
 DESCRIPTION:会場: マイアミ・インターナショナル・オート
- ドローム（アメリカ・マイアミ）\nセッション時刻は未
- 発表です。発表され次第、時刻入りの予定に置き換わ
- ります。\n日程の範囲: 公式カレンダー記載の決勝日（
- フリー走行は前日に行われる場合あり）\n状況: シーズ
- ン13（2026/27）全21戦。日程は公式カレンダー（2026年11月
- 確認）。\n出典: https://www.fiaformulae.com/en/calendar
+ ドローム（アメリカ・マイアミ）\n時刻: 主催者発表の
+ セッション時刻（現地時刻をUTCに換算）\n出典: https://ww
+ w.fiaformulae.com/en/calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:fe-2027-r04@race-calendar-2027
-DTSTAMP:20261129T084528Z
-DTSTART;VALUE=DATE:20270313
-DTEND;VALUE=DATE:20270314
-SUMMARY:🇧🇷 FE 第4戦 サンパウロE-Prix
+UID:fe-2027-r03-fp2@race-calendar-2027
+DTSTAMP:20261129T002648Z
+DTSTART:20270220T123000Z
+DTEND:20270220T131500Z
+SUMMARY:🇺🇸 FE 第3戦 マイアミE-Prix｜フリー走行2
+LOCATION:マイアミ・インターナショナル・オートドローム
+ （アメリカ・マイアミ）
+DESCRIPTION:会場: マイアミ・インターナショナル・オート
+ ドローム（アメリカ・マイアミ）\n時刻: 主催者発表の
+ セッション時刻（現地時刻をUTCに換算）\n出典: https://ww
+ w.fiaformulae.com/en/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe-2027-r03-q@race-calendar-2027
+DTSTAMP:20261129T002648Z
+DTSTART:20270220T150000Z
+DTEND:20270220T161000Z
+SUMMARY:🇺🇸 FE 第3戦 マイアミE-Prix｜予選
+LOCATION:マイアミ・インターナショナル・オートドローム
+ （アメリカ・マイアミ）
+DESCRIPTION:会場: マイアミ・インターナショナル・オート
+ ドローム（アメリカ・マイアミ）\n時刻: 主催者発表の
+ セッション時刻（現地時刻をUTCに換算）\n出典: https://ww
+ w.fiaformulae.com/en/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe-2027-r03-race@race-calendar-2027
+DTSTAMP:20261129T002648Z
+DTSTART:20270220T200000Z
+DTEND:20270220T210000Z
+SUMMARY:🇺🇸 FE 第3戦 マイアミE-Prix｜決勝
+LOCATION:マイアミ・インターナショナル・オートドローム
+ （アメリカ・マイアミ）
+DESCRIPTION:会場: マイアミ・インターナショナル・オート
+ ドローム（アメリカ・マイアミ）\n時刻: 主催者発表の
+ セッション時刻（現地時刻をUTCに換算）\n出典: https://ww
+ w.fiaformulae.com/en/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe-2027-r04-fp1@race-calendar-2027
+DTSTAMP:20261129T002648Z
+DTSTART:20270312T191500Z
+DTEND:20270312T200000Z
+SUMMARY:🇧🇷 FE 第4戦 サンパウロE-Prix｜フリー走行1
 LOCATION:アニェンビ・サンボードロモ（ブラジル・サンパ
  ウロ）
 DESCRIPTION:会場: アニェンビ・サンボードロモ（ブラジル
- ・サンパウロ）\nセッション時刻は未発表です。発表さ
- れ次第、時刻入りの予定に置き換わります。\n日程の範
- 囲: 公式カレンダー記載の決勝日（フリー走行は前日に
- 行われる場合あり）\n状況: シーズン13（2026/27）全21戦
- 。日程は公式カレンダー（2026年11月確認）。\n出典: http
- s://www.fiaformulae.com/en/calendar
+ ・サンパウロ）\n時刻: 主催者発表のセッション時刻（
+ 現地時刻をUTCに換算）\n出典: https://www.fiaformulae.com/en/cal
+ endar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe-2027-r04-fp2@race-calendar-2027
+DTSTAMP:20261129T002648Z
+DTSTART:20270313T103000Z
+DTEND:20270313T111500Z
+SUMMARY:🇧🇷 FE 第4戦 サンパウロE-Prix｜フリー走行2
+LOCATION:アニェンビ・サンボードロモ（ブラジル・サンパ
+ ウロ）
+DESCRIPTION:会場: アニェンビ・サンボードロモ（ブラジル
+ ・サンパウロ）\n時刻: 主催者発表のセッション時刻（
+ 現地時刻をUTCに換算）\n出典: https://www.fiaformulae.com/en/cal
+ endar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe-2027-r04-q@race-calendar-2027
+DTSTAMP:20261129T002648Z
+DTSTART:20270313T130000Z
+DTEND:20270313T141000Z
+SUMMARY:🇧🇷 FE 第4戦 サンパウロE-Prix｜予選
+LOCATION:アニェンビ・サンボードロモ（ブラジル・サンパ
+ ウロ）
+DESCRIPTION:会場: アニェンビ・サンボードロモ（ブラジル
+ ・サンパウロ）\n時刻: 主催者発表のセッション時刻（
+ 現地時刻をUTCに換算）\n出典: https://www.fiaformulae.com/en/cal
+ endar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe-2027-r04-race@race-calendar-2027
+DTSTAMP:20261129T002648Z
+DTSTART:20270313T180000Z
+DTEND:20270313T190000Z
+SUMMARY:🇧🇷 FE 第4戦 サンパウロE-Prix｜決勝
+LOCATION:アニェンビ・サンボードロモ（ブラジル・サンパ
+ ウロ）
+DESCRIPTION:会場: アニェンビ・サンボードロモ（ブラジル
+ ・サンパウロ）\n時刻: 主催者発表のセッション時刻（
+ 現地時刻をUTCに換算）\n出典: https://www.fiaformulae.com/en/cal
+ endar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fe-2027-r05@race-calendar-2027
-DTSTAMP:20261129T084528Z
+DTSTAMP:20261129T002648Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:🇨🇳 FE 第5戦 三亜E-Prix
@@ -132,7 +249,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fe-2027-r06@race-calendar-2027
-DTSTAMP:20261129T084528Z
+DTSTAMP:20261129T002648Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270418
 SUMMARY:🇸🇦 FE 第6・7戦 ジェッダE-Prix
@@ -150,7 +267,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fe-2027-r08@race-calendar-2027
-DTSTAMP:20261129T084528Z
+DTSTAMP:20261129T002648Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270503
 SUMMARY:🇲🇨 FE 第8・9戦 モナコE-Prix
@@ -166,7 +283,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fe-2027-r10@race-calendar-2027
-DTSTAMP:20261129T084528Z
+DTSTAMP:20261129T002648Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270510
 SUMMARY:🇩🇪 FE 第10・11戦 ベルリンE-Prix
@@ -183,7 +300,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fe-2027-r12@race-calendar-2027
-DTSTAMP:20261129T084528Z
+DTSTAMP:20261129T002648Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270531
 SUMMARY:🇬🇧 FE 第12・13戦 イギリスE-Prix
@@ -199,7 +316,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fe-2027-r14@race-calendar-2027
-DTSTAMP:20261129T084528Z
+DTSTAMP:20261129T002648Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270620
 SUMMARY:🇳🇱 FE 第14・15戦 オランダE-Prix
@@ -217,7 +334,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fe-2027-r16@race-calendar-2027
-DTSTAMP:20261129T084528Z
+DTSTAMP:20261129T002648Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270628
 SUMMARY:🇪🇸 FE 第16・17戦 マドリードE-Prix
@@ -233,7 +350,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fe-2027-r18@race-calendar-2027
-DTSTAMP:20261129T084528Z
+DTSTAMP:20261129T002648Z
 DTSTART;VALUE=DATE:20270710
 DTEND;VALUE=DATE:20270712
 SUMMARY:🇨🇳 FE 第18・19戦 上海E-Prix
@@ -250,7 +367,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fe-2027-r20@race-calendar-2027
-DTSTAMP:20261129T084528Z
+DTSTAMP:20261129T002648Z
 DTSTART;VALUE=DATE:20270724
 DTEND;VALUE=DATE:20270726
 SUMMARY:🇯🇵 FE 第20・21戦 東京E-Prix
