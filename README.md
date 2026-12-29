@@ -11,6 +11,8 @@
 | SUPER FORMULA | https://raw.githubusercontent.com/parallel-agent-akinori/race-calendar-2027/main/sf.ics |
 | SUPER GT | https://raw.githubusercontent.com/parallel-agent-akinori/race-calendar-2027/main/sgt.ics |
 | F1 | https://raw.githubusercontent.com/parallel-agent-akinori/race-calendar-2027/main/f1.ics |
+| FIA F2 | https://raw.githubusercontent.com/parallel-agent-akinori/race-calendar-2027/main/f2.ics |
+| F1 Academy | https://raw.githubusercontent.com/parallel-agent-akinori/race-calendar-2027/main/f1academy.ics |
 | WEC | https://raw.githubusercontent.com/parallel-agent-akinori/race-calendar-2027/main/wec.ics |
 | Formula E | https://raw.githubusercontent.com/parallel-agent-akinori/race-calendar-2027/main/fe.ics |
 | IndyCar | https://raw.githubusercontent.com/parallel-agent-akinori/race-calendar-2027/main/indycar.ics |

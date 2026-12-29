@@ -20,7 +20,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent
-SERIES = ["sf", "sgt", "f1", "wec", "fe", "indycar", "motogp", "wrc"]
+SERIES = ["sf", "sgt", "f1", "f2", "f1academy", "wec", "fe", "indycar", "motogp", "wrc"]
 DOMAIN = "race-calendar-2027"
 
 

@@ -1,0 +1,143 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//race-calendar-2027//f1academy//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:F1 Academy 2027
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:f1academy-2027-r01@race-calendar-2027
+DTSTAMP:20261129T160931Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:🇸🇦 F1 Academy 第1戦 ジェッダ
+LOCATION:ジェッダ・コーニッシュ・サーキット（サウジア
+ ラビア・ジェッダ）
+DESCRIPTION:会場: ジェッダ・コーニッシュ・サーキット（
+ サウジアラビア・ジェッダ）\n備考: F1 サウジアラビアG
+ P 併催\nセッション時刻は未発表です。発表され次第、
+ 時刻入りの予定に置き換わります。\n日程の範囲: 主催
+ 者発表の開催日程（金〜日。ラスベガスは木〜土）\n状
+ 況: 全7戦の日程は2026年11月9〜10日発表。セッション時
+ 刻は未発表。全戦F1併催。\n出典: https://www.f1academy.com/ / 
+ https://www.mclaren.com/racing/formula-1/f1-academy/2026/calendar-announce
+ ment-2027/ / https://www.audif1.com/en/news/2026/ddp-f1-academy-2027-calen
+ dar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1academy-2027-r02@race-calendar-2027
+DTSTAMP:20261129T160931Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270419
+SUMMARY:🇨🇳 F1 Academy 第2戦 上海
+LOCATION:上海インターナショナル・サーキット（中国・上
+ 海）
+DESCRIPTION:会場: 上海インターナショナル・サーキット（
+ 中国・上海）\n備考: F1 中国GP 併催\nセッション時刻は
+ 未発表です。発表され次第、時刻入りの予定に置き換
+ わります。\n日程の範囲: 主催者発表の開催日程（金〜
+ 日。ラスベガスは木〜土）\n状況: 全7戦の日程は2026年11
+ 月9〜10日発表。セッション時刻は未発表。全戦F1併催。
+ \n出典: https://www.f1academy.com/ / https://www.mclaren.com/racing/form
+ ula-1/f1-academy/2026/calendar-announcement-2027/ / https://www.audif1.com
+ /en/news/2026/ddp-f1-academy-2027-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1academy-2027-r03@race-calendar-2027
+DTSTAMP:20261129T160931Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270524
+SUMMARY:🇨🇦 F1 Academy 第3戦 モントリオール
+LOCATION:ジル・ヴィルヌーヴ・サーキット（カナダ・モン
+ トリオール）
+DESCRIPTION:会場: ジル・ヴィルヌーヴ・サーキット（カナ
+ ダ・モントリオール）\n備考: F1 カナダGP 併催\nセッシ
+ ョン時刻は未発表です。発表され次第、時刻入りの予
+ 定に置き換わります。\n日程の範囲: 主催者発表の開催
+ 日程（金〜日。ラスベガスは木〜土）\n状況: 全7戦の日
+ 程は2026年11月9〜10日発表。セッション時刻は未発表。
+ 全戦F1併催。\n出典: https://www.f1academy.com/ / https://www.mclare
+ n.com/racing/formula-1/f1-academy/2026/calendar-announcement-2027/ / https
+ ://www.audif1.com/en/news/2026/ddp-f1-academy-2027-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1academy-2027-r04@race-calendar-2027
+DTSTAMP:20261129T160931Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270705
+SUMMARY:🇬🇧 F1 Academy 第4戦 シルバーストン
+LOCATION:シルバーストン・サーキット（イギリス・シルバ
+ ーストン）
+DESCRIPTION:会場: シルバーストン・サーキット（イギリス
+ ・シルバーストン）\n備考: F1 イギリスGP 併催\nセッシ
+ ョン時刻は未発表です。発表され次第、時刻入りの予
+ 定に置き換わります。\n日程の範囲: 主催者発表の開催
+ 日程（金〜日。ラスベガスは木〜土）\n状況: 全7戦の日
+ 程は2026年11月9〜10日発表。セッション時刻は未発表。
+ 全戦F1併催。\n出典: https://www.f1academy.com/ / https://www.mclare
+ n.com/racing/formula-1/f1-academy/2026/calendar-announcement-2027/ / https
+ ://www.audif1.com/en/news/2026/ddp-f1-academy-2027-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1academy-2027-r05@race-calendar-2027
+DTSTAMP:20261129T160931Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270802
+SUMMARY:🇭🇺 F1 Academy 第5戦 ハンガロリンク
+LOCATION:ハンガロリンク（ハンガリー・ブダペスト近郊）
+DESCRIPTION:会場: ハンガロリンク（ハンガリー・ブダペス
+ ト近郊）\n備考: F1 ハンガリーGP 併催\nセッション時刻
+ は未発表です。発表され次第、時刻入りの予定に置き
+ 換わります。\n日程の範囲: 主催者発表の開催日程（金
+ 〜日。ラスベガスは木〜土）\n状況: 全7戦の日程は2026
+ 年11月9〜10日発表。セッション時刻は未発表。全戦F1併
+ 催。\n出典: https://www.f1academy.com/ / https://www.mclaren.com/racin
+ g/formula-1/f1-academy/2026/calendar-announcement-2027/ / https://www.audi
+ f1.com/en/news/2026/ddp-f1-academy-2027-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1academy-2027-r06@race-calendar-2027
+DTSTAMP:20261129T160931Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271025
+SUMMARY:🇺🇸 F1 Academy 第6戦 オースティン
+LOCATION:サーキット・オブ・ジ・アメリカズ（アメリカ・
+ オースティン）
+DESCRIPTION:会場: サーキット・オブ・ジ・アメリカズ（ア
+ メリカ・オースティン）\n備考: F1 アメリカGP 併催\nセ
+ ッション時刻は未発表です。発表され次第、時刻入り
+ の予定に置き換わります。\n日程の範囲: 主催者発表の
+ 開催日程（金〜日。ラスベガスは木〜土）\n状況: 全7戦
+ の日程は2026年11月9〜10日発表。セッション時刻は未発
+ 表。全戦F1併催。\n出典: https://www.f1academy.com/ / https://www.
+ mclaren.com/racing/formula-1/f1-academy/2026/calendar-announcement-2027/ /
+  https://www.audif1.com/en/news/2026/ddp-f1-academy-2027-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1academy-2027-r07@race-calendar-2027
+DTSTAMP:20261129T160931Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271121
+SUMMARY:🇺🇸 F1 Academy 第7戦 ラスベガス
+LOCATION:ラスベガス市街地コース（アメリカ・ラスベガス
+ ）
+DESCRIPTION:会場: ラスベガス市街地コース（アメリカ・ラ
+ スベガス）\n備考: F1 ラスベガスGP 併催\nセッション時
+ 刻は未発表です。発表され次第、時刻入りの予定に置
+ き換わります。\n日程の範囲: 主催者発表の開催日程（
+ 金〜日。ラスベガスは木〜土）\n状況: 全7戦の日程は202
+ 6年11月9〜10日発表。セッション時刻は未発表。全戦F1併
+ 催。\n出典: https://www.f1academy.com/ / https://www.mclaren.com/racin
+ g/formula-1/f1-academy/2026/calendar-announcement-2027/ / https://www.audi
+ f1.com/en/news/2026/ddp-f1-academy-2027-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

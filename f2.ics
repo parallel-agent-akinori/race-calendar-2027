@@ -1,0 +1,279 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//race-calendar-2027//f2//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FIA F2 2027
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:f2-2027-r01@race-calendar-2027
+DTSTAMP:20261129T034507Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:🇧🇭 F2 第1戦 サヒール
+LOCATION:バーレーン・インターナショナル・サーキット（
+ バーレーン・サヒール）
+DESCRIPTION:会場: バーレーン・インターナショナル・サー
+ キット（バーレーン・サヒール）\n備考: F1 バーレーンG
+ P 併催\nセッション時刻は未発表です。発表され次第、
+ 時刻入りの予定に置き換わります。\n日程の範囲: 主催
+ 者発表の開催日程（金〜日）\n状況: 全14戦の日程は2026
+ 年10月6日ごろ発表。セッション時刻は未発表。全戦F1併
+ 催。\n出典: https://www.fiaformula2.com/ / https://www.motorsport.com/
+ fia-f2/news/f2-announced-2027-calendar-with-new-additions-revealed/1086234
+ 8/ / https://racingnews365.com/f2-and-f3-unveil-2027-calendars-racing-acro
+ ss-four-continents
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-r02@race-calendar-2027
+DTSTAMP:20261129T034507Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:🇸🇦 F2 第2戦 ジェッダ
+LOCATION:ジェッダ・コーニッシュ・サーキット（サウジア
+ ラビア・ジェッダ）
+DESCRIPTION:会場: ジェッダ・コーニッシュ・サーキット（
+ サウジアラビア・ジェッダ）\n備考: F1 サウジアラビアG
+ P 併催\nセッション時刻は未発表です。発表され次第、
+ 時刻入りの予定に置き換わります。\n日程の範囲: 主催
+ 者発表の開催日程（金〜日）\n状況: 全14戦の日程は2026
+ 年10月6日ごろ発表。セッション時刻は未発表。全戦F1併
+ 催。\n出典: https://www.fiaformula2.com/ / https://www.motorsport.com/
+ fia-f2/news/f2-announced-2027-calendar-with-new-additions-revealed/1086234
+ 8/ / https://racingnews365.com/f2-and-f3-unveil-2027-calendars-racing-acro
+ ss-four-continents
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-r03@race-calendar-2027
+DTSTAMP:20261129T034507Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:🇦🇺 F2 第3戦 メルボルン
+LOCATION:アルバート・パーク・サーキット（オーストラリ
+ ア・メルボルン）
+DESCRIPTION:会場: アルバート・パーク・サーキット（オー
+ ストラリア・メルボルン）\n備考: F1 オーストラリアGP 
+ 併催\nセッション時刻は未発表です。発表され次第、時
+ 刻入りの予定に置き換わります。\n日程の範囲: 主催者
+ 発表の開催日程（金〜日）\n状況: 全14戦の日程は2026年1
+ 0月6日ごろ発表。セッション時刻は未発表。全戦F1併催
+ 。\n出典: https://www.fiaformula2.com/ / https://www.motorsport.com/fia
+ -f2/news/f2-announced-2027-calendar-with-new-additions-revealed/10862348/ 
+ / https://racingnews365.com/f2-and-f3-unveil-2027-calendars-racing-across-
+ four-continents
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-r04@race-calendar-2027
+DTSTAMP:20261129T034507Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270524
+SUMMARY:🇨🇦 F2 第4戦 モントリオール
+LOCATION:ジル・ヴィルヌーヴ・サーキット（カナダ・モン
+ トリオール）
+DESCRIPTION:会場: ジル・ヴィルヌーヴ・サーキット（カナ
+ ダ・モントリオール）\n備考: F1 カナダGP 併催\nセッシ
+ ョン時刻は未発表です。発表され次第、時刻入りの予
+ 定に置き換わります。\n日程の範囲: 主催者発表の開催
+ 日程（金〜日）\n状況: 全14戦の日程は2026年10月6日ごろ
+ 発表。セッション時刻は未発表。全戦F1併催。\n出典: ht
+ tps://www.fiaformula2.com/ / https://www.motorsport.com/fia-f2/news/f2-ann
+ ounced-2027-calendar-with-new-additions-revealed/10862348/ / https://racin
+ gnews365.com/f2-and-f3-unveil-2027-calendars-racing-across-four-continents
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-r05@race-calendar-2027
+DTSTAMP:20261129T034507Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270607
+SUMMARY:🇲🇨 F2 第5戦 モンテカルロ
+LOCATION:モンテカルロ市街地コース（モナコ）
+DESCRIPTION:会場: モンテカルロ市街地コース（モナコ）\n
+ 備考: F1 モナコGP 併催\nセッション時刻は未発表です。
+ 発表され次第、時刻入りの予定に置き換わります。\n日
+ 程の範囲: 主催者発表の開催日程（金〜日）\n状況: 全14
+ 戦の日程は2026年10月6日ごろ発表。セッション時刻は未
+ 発表。全戦F1併催。\n出典: https://www.fiaformula2.com/ / https:/
+ /www.motorsport.com/fia-f2/news/f2-announced-2027-calendar-with-new-additi
+ ons-revealed/10862348/ / https://racingnews365.com/f2-and-f3-unveil-2027-c
+ alendars-racing-across-four-continents
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-r06@race-calendar-2027
+DTSTAMP:20261129T034507Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270705
+SUMMARY:🇬🇧 F2 第6戦 シルバーストン
+LOCATION:シルバーストン・サーキット（イギリス・シルバ
+ ーストン）
+DESCRIPTION:会場: シルバーストン・サーキット（イギリス
+ ・シルバーストン）\n備考: F1 イギリスGP 併催\nセッシ
+ ョン時刻は未発表です。発表され次第、時刻入りの予
+ 定に置き換わります。\n日程の範囲: 主催者発表の開催
+ 日程（金〜日）\n状況: 全14戦の日程は2026年10月6日ごろ
+ 発表。セッション時刻は未発表。全戦F1併催。\n出典: ht
+ tps://www.fiaformula2.com/ / https://www.motorsport.com/fia-f2/news/f2-ann
+ ounced-2027-calendar-with-new-additions-revealed/10862348/ / https://racin
+ gnews365.com/f2-and-f3-unveil-2027-calendars-racing-across-four-continents
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-r07@race-calendar-2027
+DTSTAMP:20261129T034507Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270712
+SUMMARY:🇦🇹 F2 第7戦 シュピールベルク
+LOCATION:レッドブル・リンク（オーストリア・シュピール
+ ベルク）
+DESCRIPTION:会場: レッドブル・リンク（オーストリア・シ
+ ュピールベルク）\n備考: F1 オーストリアGP 併催\nセッ
+ ション時刻は未発表です。発表され次第、時刻入りの
+ 予定に置き換わります。\n日程の範囲: 主催者発表の開
+ 催日程（金〜日）\n状況: 全14戦の日程は2026年10月6日ご
+ ろ発表。セッション時刻は未発表。全戦F1併催。\n出典:
+  https://www.fiaformula2.com/ / https://www.motorsport.com/fia-f2/news/f2-
+ announced-2027-calendar-with-new-additions-revealed/10862348/ / https://ra
+ cingnews365.com/f2-and-f3-unveil-2027-calendars-racing-across-four-contine
+ nts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-r08@race-calendar-2027
+DTSTAMP:20261129T034507Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270906
+SUMMARY:🇮🇹 F2 第8戦 モンツァ
+LOCATION:モンツァ・サーキット（イタリア・モンツァ）
+DESCRIPTION:会場: モンツァ・サーキット（イタリア・モン
+ ツァ）\n備考: F1 イタリアGP 併催\nセッション時刻は未
+ 発表です。発表され次第、時刻入りの予定に置き換わ
+ ります。\n日程の範囲: 主催者発表の開催日程（金〜日
+ ）\n状況: 全14戦の日程は2026年10月6日ごろ発表。セッシ
+ ョン時刻は未発表。全戦F1併催。\n出典: https://www.fiaformu
+ la2.com/ / https://www.motorsport.com/fia-f2/news/f2-announced-2027-calend
+ ar-with-new-additions-revealed/10862348/ / https://racingnews365.com/f2-an
+ d-f3-unveil-2027-calendars-racing-across-four-continents
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-r09@race-calendar-2027
+DTSTAMP:20261129T034507Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+SUMMARY:🇪🇸 F2 第9戦 マドリード
+LOCATION:マドリード（マドリング）（スペイン・マドリー
+ ド）
+DESCRIPTION:会場: マドリード（マドリング）（スペイン・
+ マドリード）\n備考: F1 スペインGP 併催\nセッション時
+ 刻は未発表です。発表され次第、時刻入りの予定に置
+ き換わります。\n日程の範囲: 主催者発表の開催日程（
+ 金〜日）\n状況: 全14戦の日程は2026年10月6日ごろ発表。
+ セッション時刻は未発表。全戦F1併催。\n出典: https://www
+ .fiaformula2.com/ / https://www.motorsport.com/fia-f2/news/f2-announced-20
+ 27-calendar-with-new-additions-revealed/10862348/ / https://racingnews365.
+ com/f2-and-f3-unveil-2027-calendars-racing-across-four-continents
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-r10@race-calendar-2027
+DTSTAMP:20261129T034507Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270927
+SUMMARY:🇦🇿 F2 第10戦 バクー
+LOCATION:バクー市街地コース（アゼルバイジャン・バクー
+ ）
+DESCRIPTION:会場: バクー市街地コース（アゼルバイジャン
+ ・バクー）\n備考: F1 アゼルバイジャンGP 併催\nセッシ
+ ョン時刻は未発表です。発表され次第、時刻入りの予
+ 定に置き換わります。\n日程の範囲: 主催者発表の開催
+ 日程（金〜日）\n状況: 全14戦の日程は2026年10月6日ごろ
+ 発表。セッション時刻は未発表。全戦F1併催。\n出典: ht
+ tps://www.fiaformula2.com/ / https://www.motorsport.com/fia-f2/news/f2-ann
+ ounced-2027-calendar-with-new-additions-revealed/10862348/ / https://racin
+ gnews365.com/f2-and-f3-unveil-2027-calendars-racing-across-four-continents
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-r11@race-calendar-2027
+DTSTAMP:20261129T034507Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271004
+SUMMARY:🇹🇷 F2 第11戦 イスタンブール
+LOCATION:イスタンブール・パーク（トルコ・イスタンブー
+ ル）
+DESCRIPTION:会場: イスタンブール・パーク（トルコ・イス
+ タンブール）\n備考: F1 トルコGP 併催\nセッション時刻
+ は未発表です。発表され次第、時刻入りの予定に置き
+ 換わります。\n日程の範囲: 主催者発表の開催日程（金
+ 〜日）\n状況: 全14戦の日程は2026年10月6日ごろ発表。セ
+ ッション時刻は未発表。全戦F1併催。\n出典: https://www.fi
+ aformula2.com/ / https://www.motorsport.com/fia-f2/news/f2-announced-2027-
+ calendar-with-new-additions-revealed/10862348/ / https://racingnews365.com
+ /f2-and-f3-unveil-2027-calendars-racing-across-four-continents
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-r12@race-calendar-2027
+DTSTAMP:20261129T034507Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271101
+SUMMARY:🇲🇽 F2 第12戦 メキシコシティ
+LOCATION:エルマノス・ロドリゲス・サーキット（メキシコ
+ ・メキシコシティ）
+DESCRIPTION:会場: エルマノス・ロドリゲス・サーキット（
+ メキシコ・メキシコシティ）\n備考: F1 メキシコシティG
+ P 併催\nセッション時刻は未発表です。発表され次第、
+ 時刻入りの予定に置き換わります。\n日程の範囲: 主催
+ 者発表の開催日程（金〜日）\n状況: 全14戦の日程は2026
+ 年10月6日ごろ発表。セッション時刻は未発表。全戦F1併
+ 催。\n出典: https://www.fiaformula2.com/ / https://www.motorsport.com/
+ fia-f2/news/f2-announced-2027-calendar-with-new-additions-revealed/1086234
+ 8/ / https://racingnews365.com/f2-and-f3-unveil-2027-calendars-racing-acro
+ ss-four-continents
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-r13@race-calendar-2027
+DTSTAMP:20261129T034507Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271206
+SUMMARY:🇶🇦 F2 第13戦 ルサイル
+LOCATION:ルサイル・インターナショナル・サーキット（カ
+ タール・ルサイル）
+DESCRIPTION:会場: ルサイル・インターナショナル・サーキ
+ ット（カタール・ルサイル）\n備考: F1 カタールGP 併催\
+ nセッション時刻は未発表です。発表され次第、時刻入
+ りの予定に置き換わります。\n日程の範囲: 主催者発表
+ の開催日程（金〜日）\n状況: 全14戦の日程は2026年10月6
+ 日ごろ発表。セッション時刻は未発表。全戦F1併催。\n
+ 出典: https://www.fiaformula2.com/ / https://www.motorsport.com/fia-f2/n
+ ews/f2-announced-2027-calendar-with-new-additions-revealed/10862348/ / htt
+ ps://racingnews365.com/f2-and-f3-unveil-2027-calendars-racing-across-four-
+ continents
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-r14@race-calendar-2027
+DTSTAMP:20261129T034507Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271213
+SUMMARY:🇦🇪 F2 第14戦 ヤス・マリーナ
+LOCATION:ヤス・マリーナ・サーキット（UAE・アブダビ）
+DESCRIPTION:会場: ヤス・マリーナ・サーキット（UAE・アブ
+ ダビ）\n備考: F1 アブダビGP 併催\nセッション時刻は未
+ 発表です。発表され次第、時刻入りの予定に置き換わ
+ ります。\n日程の範囲: 主催者発表の開催日程（金〜日
+ ）\n状況: 全14戦の日程は2026年10月6日ごろ発表。セッシ
+ ョン時刻は未発表。全戦F1併催。\n出典: https://www.fiaformu
+ la2.com/ / https://www.motorsport.com/fia-f2/news/f2-announced-2027-calend
+ ar-with-new-additions-revealed/10862348/ / https://racingnews365.com/f2-an
+ d-f3-unveil-2027-calendars-racing-across-four-continents
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
